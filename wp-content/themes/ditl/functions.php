@@ -69,6 +69,12 @@ require_once get_stylesheet_directory() . '/inc/a11y.php';
 require_once get_stylesheet_directory() . '/inc/accessibilite.php';
 
 /*
+ * Pied de page : liens internes des widgets (communs aux 5 langues)
+ * traduits a l'affichage vers la page de la langue courante.
+ */
+require_once get_stylesheet_directory() . '/inc/pied-de-page.php';
+
+/*
  * Recherche de l'en-tete : composant natif remplacant l'extension Ivory
  * Search (menu principal, motif Disclosure accessible, rendu iso-design).
  */
