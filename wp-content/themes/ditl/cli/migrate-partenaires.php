@@ -36,10 +36,10 @@
  * - chaque image ouvre un partenaire (pas de divider), dont le nom reste dans
  *   le texte (titre vide) ; une image dont l'attachement n'existe plus (4847,
  *   deja 404 en prod, meme cas que la FR) est ignoree et signalee ;
- * - _ditl_variante = "traduction" : le gabarit place le titre dans la
- *   banniere et ne trace pas de filet entre partenaires.
- * Les pages FR 2420 et EN 3169 gardent la grammaire d'origine : resultat
- * inchange pour elles (aucune meta _ditl_variante ecrite).
+ * - depuis l'harmonisation du 26/11/2026, toutes les langues ont la mise en
+ *   page de la page anglaise (titre sous la banniere, filet entre
+ *   partenaires) : l'ancienne meta _ditl_variante ("traduction") n'est plus
+ *   lue par le gabarit ; le script la supprime si elle existe encore.
  *
  * Pose aussi _wp_page_template = page-templates/partenaires.php.
  *
@@ -395,7 +395,7 @@ foreach ( $ditl_page_ids as $ditl_page_id ) {
 
 	// Recapitulatif lisible des valeurs extraites.
 	if ( $ditl_traduction ) {
-		WP_CLI::log( '  grammaire           : traduction (_ditl_variante = traduction)' );
+		WP_CLI::log( '  grammaire           : traduction (ancienne meta _ditl_variante purgee)' );
 	}
 
 	WP_CLI::log( sprintf( '  _ditl_hero_image_id : %d', $ditl_data['hero_image_id'] ) );
@@ -433,9 +433,9 @@ foreach ( $ditl_page_ids as $ditl_page_id ) {
 	update_post_meta( $ditl_page_id, '_ditl_hero_title', wp_slash( $ditl_data['hero_title'] ) );
 	update_post_meta( $ditl_page_id, '_ditl_intro_content', wp_slash( $ditl_data['intro'] ) );
 	update_post_meta( $ditl_page_id, '_ditl_partenaires', wp_slash( (string) wp_json_encode( $ditl_data['groupes'], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES ) ) );
-	if ( $ditl_traduction ) {
-		update_post_meta( $ditl_page_id, '_ditl_variante', 'traduction' );
-	}
+	// Meta de l'ancienne variante de mise en page (avant l'harmonisation
+	// du 26/11/2026) : plus lue par le gabarit, purgee au rejeu.
+	delete_post_meta( $ditl_page_id, '_ditl_variante' );
 
 	update_post_meta( $ditl_page_id, '_wp_page_template', 'page-templates/partenaires.php' );
 

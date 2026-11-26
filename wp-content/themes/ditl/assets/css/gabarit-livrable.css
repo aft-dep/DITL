@@ -1,43 +1,33 @@
 /**
  * Gabarit "Livrable" - styles du rendu public.
  *
- * Reproduit a l'identique le rendu Elementor d'origine (iso-design).
+ * Une seule mise en page pour toutes les langues : celle de la page anglaise
+ * (harmonisation du 26/11/2026, demande du client), en regles generiques du
+ * gabarit, sans variante par page : les traductions creees plus tard en
+ * heritent d'office. Les anciennes variantes de la page francaise (titres en
+ * Roboto, section 2 en grille) et des pages ES/PT/DE (titre de page reduit
+ * et aligne a gauche) sont supprimees.
  * Les conteneurs en boite sont dans gabarits-communs.css ; ce gabarit n'a
  * pas de banniere (le H1 est rendu directement par le template).
  *
  * L'essentiel de la typographie (tailles de titres responsives, listes,
- * interlignes) vient des reglages globaux d'Astra, identiques a ceux qui
- * habillaient les widgets Elementor : seuls les ecarts sont poses ici.
- *
- * Les pages n'avaient pas la meme structure Elementor : variantes
- * scopees par page (pattern .page-id-XXXX etabli sur les autres gabarits).
- * - 1852 : page francaise (titres en Roboto via le kit, sections 1 et 2
- *          centrees, section 2 posee dans une grille aux deux premieres
- *          rangees egalisees - respiration heritee de l'original).
- * - 4108 : page anglaise (H1 dans une boite de 1600px, titres de section
- *          de 24px gras avec marges dediees, contenu aux marges heritees
- *          du decoupage en widgets de l'original).
- * - 4113 (ES), 4115 (PT), 4111 (DE) : titre de page en h2 dans Elementor
- *          (rendu en H1 avec la taille du h2 d'Astra, aligne a gauche),
- *          titres des sections 1 et 2 centres dans la police du theme.
- *          Le titre PT d'origine (HTML colle, lignes chevauchees) n'est
- *          pas reproduit : il prend le rendu des pages ES et DE.
- *
- * La police Roboto (titres de la page francaise) est chargee par le theme
- * sur ce gabarit (graisse 400 seule, auto-hebergee : voir
- * ditl_url_police_locale() dans functions.php) : elle ne depend ni des
- * feuilles qu'Elementor declarait avant sa desactivation, ni de Google.
+ * interlignes) vient des reglages globaux d'Astra : seuls les ecarts sont
+ * poses ici.
  *
  * @package DiTL
  */
 
 /* ---------------------------------------------------------------------------
- * Titre H1 de la page (ex-widget titre Elementor : centre, sans marge,
- * taille et interligne des reglages globaux d'Astra)
+ * Titre H1 de la page (ex-widget titre Elementor : centre, taille et
+ * interligne des reglages globaux d'Astra, dans une boite elargie a 1600px)
  * ------------------------------------------------------------------------ */
 
+.ditl-liv-entete .ditl-boxed__inner {
+	max-width: 1600px;
+}
+
 h1.ditl-liv-titre-page {
-	margin: 0;
+	margin: 0 0 16px;
 	text-align: center;
 }
 
@@ -58,14 +48,49 @@ h1.ditl-liv-titre-page {
 	gap: 20px;
 }
 
-/* Titre H2 de section : sans marge, le reste suit le theme (la page
-   francaise et la page anglaise posent leurs variantes plus bas). */
+/* Titres de section : 24px gras, centres, marges du widget d'origine (32px
+   au-dessus, 16px en dessous, qui s'ajoutent a l'ecart de 20px). */
 h2.ditl-liv-titre {
-	margin: 0;
+	margin: 32px 0 16px;
+	font-size: 24px;
+	font-weight: 700;
+	text-align: center;
 }
 
-/* Le contenu HTML riche suit les reglages globaux d'Astra (paragraphes,
-   titres H3, listes), comme dans le widget texte d'origine. */
+/*
+ * Contenu : l'original le decoupait en widgets (introduction, intertitres
+ * H3, listes) espaces de 20px, l'introduction portant une marge de 16px
+ * sur ses quatre cotes. Le contenu est un seul bloc HTML : les marges
+ * ci-dessous recomposent exactement les memes ecarts. Le reste (paragraphes,
+ * listes) suit les reglages globaux d'Astra.
+ */
+
+/* Introduction (paragraphes ou div en tete de bloc) : marge laterale de
+   16px du widget d'origine. !important requis : certains paragraphes
+   portent un style inline "margin: 0px" herite de la migration (dans
+   l'original, la marge vivait sur le conteneur du widget). */
+.ditl-liv-contenu > :is(p, div):not(h3 ~ *) {
+	margin: 0 16px !important;
+}
+
+.ditl-liv-contenu > :first-child {
+	margin-top: 16px !important;
+}
+
+/* Intertitres H3 : 24px gras (reglage du widget d'origine) ; 36px au-dessus
+   apres l'introduction (16px de marge basse du widget + 20px d'ecart). */
+.ditl-liv-contenu > h3 {
+	margin-top: 36px;
+	font-size: 24px;
+	font-weight: 700;
+}
+
+/* Apres une liste : l'ecart d'origine est la marge basse de la liste
+   (1.5em, soit 1.5rem a la taille de texte de bureau) + 20px. Les marges
+   verticales fusionnent : la plus grande des deux l'emporte. */
+.ditl-liv-contenu > ul + h3 {
+	margin-top: calc(1.5rem + 20px);
+}
 
 /* Filet separateur (widget divider Elementor : trait plein noir de 1px,
    pleine largeur, 15px d'ecart de part et d'autre). */
@@ -116,135 +141,11 @@ hr.ditl-liv-separateur {
 	text-decoration: none;
 }
 
-/* ---------------------------------------------------------------------------
- * Variantes de la page francaise (1852)
- * ------------------------------------------------------------------------ */
-
-/* Titres en Roboto (typographie du kit Elementor de la page d'origine). */
-.page-id-1852 h1.ditl-liv-titre-page {
-	font-family: "Roboto", Sans-serif;
-	font-weight: 400;
-}
-
-/* Sections 1 et 2 : titre centre en Roboto (les sections 3 et 4 gardent
-   l'alignement a gauche du theme, leur span inline porte la typographie). */
-.page-id-1852 .ditl-liv-section--1 h2.ditl-liv-titre,
-.page-id-1852 .ditl-liv-section--2 h2.ditl-liv-titre {
-	font-family: "Roboto", Sans-serif;
-	font-weight: 400;
-	text-align: center;
-}
-
-/*
- * Section 2 : l'original la posait dans une grille Elementor a une colonne
- * dont les DEUX premieres rangees (titre et contenu) sont egalisees en
- * hauteur : le titre occupe une rangee aussi haute que le contenu, d'ou une
- * respiration sous le titre. Conserve tel quel (iso-design), a arbitrer
- * avec le client.
- */
-.page-id-1852 .ditl-liv-section--2 {
-	display: grid;
-	grid-template-columns: 1fr;
-	grid-template-rows: repeat(2, 1fr);
-	gap: 20px;
-	justify-items: center;
-	align-items: start;
-}
-
-/* ---------------------------------------------------------------------------
- * Variantes de la page anglaise (4108)
- * ------------------------------------------------------------------------ */
-
-/* Le H1 vivait dans une boite Elementor elargie a 1600px. */
-.page-id-4108 .ditl-liv-entete .ditl-boxed__inner {
-	max-width: 1600px;
-}
-
-.page-id-4108 h1.ditl-liv-titre-page {
-	margin-bottom: 16px;
-}
-
-/* Titres de section : 24px gras, marges du widget d'origine (32px au-dessus,
-   16px en dessous, qui s'ajoutent a l'ecart de 20px entre elements). */
-.page-id-4108 h2.ditl-liv-titre {
-	margin: 32px 0 16px;
-	font-size: 24px;
-	font-weight: 700;
-	text-align: center;
-}
-
-/*
- * Contenu : l'original le decoupait en widgets (introduction, intertitres
- * H3, listes) espaces de 20px, l'introduction portant une marge de 16px
- * sur ses quatre cotes. Le contenu migre est un seul bloc HTML : les marges
- * ci-dessous recomposent exactement les memes ecarts.
- */
-
-/* Introduction (paragraphes ou div en tete de bloc) : marge laterale de
-   16px du widget d'origine. !important requis : l'introduction de la
-   section 2 porte un style inline "margin: 0px" herite de la migration
-   (dans l'original, la marge vivait sur le conteneur du widget). */
-.page-id-4108 .ditl-liv-contenu > p,
-.page-id-4108 .ditl-liv-contenu > div {
-	margin: 0 16px !important;
-}
-
-.page-id-4108 .ditl-liv-contenu > :first-child {
-	margin-top: 16px !important;
-}
-
-/* Intertitres H3 : 24px gras (reglage du widget d'origine) ; 36px au-dessus
-   apres l'introduction (16px de marge basse du widget + 20px d'ecart). */
-.page-id-4108 .ditl-liv-contenu > h3 {
-	margin-top: 36px;
-	font-size: 24px;
-	font-weight: 700;
-}
-
-/* Apres une liste : l'ecart d'origine est la marge basse de la liste
-   (1.5em, soit 1.5rem a la taille de texte de bureau) + 20px. Les marges
-   verticales fusionnent : la plus grande des deux l'emporte. */
-.page-id-4108 .ditl-liv-contenu > ul + h3 {
-	margin-top: calc(1.5rem + 20px);
-}
-
-/* ---------------------------------------------------------------------------
- * Variantes des pages ES (4113), PT (4115) et DE (4111)
- * ------------------------------------------------------------------------ */
-
-/* Titre de page : un h2 dans Elementor, aux valeurs du theme (taille et
-   interligne des h2 d'Astra, aligne a gauche). Rendu en H1 (correction
-   d'accessibilite, la page n'en avait pas), style d'origine conserve. */
-.page-id-4113 h1.ditl-liv-titre-page,
-.page-id-4115 h1.ditl-liv-titre-page,
-.page-id-4111 h1.ditl-liv-titre-page {
-	font-size: 2.7333333333333rem;
-	line-height: 1.3em;
-	text-align: left;
-}
-
-/* Sections 1 et 2 : titre centre (police du theme, sans la Roboto de la
-   page francaise) ; les sections 3 et 4 restent alignees a gauche. */
-.page-id-4113 .ditl-liv-section--1 h2.ditl-liv-titre,
-.page-id-4113 .ditl-liv-section--2 h2.ditl-liv-titre,
-.page-id-4115 .ditl-liv-section--1 h2.ditl-liv-titre,
-.page-id-4115 .ditl-liv-section--2 h2.ditl-liv-titre,
-.page-id-4111 .ditl-liv-section--1 h2.ditl-liv-titre,
-.page-id-4111 .ditl-liv-section--2 h2.ditl-liv-titre {
-	text-align: center;
-}
-
 /* Sous 921px, le texte courant d'Astra passe a 1.0666rem : la marge basse
-   des listes (1.5em) suit. Les h2 du theme passent a 25px. */
+   des listes (1.5em) suit. */
 @media (max-width: 921px) {
 
-	.page-id-4108 .ditl-liv-contenu > ul + h3 {
+	.ditl-liv-contenu > ul + h3 {
 		margin-top: calc(1.6rem + 20px);
-	}
-
-	.page-id-4113 h1.ditl-liv-titre-page,
-	.page-id-4115 h1.ditl-liv-titre-page,
-	.page-id-4111 h1.ditl-liv-titre-page {
-		font-size: 25px;
 	}
 }

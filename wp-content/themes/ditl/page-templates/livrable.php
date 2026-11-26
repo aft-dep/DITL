@@ -18,9 +18,8 @@
  *
  * Le contenu est lu dans les metas de la page (voir inc/metaboxes/livrable.php),
  * le rendu reproduit a l'identique la mise en page d'origine (iso-design).
- * Les variantes propres a chaque page (grille de la section 2 francaise,
- * typographies des titres) sont scopees par page dans
- * assets/css/gabarit-livrable.css, comme sur les autres gabarits.
+ * Une seule mise en page pour toutes les langues, celle de la page anglaise
+ * (harmonisation du 26/11/2026, assets/css/gabarit-livrable.css).
  *
  * Compatibilite requise : PHP 7.4 (production actuelle) et PHP 8.x (cible).
  *
@@ -123,8 +122,8 @@ get_header(); ?>
 							<div class="ditl-boxed__inner ditl-liv-sections">
 
 								<?php
-								// Rang de la section (la section 2 de la page
-								// francaise est en grille, voir le CSS).
+								// Rang de la section (classe ditl-liv-section--N,
+								// point d'accroche sans style a ce jour).
 								$ditl_rang = 0;
 
 								foreach ( $ditl_livrables as $ditl_livrable ) {

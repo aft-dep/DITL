@@ -1,21 +1,15 @@
 /**
  * Gabarit "Contact" - styles du rendu public.
  *
- * Reproduit a l'identique le rendu Elementor d'origine (iso-design).
- * La banniere et les conteneurs en boite sont dans gabarits-communs.css.
+ * Une seule mise en page pour toutes les langues : celle de la page anglaise
+ * (harmonisation du 26/11/2026, demande du client), en regles generiques du
+ * gabarit, sans variante par page : les traductions creees plus tard en
+ * heritent d'office. Les anciennes variantes de la page francaise et de ses
+ * copies ES/PT/DE (banniere de 570px, titre de 70px, coordonnees orange)
+ * sont supprimees.
+ * La banniere commune et les conteneurs en boite sont dans
+ * gabarits-communs.css ; ce gabarit en ajuste la banniere (voir plus bas).
  * Breakpoints d'origine : tablette <= 1024px, mobile <= 767px.
- *
- * Les pages n'avaient pas toutes la meme banniere Elementor : variantes
- * scopees par page (pattern .page-id-XXXX etabli sur les autres gabarits).
- * - 16   : page francaise (banniere de 570px, espaceur de 177px, titre de
- *          70px en #24458E, espace de 20px sous le titre).
- * - 2595 : page anglaise (banniere sans hauteur minimale, espaceur de 20vh,
- *          titre aux valeurs par defaut de la banniere commune).
- * - 3142 (ES), 3122 (PT), 3175 (DE) : copies de la banniere francaise
- *          (memes regles que 16), seul l'espaceur differe en PT (180px) et
- *          en DE (170px). Leurs hauteurs minimales differentes (aucune en ES
- *          sur grand ecran, 300px en DE) restent sous la hauteur du contenu :
- *          sans effet, non reprises.
  *
  * @package DiTL
  */
@@ -139,11 +133,15 @@ h3.ditl-contact-bloc__titre {
  * chargees par le theme sur ce gabarit (graisse 400 seule, auto-hebergees :
  * voir ditl_url_police_locale() dans functions.php) : elles ne dependent ni
  * des feuilles qu'Elementor declarait avant sa desactivation, ni de Google.
+ * Couleur : mauve de la page anglaise d'origine, commune a toutes les langues
+ * depuis l'harmonisation (3,09:1 sur blanc : suffisant pour le texte de 25px
+ * du grand ecran, pas pour les 22px sous 1024px ; teinte definitive liee a
+ * la decision sur la palette).
  */
 p.ditl-contact-bloc__texte,
 ul.ditl-contact-bloc__texte {
 	margin: 0;
-	color: #eca500;
+	color: #A981D5;
 	font-family: "Jost", Sans-serif;
 	font-size: 25px;
 	line-height: 1.4em;
@@ -165,79 +163,23 @@ ul.ditl-contact-bloc__texte li {
 }
 
 /* ---------------------------------------------------------------------------
- * Variante de la banniere de la page francaise (16) et de ses copies
- * ES/PT/DE (3142, 3122, 3175)
+ * Banniere du gabarit (heritee de la page anglaise d'origine) : pas de
+ * hauteur minimale, espaceur de 20vh (150px en tablette, 120px en mobile),
+ * blocs espaces de 20px ; titre aux valeurs de la banniere commune.
+ * Ces regles suivent gabarits-communs.css : elles l'emportent aussi sur ses
+ * valeurs de tablette et de mobile, d'ou leur rappel plus bas.
  * ------------------------------------------------------------------------ */
 
-.page-id-16 .ditl-hero,
-.page-id-3142 .ditl-hero,
-.page-id-3122 .ditl-hero,
-.page-id-3175 .ditl-hero {
-	align-items: stretch;
-	min-height: 570px;
-	padding: 10px;
-}
-
-.page-id-16 .ditl-hero__col,
-.page-id-3142 .ditl-hero__col,
-.page-id-3122 .ditl-hero__col,
-.page-id-3175 .ditl-hero__col {
-	justify-content: center;
-	gap: 0;
-}
-
-.page-id-16 .ditl-hero__spacer,
-.page-id-3142 .ditl-hero__spacer,
-.page-id-3122 .ditl-hero__spacer,
-.page-id-3175 .ditl-hero__spacer {
-	height: 177px;
-}
-
-.page-id-3122 .ditl-hero__spacer {
-	height: 180px;
-}
-
-.page-id-3175 .ditl-hero__spacer {
-	height: 170px;
-}
-
-.page-id-16 h1.ditl-hero__title,
-.page-id-3142 h1.ditl-hero__title,
-.page-id-3122 h1.ditl-hero__title,
-.page-id-3175 h1.ditl-hero__title {
-	margin-bottom: 20px;
-	color: #24458E;
-	font-size: 70px;
-	font-weight: 500;
-	line-height: 1.4em;
-	letter-spacing: 8.5px;
-}
-
-/* ---------------------------------------------------------------------------
- * Variante de la banniere de la page anglaise (2595) : pas de hauteur
- * minimale, espaceur de 20vh, widgets espaces de 20px
- * ------------------------------------------------------------------------ */
-
-.page-id-2595 .ditl-hero {
+.ditl-hero {
 	min-height: 0;
 }
 
-.page-id-2595 .ditl-hero__col {
+.ditl-hero__col {
 	gap: 20px;
 }
 
-.page-id-2595 .ditl-hero__spacer {
+.ditl-hero__spacer {
 	height: 20vh;
-}
-
-/*
- * La page anglaise portait une couleur de texte mauve sur les coordonnees
- * (reglage local, hors charte de la version francaise de reference) :
- * conserve tel quel (iso-design), a arbitrer avec le client.
- */
-.page-id-2595 p.ditl-contact-bloc__texte,
-.page-id-2595 ul.ditl-contact-bloc__texte {
-	color: #A981D5;
 }
 
 /* ---------------------------------------------------------------------------
@@ -272,45 +214,7 @@ ul.ditl-contact-bloc__texte li {
 		font-size: 22px;
 	}
 
-	.page-id-16 .ditl-hero,
-	.page-id-3142 .ditl-hero,
-	.page-id-3122 .ditl-hero,
-	.page-id-3175 .ditl-hero {
-		min-height: 400px;
-	}
-
-	/* L'espaceur de la banniere francaise ne variait pas avec la largeur. */
-	.page-id-16 .ditl-hero__spacer,
-	.page-id-3142 .ditl-hero__spacer,
-	.page-id-3122 .ditl-hero__spacer,
-	.page-id-3175 .ditl-hero__spacer {
-		height: 177px;
-	}
-
-	.page-id-3122 .ditl-hero__spacer {
-		height: 180px;
-	}
-
-	.page-id-3175 .ditl-hero__spacer {
-		height: 170px;
-	}
-
-	.page-id-16 h1.ditl-hero__title,
-	.page-id-3142 h1.ditl-hero__title,
-	.page-id-3122 h1.ditl-hero__title,
-	.page-id-3175 h1.ditl-hero__title {
-		margin-bottom: 0;
-		font-size: 50px;
-		letter-spacing: 7px;
-	}
-
-	.page-id-2595 .ditl-hero {
-		min-height: 0;
-	}
-
-	/* Espaceur en pixels sous 1024px (la valeur commune est masquee par la
-	   portee .page-id-2595 de la regle en grand ecran). */
-	.page-id-2595 .ditl-hero__spacer {
+	.ditl-hero__spacer {
 		height: 150px;
 	}
 }
@@ -359,50 +263,12 @@ ul.ditl-contact-bloc__texte li {
 		font-size: 16px;
 	}
 
-	.page-id-16 .ditl-hero,
-	.page-id-3142 .ditl-hero,
-	.page-id-3122 .ditl-hero,
-	.page-id-3175 .ditl-hero {
-		min-height: 300px;
-	}
-
-	/* Toutes ces bannieres gardaient leur retrait de 10px en mobile. */
-	.page-id-16 .ditl-hero__col,
-	.page-id-3142 .ditl-hero__col,
-	.page-id-3122 .ditl-hero__col,
-	.page-id-3175 .ditl-hero__col,
-	.page-id-2595 .ditl-hero__col {
+	/* La banniere gardait son retrait de 10px en mobile. */
+	.ditl-hero__col {
 		padding: 10px;
 	}
 
-	.page-id-16 .ditl-hero__spacer,
-	.page-id-3142 .ditl-hero__spacer,
-	.page-id-3122 .ditl-hero__spacer,
-	.page-id-3175 .ditl-hero__spacer {
-		height: 177px;
-	}
-
-	.page-id-3122 .ditl-hero__spacer {
-		height: 180px;
-	}
-
-	.page-id-3175 .ditl-hero__spacer {
-		height: 170px;
-	}
-
-	.page-id-16 h1.ditl-hero__title,
-	.page-id-3142 h1.ditl-hero__title,
-	.page-id-3122 h1.ditl-hero__title,
-	.page-id-3175 h1.ditl-hero__title {
-		font-size: 35px;
-		letter-spacing: 3px;
-	}
-
-	.page-id-2595 .ditl-hero {
-		min-height: 0;
-	}
-
-	.page-id-2595 .ditl-hero__spacer {
+	.ditl-hero__spacer {
 		height: 120px;
 	}
 }

@@ -7,17 +7,16 @@
  * UPK buzz-list d'origine) et bloc partenaires (grille ou carrousel).
  * Breakpoints d'origine : tablette <= 1024px, mobile <= 767px.
  *
- * Les deux pages n'avaient pas exactement la meme structure Elementor :
- * variantes scopees par page (pattern .page-id-XXXX etabli).
- * - 3075 : page francaise (grille de logos, vignettes a 80%).
- * - 3035 : page anglaise (carrousel de logos, conteneur intermediaire
- *   autour de la presentation, fond degrade sur le bloc partenaires).
- * - 3150 (ES), 3094 (PT), 3159 (DE) : structure de la page francaise
- *   (grille de logos, vignettes a 80% ; ligne vide sous l'intro des
- *   livrables en PT seulement), sauf le bloc Actualites, pose dans un
- *   conteneur simple (sans la rangee vide de la version francaise) ;
- *   ES : espaceur entre
- *   l'image et le titre de la banniere.
+ * Une seule mise en page pour toutes les langues : celle de la page anglaise
+ * (harmonisation du 26/11/2026, demande du client), en regles generiques du
+ * gabarit, sans variante par page : les traductions creees plus tard en
+ * heritent d'office. Conteneur intermediaire autour de la presentation,
+ * vignettes des livrables en pleine cellule, fond degrade sur le bloc
+ * partenaires. Les anciennes variantes des pages FR/ES/PT/DE (vignettes a
+ * 80%, ligne vide sous l'intro des livrables, bloc Actualites sans rangee
+ * vide, espaceur de banniere ES) sont supprimees.
+ * Le choix grille de logos / carrousel du bloc Partenaires est un reglage de
+ * la page (meta _ditl_accueil_partenaires) : les deux rendus restent ici.
  *
  * @package DiTL
  */
@@ -34,22 +33,6 @@
 /* Pas d'espaceur au-dessus de l'image sur l'accueil : image collee au header. */
 .ditl-hero__spacer {
 	display: none;
-}
-
-/*
- * Page ES : un espaceur separait l'image du titre (hauteurs communes de
- * l'espaceur de banniere : 25vh, 150px en tablette, 120px en mobile).
- * L'espaceur precede l'image dans le gabarit : replace sous elle par order.
- */
-.page-id-3150 .ditl-hero__spacer {
-	display: block;
-	order: 1;
-}
-
-.page-id-3150 .ditl-hero__title,
-.page-id-3150 .ditl-hero__sous-titre,
-.page-id-3150 .ditl-hero__action {
-	order: 2;
 }
 
 /*
@@ -118,15 +101,11 @@ p.ditl-hero__sous-titre {
  * Bloc Presentation (deux colonnes : texte + image)
  * ------------------------------------------------------------------------ */
 
-.ditl-accueil-pres {
-	margin: 80px 0 100px;
-}
-
 /*
- * La page anglaise avait un conteneur intermediaire (10px de boite en plus,
- * et 10px de retrait lateral, visible sous 1160px de large).
+ * Conteneur intermediaire de l'original (10px de boite en plus, et 10px de
+ * retrait lateral, visible sous 1160px de large).
  */
-.page-id-3035 .ditl-accueil-pres {
+.ditl-accueil-pres {
 	margin: 90px 0 110px;
 	padding: 0 10px;
 }
@@ -236,22 +215,6 @@ h2.ditl-accueil-livr__titre {
 	padding: 10px;
 }
 
-/*
- * Page francaise : dans le markup d'origine, le conteneur vide qui suivait
- * l'intro contenait une espace insecable, soit une ligne de texte vide sous
- * la liste (environ 26px a la taille de texte de bureau, suit les metriques
- * de la police du corps de page). Reproduite par un pseudo-element aux memes
- * metriques. La page anglaise n'avait rien (conteneur reellement vide,
- * hauteur nulle) : variante scopee, comme les autres ecarts FR/EN du
- * gabarit. La page PT (3094) a la meme ligne vide en prod ; les pages ES et
- * DE ne l'ont pas.
- */
-.page-id-3075 .ditl-accueil-livr__intro--normalisee::after,
-.page-id-3094 .ditl-accueil-livr__intro--normalisee::after {
-	content: "\00a0";
-	display: block;
-}
-
 .ditl-accueil-livr__grille {
 	display: grid;
 	grid-template-columns: repeat(2, 1fr);
@@ -303,14 +266,6 @@ h2.ditl-accueil-livr__titre {
 	.ditl-accueil-livr__grille {
 		width: 73%;
 	}
-
-	/* Vignettes a 80% de leur cellule sur les pages FR, ES, PT et DE (pas EN). */
-	.page-id-3075 .ditl-accueil-livr__cell,
-	.page-id-3150 .ditl-accueil-livr__cell,
-	.page-id-3094 .ditl-accueil-livr__cell,
-	.page-id-3159 .ditl-accueil-livr__cell {
-		width: 80%;
-	}
 }
 
 
@@ -336,13 +291,6 @@ h2.ditl-accueil-actus__titre {
 	grid-template-columns: 1fr;
 	grid-template-rows: repeat(2, 1fr);
 	gap: 20px;
-}
-
-/* Pages ES/PT/DE : conteneur simple, pas de rangee vide sous la liste. */
-.page-id-3150 .ditl-accueil-actus .ditl-boxed__inner,
-.page-id-3094 .ditl-accueil-actus .ditl-boxed__inner,
-.page-id-3159 .ditl-accueil-actus .ditl-boxed__inner {
-	display: block;
 }
 
 .ditl-actus-liste {
@@ -592,15 +540,12 @@ p.ditl-actu-item__meta {
 	background-position: center center;
 	background-repeat: no-repeat;
 	background-size: cover;
+	background-color: #4171FC;
 	padding: 100px 0 200px;
 }
 
-/* Page anglaise : couleur de fond et voile degrade radial par-dessus. */
-.page-id-3035 .ditl-accueil-part {
-	background-color: #4171FC;
-}
-
-.page-id-3035 .ditl-accueil-part::before {
+/* Voile degrade radial par-dessus l'image de fond. */
+.ditl-accueil-part::before {
 	content: "";
 	position: absolute;
 	top: 0;
@@ -630,12 +575,9 @@ h2.ditl-accueil-part__titre {
 }
 
 .ditl-accueil-part__texte {
-	text-align: center;
-}
-
-.page-id-3035 .ditl-accueil-part__texte {
 	color: #000000;
 	font-size: 20px;
+	text-align: center;
 }
 
 .ditl-accueil-part__action {
@@ -651,7 +593,7 @@ h2.ditl-accueil-part__titre {
 	text-transform: uppercase;
 }
 
-/* Grille statique des logos (page francaise). */
+/* Grille statique des logos (reglage "carrousel" decoche sur la page). */
 ul.ditl-accueil-part__grille {
 	display: grid;
 	grid-template-columns: repeat(3, 1fr);
@@ -681,7 +623,7 @@ ul.ditl-accueil-part__grille {
 }
 
 /* ---------------------------------------------------------------------------
- * Carrousel des logos (page anglaise) : structure ditl-carousel
+ * Carrousel des logos (reglage de la page) : structure ditl-carousel
  * ------------------------------------------------------------------------ */
 
 .ditl-accueil-part__carrousel {
@@ -781,7 +723,7 @@ ul.ditl-accueil-part__grille {
  * logo. Cible par le nom du fichier : aucune classe propre au media dans le
  * balisage, et nth-child est inutilisable (le script clone les diapositives).
  */
-.page-id-3035 .ditl-carousel__slide img[src*="logo-escola-del-treball"] {
+.ditl-carousel__slide img[src*="logo-escola-del-treball"] {
 	width: 94.4%;
 	height: auto;
 	aspect-ratio: 1 / 1;
@@ -911,11 +853,6 @@ ul.ditl-accueil-part__grille {
 	}
 
 	.ditl-accueil-pres {
-		margin: 50px 0;
-		padding: 0 10px;
-	}
-
-	.page-id-3035 .ditl-accueil-pres {
 		margin: 60px 0;
 		padding: 0 20px;
 	}
@@ -962,17 +899,5 @@ ul.ditl-accueil-part__grille {
 
 	ul.ditl-accueil-part__grille {
 		grid-template-columns: repeat(1, 1fr);
-	}
-
-	/*
-	 * Pages ES/PT/DE : le logo Escola del Treball (5e logo de la grille)
-	 * etait servi en taille "medium" (300px de large) : plafonne a 300px,
-	 * sans depasser sa colonne sur les petits ecrans. Limite au mobile :
-	 * sur les grilles a plusieurs colonnes, la regle elargissait la colonne.
-	 */
-	.page-id-3150 .ditl-accueil-part__logo-item:nth-child(5) .ditl-accueil-part__logo,
-	.page-id-3094 .ditl-accueil-part__logo-item:nth-child(5) .ditl-accueil-part__logo,
-	.page-id-3159 .ditl-accueil-part__logo-item:nth-child(5) .ditl-accueil-part__logo {
-		max-width: min(300px, 100%);
 	}
 }

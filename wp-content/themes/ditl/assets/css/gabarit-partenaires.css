@@ -1,23 +1,36 @@
 /**
  * Gabarit "Partenaires" - styles du rendu public.
  *
- * Reproduit a l'identique le rendu Elementor d'origine (iso-design).
- * La banniere et les conteneurs en boite sont dans gabarits-communs.css.
+ * Une seule mise en page pour toutes les langues : celle de la page anglaise
+ * (harmonisation du 26/11/2026, demande du client), en regles generiques du
+ * gabarit, sans variante par page : les traductions creees plus tard en
+ * heritent d'office. Banniere haute sans titre, H1 rendu au-dessus de
+ * l'introduction (voir page-templates/partenaires.php), marge sous
+ * l'introduction. Les anciennes variantes (titre dans la banniere, titres de
+ * pays a taille fixe et espace final de la page francaise ; intro et pays aux
+ * valeurs d'Astra des traductions ES/PT/DE) sont supprimees.
+ * La banniere commune et les conteneurs en boite sont dans
+ * gabarits-communs.css ; ce gabarit en ajuste la banniere (voir plus bas).
  * Breakpoints d'origine : tablette <= 1024px, mobile <= 767px, plus le
  * point de bascule Astra a 921px (tailles de titres par defaut du theme).
  *
- * Les pages n'avaient pas la meme structure Elementor : variantes scopees
- * par page (pattern .page-id-XXXX etabli sur les autres gabarits).
- * - 2420 : page francaise (H1 dans la banniere de 60vh - reglages par
- *   defaut de la banniere commune -, titres des deux premiers pays a
- *   taille fixe, espace final avant le footer).
- * - 3169 : page anglaise (banniere de 82vh sans titre, H1 detache rendu
- *   au-dessus de l'introduction, marge sous l'introduction).
- * - 3135 (ES), 3109 (PT), 2601 (DE) : traductions (meta _ditl_variante),
- *   titre dans la banniere, intro et titres de pays aux valeurs d'Astra.
- *
  * @package DiTL
  */
+
+/* ---------------------------------------------------------------------------
+ * Banniere du gabarit (heritee de la page anglaise d'origine) : 82vh sans
+ * titre, espaceur de 21vh. Ces regles suivent gabarits-communs.css : elles
+ * l'emportent aussi sur ses valeurs de tablette et de mobile, d'ou leur
+ * rappel plus bas.
+ * ------------------------------------------------------------------------ */
+
+.ditl-hero {
+	min-height: 82vh;
+}
+
+.ditl-hero__spacer {
+	height: 21vh;
+}
 
 /* ---------------------------------------------------------------------------
  * Sections en boite : les blocs d'origine etaient des widgets Elementor
@@ -36,7 +49,9 @@
  * Introduction (ex-widget titre Elementor en balise p)
  * ------------------------------------------------------------------------ */
 
+/* Marge basse de 16px : marge du widget d'introduction d'origine. */
 .ditl-part-intro {
+	margin-bottom: 16px;
 	font-size: 40px;
 	line-height: 1;
 }
@@ -137,102 +152,17 @@ hr.ditl-part-separateur {
 }
 
 /* ---------------------------------------------------------------------------
- * Espace final avant le footer (variante francaise : ex-widget espaceur)
- * ------------------------------------------------------------------------ */
-
-.ditl-part-espaceur {
-	height: 50px;
-}
-
-/* ---------------------------------------------------------------------------
- * Variante de la page anglaise (3169) : banniere haute sans titre, H1
- * detache au-dessus de l'introduction, marge sous l'introduction
- * ------------------------------------------------------------------------ */
-
-.page-id-3169 .ditl-hero {
-	min-height: 82vh;
-}
-
-.page-id-3169 .ditl-hero__spacer {
-	height: 21vh;
-}
-
-/* Marge du widget d'introduction d'origine. */
-.page-id-3169 .ditl-part-intro {
-	margin-bottom: 16px;
-}
-
-/* ---------------------------------------------------------------------------
- * Variantes des traductions ES (3135), PT (3109) et DE (2601)
- * (meta _ditl_variante = traduction : titre dans la banniere, pas de filet).
- * Intro : un titre de l'original aux valeurs du theme (h2 d'Astra en ES et
- * PT, h3 en DE), a gauche. Pays : h3 du theme (28px, graisse 600), sans
- * marge, couleur de la charte.
- * ------------------------------------------------------------------------ */
-
-.page-id-3135 .ditl-part-intro,
-.page-id-3109 .ditl-part-intro,
-.page-id-2601 .ditl-part-intro {
-	color: #0F172A;
-	font-family: "Exo", sans-serif;
-	font-size: 2.7333333333333rem;
-	font-weight: 400;
-	line-height: 1.3em;
-}
-
-.page-id-2601 .ditl-part-intro {
-	font-size: 1.8666666666667rem;
-	font-weight: 600;
-}
-
-.page-id-3135 h2.ditl-part-pays__titre,
-.page-id-3109 h2.ditl-part-pays__titre,
-.page-id-2601 h2.ditl-part-pays__titre {
-	margin: 0;
-	font-size: 1.8666666666667rem;
-	font-weight: 600;
-}
-
-/* ---------------------------------------------------------------------------
  * Tablette (<= 1024px)
  * ------------------------------------------------------------------------ */
 
 @media (max-width: 1024px) {
 
-	.page-id-3169 .ditl-hero {
+	.ditl-hero {
 		min-height: 600px;
 	}
 
-	.page-id-3169 .ditl-hero__spacer {
+	.ditl-hero__spacer {
 		height: 150px;
-	}
-}
-
-/* ---------------------------------------------------------------------------
- * Bascule Astra (<= 921px) : variante de la page francaise (2420), les
- * titres des deux premiers pays gardaient une taille fixe de 41px
- * (typographie Elementor), les autres suivent le theme (25px) ; reglages
- * des traductions ES/PT/DE
- * ------------------------------------------------------------------------ */
-
-@media (max-width: 921px) {
-
-	.page-id-2420 .ditl-part-pays--1 h2.ditl-part-pays__titre,
-	.page-id-2420 .ditl-part-pays--2 h2.ditl-part-pays__titre {
-		font-size: 41px;
-	}
-
-	/* Traductions : tailles du theme sous 921px (h2 25px, h3 28px fixes). */
-	.page-id-3135 .ditl-part-intro,
-	.page-id-3109 .ditl-part-intro {
-		font-size: 25px;
-	}
-
-	.page-id-2601 .ditl-part-intro,
-	.page-id-3135 h2.ditl-part-pays__titre,
-	.page-id-3109 h2.ditl-part-pays__titre,
-	.page-id-2601 h2.ditl-part-pays__titre {
-		font-size: 28px;
 	}
 }
 
@@ -242,11 +172,11 @@ hr.ditl-part-separateur {
 
 @media (max-width: 767px) {
 
-	.page-id-3169 .ditl-hero {
+	.ditl-hero {
 		min-height: 500px;
 	}
 
-	.page-id-3169 .ditl-hero__spacer {
+	.ditl-hero__spacer {
 		height: 120px;
 	}
 }

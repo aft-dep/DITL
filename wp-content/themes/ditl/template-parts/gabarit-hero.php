@@ -20,8 +20,8 @@
  * - bouton_url     : URL du bouton (relative en meta, prefixee par l'URL du
  *                    site au rendu, meme regle que les autres gabarits).
  * - afficher_titre : false pour ne pas rendre le H1 dans la banniere (le
- *                    gabarit l'affiche alors lui-meme plus bas, ex. page
- *                    anglaise des Partenaires) ; true par defaut.
+ *                    gabarit l'affiche alors lui-meme plus bas, ex. gabarit
+ *                    Partenaires) ; true par defaut.
  *
  * Styles associes : assets/css/gabarits-communs.css (charge pour tous les
  * gabarits du registre ditl_gabarits_templates()).

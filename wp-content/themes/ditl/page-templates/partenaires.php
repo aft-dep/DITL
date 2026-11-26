@@ -12,16 +12,13 @@
  * inc/metaboxes/partenaires.php), le rendu reproduit a l'identique la mise
  * en page d'origine (iso-design).
  *
- * Variante structurelle heritee d'Elementor (a generaliser lors de la
- * migration des autres langues, phase 2) :
- * - pages francaises : H1 dans la banniere, espace final avant le footer,
- *   logo du dernier partenaire en taille reelle ;
- * - page anglaise : banniere haute sans titre, H1 affiche au-dessus de
- *   l'introduction ;
- * - traductions ES/PT/DE (meta _ditl_variante = "traduction", posee par la
- *   migration) : H1 dans la banniere comme la page francaise, sans les
- *   particularites de celle-ci (logo final en taille reelle, espace final)
- *   ni filet entre deux partenaires d'un meme pays (absents de l'original).
+ * Une seule structure pour toutes les langues, celle de la page anglaise
+ * d'origine (harmonisation du 26/11/2026, demande du client) : banniere
+ * haute sans titre, H1 affiche au-dessus de l'introduction, filet entre
+ * deux partenaires d'un meme pays, logos en taille "medium". Les variantes
+ * de la page francaise (H1 dans la banniere, dernier logo en taille reelle,
+ * espace final) et des traductions ES/PT/DE (meta _ditl_variante, desormais
+ * ignoree) sont supprimees.
  *
  * Compatibilite requise : PHP 7.4 (production actuelle) et PHP 8.x (cible).
  *
@@ -55,15 +52,7 @@ get_header(); ?>
 				$ditl_groupes       = ditl_get_meta_json( $ditl_post_id, '_ditl_partenaires' );
 				$ditl_hero_title    = (string) get_post_meta( $ditl_post_id, '_ditl_hero_title', true );
 
-				// Variante de structure (voir en-tete) : traductions reperees
-				// par leur meta, sinon page francaise ou anglaise par la langue.
-				$ditl_traduction     = 'traduction' === get_post_meta( $ditl_post_id, '_ditl_variante', true );
-				$ditl_variante_fr    = ! $ditl_traduction && ditl_page_est_francaise();
-				$ditl_titre_banniere = $ditl_variante_fr || $ditl_traduction;
-
-				// Les groupes sans partenaire ne rendent rien : on les ecarte
-				// avant de compter (la detection du dernier partenaire, qui
-				// pilote la taille du logo, en depend).
+				// Les groupes sans partenaire ne rendent rien : on les ecarte.
 				$ditl_groupes = array_values(
 					array_filter(
 						$ditl_groupes,
@@ -75,8 +64,6 @@ get_header(); ?>
 						}
 					)
 				);
-
-				$ditl_nb_groupes = count( $ditl_groupes );
 
 				astra_entry_before();
 				?>
@@ -99,19 +86,19 @@ get_header(); ?>
 					<div class="entry-content clear" itemprop="text">
 
 						<?php
-						// Variante francaise et traductions : H1 dans la banniere ;
-						// sinon la banniere reste muette et le H1 est rendu ci-dessous.
+						// Banniere muette : le H1 est rendu ci-dessous, au-dessus de
+						// l'introduction.
 						get_template_part(
 							'template-parts/gabarit-hero',
 							null,
-							array( 'afficher_titre' => $ditl_titre_banniere )
+							array( 'afficher_titre' => false )
 						);
 						?>
 
-						<?php if ( ( ! $ditl_titre_banniere && '' !== $ditl_hero_title ) || '' !== $ditl_intro_content ) { ?>
+						<?php if ( '' !== $ditl_hero_title || '' !== $ditl_intro_content ) { ?>
 						<div class="ditl-boxed ditl-part-entete">
 							<div class="ditl-boxed__inner">
-								<?php if ( ! $ditl_titre_banniere && '' !== $ditl_hero_title ) { ?>
+								<?php if ( '' !== $ditl_hero_title ) { ?>
 								<h1 class="ditl-hero__title"><?php echo esc_html( $ditl_hero_title ); ?></h1>
 								<?php } ?>
 								<?php if ( '' !== $ditl_intro_content ) { ?>
@@ -129,8 +116,6 @@ get_header(); ?>
 							if ( array() === $ditl_partenaires ) {
 								continue;
 							}
-
-							$ditl_nb_partenaires = count( $ditl_partenaires );
 
 							if ( '' !== $ditl_pays ) {
 								?>
@@ -155,9 +140,8 @@ get_header(); ?>
 								$ditl_bouton_href = ditl_href_from_meta_url( $ditl_bouton_url );
 
 								// Filet horizontal entre deux partenaires d'un meme
-								// pays (l'original n'en mettait pas entre les pays, ni
-								// aucun sur les traductions).
-								if ( $ditl_index_part > 0 && ! $ditl_traduction ) {
+								// pays (jamais entre deux pays).
+								if ( $ditl_index_part > 0 ) {
 									?>
 						<div class="ditl-boxed ditl-part-filet">
 							<div class="ditl-boxed__inner">
@@ -167,18 +151,7 @@ get_header(); ?>
 									<?php
 								}
 
-								// Variante de la page francaise : le logo du dernier
-								// partenaire (Institut Escola del Treball) etait insere
-								// en taille reelle par Elementor, les autres en "medium".
-								$ditl_logo_taille = 'medium';
-
-								if ( $ditl_variante_fr
-									&& $ditl_index_groupe === $ditl_nb_groupes - 1
-									&& $ditl_index_part === $ditl_nb_partenaires - 1 ) {
-									$ditl_logo_taille = 'full';
-								}
-
-								$ditl_logo_html = $ditl_logo_id ? wp_get_attachment_image( $ditl_logo_id, $ditl_logo_taille ) : '';
+								$ditl_logo_html = $ditl_logo_id ? wp_get_attachment_image( $ditl_logo_id, 'medium' ) : '';
 
 								// Image complementaire optionnelle : rien n'est rendu si
 								// l'attachement a ete supprime de la mediatheque.
@@ -220,14 +193,6 @@ get_header(); ?>
 							}
 						}
 						?>
-
-						<?php if ( $ditl_variante_fr ) { ?>
-						<div class="ditl-boxed ditl-part-fin">
-							<div class="ditl-boxed__inner">
-								<div class="ditl-part-espaceur" aria-hidden="true"></div>
-							</div>
-						</div>
-						<?php } ?>
 
 					</div><!-- .entry-content .clear -->
 

@@ -1,36 +1,42 @@
 /**
  * Gabarit "Actualites" - styles du rendu public.
  *
- * Reproduit a l'identique le rendu Elementor d'origine (iso-design) :
- * cartes du widget "Alex Carousel" d'Ultimate Post Kit et carrousel Swiper,
- * remplaces par un rendu maison (assets/js/ditl-carousel.js).
+ * Reproduit le rendu Elementor d'origine : cartes du widget "Alex Carousel"
+ * d'Ultimate Post Kit et carrousel Swiper, remplaces par un rendu maison
+ * (assets/js/ditl-carousel.js).
  * Breakpoints d'origine : cartes 3/2/1 selon fenetre >= 1023 / >= 767 / en deca.
+ *
+ * Une seule mise en page pour toutes les langues : celle de la page anglaise
+ * "News" (harmonisation du 26/11/2026, demande du client), en regles
+ * generiques du gabarit, sans variante par page : les traductions creees
+ * plus tard en heritent d'office.
  *
  * @package DiTL
  */
 
 /* ---------------------------------------------------------------------------
- * Variante de la page anglaise "News" (structure Elementor d'origine
- * differente : bloc image de 82vh, titre place apres ce bloc, banniere
- * masquee en tablette). A generaliser si d'autres langues la reprennent.
+ * Banniere du gabarit (heritee de la page anglaise d'origine) : bloc image
+ * de 82vh, titre place apres ce bloc. Ces regles suivent
+ * gabarits-communs.css : elles l'emportent aussi sur ses valeurs de tablette
+ * et de mobile, d'ou leur rappel en fin de feuille.
  * ------------------------------------------------------------------------ */
 
-.page-id-2589 .ditl-hero {
+.ditl-hero {
 	min-height: 0;
 }
 
-.page-id-2589 .ditl-hero__media {
+.ditl-hero__media {
 	display: flex;
 	flex-direction: column;
 	gap: 5px;
 	min-height: calc(82vh - 10px);
 }
 
-.page-id-2589 .ditl-hero__spacer {
+.ditl-hero__spacer {
 	height: 21vh;
 }
 
-.page-id-2589 h1.ditl-hero__title {
+h1.ditl-hero__title {
 	margin: 15px 0 10px;
 }
 
@@ -392,40 +398,37 @@
 }
 
 /* ---------------------------------------------------------------------------
- * Variante anglaise : tablette et mobile
+ * Banniere : tablette et mobile
  * ------------------------------------------------------------------------ */
 
+/*
+ * Bloc image masque en tablette : particularite de la page anglaise
+ * d'origine, generalisee avec elle. A arbitrer : sous l'en-tete transparent,
+ * le titre et le haut des cartes passent sous le logo et le menu a ces
+ * largeurs.
+ */
 @media (max-width: 1024px) and (min-width: 768px) {
 
-	/* La banniere d'origine etait masquee en tablette sur la page anglaise. */
-	.page-id-2589 .ditl-hero {
-		min-height: 0;
-	}
-
-	.page-id-2589 .ditl-hero__media {
+	.ditl-hero__media {
 		display: none;
 	}
 
-	.page-id-2589 h1.ditl-hero__title {
+	h1.ditl-hero__title {
 		margin: 10px 0;
 	}
 }
 
 @media (max-width: 767px) {
 
-	.page-id-2589 .ditl-hero {
-		min-height: 0;
-	}
-
-	.page-id-2589 .ditl-hero__media {
+	.ditl-hero__media {
 		min-height: 500px;
 	}
 
-	.page-id-2589 .ditl-hero__spacer {
+	.ditl-hero__spacer {
 		height: 120px;
 	}
 
-	.page-id-2589 h1.ditl-hero__title {
+	h1.ditl-hero__title {
 		margin: 5px 0 10px;
 	}
 }

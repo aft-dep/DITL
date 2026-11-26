@@ -22,11 +22,12 @@
  * Les spacers et les text-editors vides sont ignores. Un text-editor pose dans un
  * container Elementor de type grille (section 2 des pages ES 3137 et DE 2591 :
  * deux blocs de texte sur deux rangees egales) est enveloppe dans un
- * <div class="ditl-res-cellule"> : le CSS du gabarit reproduit les rangees.
+ * <div class="ditl-res-cellule"> (point d'accroche : depuis l'harmonisation du
+ * 26/11/2026 sur la page anglaise, le CSS ne reproduit plus ces rangees).
  * Sinon, sur les pages traduites (langue Polylang es, pt ou de), chaque
  * text-editor d'une section est enveloppe dans un
- * <div class="ditl-res-bloc"> : l'original espacait de 20px les blocs de
- * texte consecutifs, la concatenation perdait cet ecart. La langue est lue
+ * <div class="ditl-res-bloc"> (l'original espacait de 20px les blocs de
+ * texte consecutifs ; enveloppe sans style depuis le 26/11/2026). La langue est lue
  * dans Polylang : ne pas rejouer le script sur ces pages apres la bascule
  * vers WPML (les blocs disparaitraient). Une couleur de
  * texte reglee sur le widget (text_color, couleur hexadecimale validee) est

@@ -179,7 +179,7 @@ if ( ! function_exists( 'ditl_migration_accueil_normaliser_intro' ) ) {
 		// des plages extraites (un texte hors wrappers qui dupliquerait un
 		// contenu extrait ne peut donc pas masquer une perte). Il ne doit
 		// rester que des balises de wrappers et du blanc (dont l'espace
-		// insecable de l'espaceur, reprise par le CSS du gabarit).
+		// insecable de l'espaceur, sans effet sur le rendu).
 		$restant = '';
 		$curseur = 0;
 

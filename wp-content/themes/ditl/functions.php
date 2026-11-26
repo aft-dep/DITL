@@ -11,7 +11,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'DITL_THEME_VERSION', '0.38.3' );
+define( 'DITL_THEME_VERSION', '0.39.0' );
 
 /*
  * Metaboxes des gabarits sur mesure (remplacement progressif d'Elementor).
@@ -262,8 +262,10 @@ function ditl_query_dernieres_actus() {
 /**
  * Indique si la page rendue est en francais.
  *
- * Centralise le test de langue des gabarits (libelles et variantes de
- * structure FR/EN, site multilingue sans fichiers de traduction du theme).
+ * Centralise le test de langue des libelles en dur du theme (site
+ * multilingue sans fichiers de traduction du theme). Ne sert plus a aucune
+ * variante de mise en page : une seule mise en page par gabarit pour toutes
+ * les langues depuis l'harmonisation du 26/11/2026.
  * NB : cette logique sera revisitee en phase 2 (fichiers .po) ; ce helper
  * centralise seulement le point de decision.
  *
@@ -431,8 +433,12 @@ function ditl_enqueue_assets_gabarits() {
 			DITL_THEME_VERSION
 		);
 
-		// Police des titres de la page francaise (Roboto), hebergee
-		// localement dans le theme.
+		// Police Roboto, hebergee localement dans le theme : la feuille du
+		// gabarit ne l'utilise plus depuis l'harmonisation sur la page
+		// anglaise (26/11/2026), mais des titres de section saisis avec un
+		// style en ligne (font-family: Roboto, page francaise) la
+		// demandent encore. Le fichier de police n'est telecharge que si un
+		// texte l'utilise. A retirer une fois ces styles en ligne nettoyes.
 		wp_enqueue_style( 'ditl-police-roboto', ditl_url_police_locale( 'roboto' ), array(), DITL_THEME_VERSION );
 
 		// Neutralisation de la carte interactive pour les technologies
@@ -460,7 +466,7 @@ function ditl_enqueue_assets_gabarits() {
 		);
 
 		// Carrousel maison uniquement si le bloc Partenaires est regle en
-		// carrousel (page anglaise) ; la grille statique n'en a pas besoin.
+		// carrousel (reglage de la page) ; la grille statique n'en a pas besoin.
 		$ditl_accueil_partenaires = ditl_get_meta_json( get_queried_object_id(), '_ditl_accueil_partenaires' );
 
 		if ( ! empty( $ditl_accueil_partenaires['carrousel'] ) && ! empty( $ditl_accueil_partenaires['logo_ids'] ) ) {
