@@ -402,15 +402,15 @@ h1.ditl-hero__title {
  * ------------------------------------------------------------------------ */
 
 /*
- * Bloc image masque en tablette : particularite de la page anglaise
- * d'origine, generalisee avec elle. A arbitrer : sous l'en-tete transparent,
- * le titre et le haut des cartes passent sous le logo et le menu a ces
- * largeurs.
+ * Tablette : la page anglaise d'origine masquait le bloc image, si bien que
+ * le titre et le haut des cartes passaient sous l'en-tete transparent.
+ * Correction du 26/11/2026 (decision d'Aurélien) : le bloc image reste
+ * affiche, a la hauteur de son contenu.
  */
 @media (max-width: 1024px) and (min-width: 768px) {
 
 	.ditl-hero__media {
-		display: none;
+		min-height: 0;
 	}
 
 	h1.ditl-hero__title {
