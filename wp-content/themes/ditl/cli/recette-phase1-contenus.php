@@ -21,6 +21,18 @@
  *   depuis un traitement de texte (police et taille en ligne qui grossissent
  *   les titres 3 et 4 de la page francaise).
  *
+ * Retraits faits par le client en FR et EN, appliques aux autres langues
+ * (decision d'Aurélien du 27/11/2026) :
+ * - Accueil : bouton de la banniere retire ; paragraphe du bloc Partenaires
+ *   retire, son texte devenant celui du bouton (comme en FR et EN) ;
+ * - Livrable : carte interactive retiree (map_id a 0, alternative textuelle
+ *   gardee), comme en FR et EN ;
+ * - Projet : galerie retiree (_ditl_carousel_ids alignee sur la page de
+ *   reference, liste vide), comme en FR et EN.
+ * Liens des boutons Presentation et Partenaires des accueils : page Projet
+ * et page Partenaires de la meme langue, sans redirection (en ES/PT/DE ils
+ * menaient a la page Projet anglaise et a la page Partenaires francaise).
+ *
  * Corrections validees par le client :
  * - 16 : bloc <style> parasite (copie d'un outil externe, sans effet)
  *   retire des articles qui le portent (premiere newsletter FR/ES/PT/DE),
@@ -214,6 +226,8 @@ if ( $ditl_ref ) {
 $ditl_alignements = array(
 	'page-templates/resultats.php' => 'theme-transparent-header-meta',
 	'page-templates/contact.php'   => '_ditl_hero_image_id',
+	// Galerie du gabarit Projet : retiree par le client en FR et EN.
+	'page-templates/projet-ditl.php' => '_ditl_carousel_ids',
 );
 
 foreach ( $ditl_alignements as $ditl_gabarit => $ditl_meta ) {
@@ -315,6 +329,150 @@ foreach ( $ditl_autres as $ditl_id ) {
 
 	if ( ditl_recette_ecrire( sprintf( 'accueil %s : passage anglais balise lang="en"', ditl_recette_libelle( $ditl_id ) ) ) ) {
 		update_post_meta( $ditl_id, '_ditl_accueil_presentation', wp_slash( (string) wp_json_encode( $ditl_pres, $ditl_json ) ) );
+	}
+}
+
+// ---------------------------------------------------------------------------
+// 5 bis. Retraits faits par le client en FR et EN (27/11, decision
+// d'Aurélien : les appliquer aux autres langues) et liens des boutons.
+// ---------------------------------------------------------------------------
+
+WP_CLI::log( '' );
+WP_CLI::log( '--- Accueil : boutons et paragraphe comme la page de reference ---' );
+list( $ditl_ref, $ditl_autres ) = ditl_recette_pages( 'page-templates/accueil.php' );
+
+// Pages cibles des boutons, par langue. Liste explicite : la page de projet
+// espagnole (3132) est classee en portugais dans Polylang (a reclasser avec
+// WPML), une recherche par langue la manquerait.
+$ditl_cibles = array(
+	'projet'      => array(
+		'en' => 3167,
+		'fr' => 1924,
+		'es' => 3132,
+		'pt' => 3104,
+		'de' => 2593,
+	),
+	'partenaires' => array(
+		'en' => 3169,
+		'fr' => 2420,
+		'es' => 3135,
+		'pt' => 3109,
+		'de' => 2601,
+	),
+);
+$ditl_gabarits_cibles = array(
+	'projet'      => 'page-templates/projet-ditl.php',
+	'partenaires' => 'page-templates/partenaires.php',
+);
+
+/**
+ * URL relative de la page cible d'un bouton pour une langue, verifiee.
+ *
+ * @param array  $cibles   Table [nature][langue] => ID.
+ * @param array  $gabarits Table [nature] => gabarit attendu.
+ * @param string $nature   "projet" ou "partenaires".
+ * @param string $langue   Code de langue.
+ * @return string URL relative, ou chaine vide si la cible n'est pas sure.
+ */
+function ditl_recette_url_cible( $cibles, $gabarits, $nature, $langue ) {
+	$id = isset( $cibles[ $nature ][ $langue ] ) ? (int) $cibles[ $nature ][ $langue ] : 0;
+
+	if ( ! $id || 'publish' !== get_post_status( $id ) || $gabarits[ $nature ] !== get_post_meta( $id, '_wp_page_template', true ) ) {
+		WP_CLI::warning( sprintf( 'Cible "%s" introuvable ou inattendue pour la langue %s (ID %d) : lien laisse tel quel.', $nature, $langue, $id ) );
+		return '';
+	}
+
+	return wp_make_link_relative( (string) get_permalink( $id ) );
+}
+
+if ( $ditl_ref ) {
+	$ditl_ref_hero = ditl_get_meta_json( $ditl_ref, '_ditl_accueil_hero' );
+	$ditl_sans_bt  = '' === trim( (string) ( $ditl_ref_hero['bouton_texte'] ?? '' ) );
+
+	foreach ( array_merge( array( $ditl_ref ), $ditl_autres ) as $ditl_id ) {
+		$ditl_langue = ditl_ml_langue_post( $ditl_id );
+		$ditl_hero   = ditl_get_meta_json( $ditl_id, '_ditl_accueil_hero' );
+		$ditl_pres   = ditl_get_meta_json( $ditl_id, '_ditl_accueil_presentation' );
+		$ditl_part   = ditl_get_meta_json( $ditl_id, '_ditl_accueil_partenaires' );
+		$ditl_ecrire = array();
+
+		// Bouton de la banniere : retire comme sur la page de reference.
+		if ( $ditl_sans_bt && $ditl_id !== $ditl_ref && ( '' !== (string) ( $ditl_hero['bouton_texte'] ?? '' ) || '' !== (string) ( $ditl_hero['bouton_url'] ?? '' ) ) ) {
+			ditl_recette_ecrire( sprintf( 'accueil %s : bouton de banniere "%s" retire', ditl_recette_libelle( $ditl_id ), (string) ( $ditl_hero['bouton_texte'] ?? '' ) ) );
+			$ditl_hero['bouton_texte']        = '';
+			$ditl_hero['bouton_url']          = '';
+			$ditl_ecrire['_ditl_accueil_hero'] = $ditl_hero;
+		}
+
+		// Bloc Partenaires : le paragraphe devient le texte du bouton (ce que
+		// le client a fait en FR et EN).
+		$ditl_texte_part = trim( html_entity_decode( wp_strip_all_tags( (string) ( $ditl_part['texte'] ?? '' ) ), ENT_QUOTES, 'UTF-8' ) );
+
+		if ( $ditl_id !== $ditl_ref && '' !== $ditl_texte_part ) {
+			ditl_recette_ecrire( sprintf( 'accueil %s : paragraphe Partenaires retire, bouton "%s" -> "%s"', ditl_recette_libelle( $ditl_id ), (string) ( $ditl_part['bouton_texte'] ?? '' ), $ditl_texte_part ) );
+			$ditl_part['bouton_texte']               = $ditl_texte_part;
+			$ditl_part['texte']                      = '';
+			$ditl_ecrire['_ditl_accueil_partenaires'] = $ditl_part;
+		}
+
+		// Liens des boutons : page de la meme langue, sans redirection.
+		foreach ( array(
+			'projet'      => '_ditl_accueil_presentation',
+			'partenaires' => '_ditl_accueil_partenaires',
+		) as $ditl_nature => $ditl_meta ) {
+			$ditl_bloc = '_ditl_accueil_presentation' === $ditl_meta ? $ditl_pres : $ditl_part;
+
+			if ( '' === trim( (string) ( $ditl_bloc['bouton_texte'] ?? '' ) ) ) {
+				continue;
+			}
+
+			$ditl_url = ditl_recette_url_cible( $ditl_cibles, $ditl_gabarits_cibles, $ditl_nature, $ditl_langue );
+
+			if ( '' === $ditl_url || (string) ( $ditl_bloc['bouton_url'] ?? '' ) === $ditl_url ) {
+				continue;
+			}
+
+			ditl_recette_ecrire( sprintf( 'accueil %s : lien du bouton %s "%s" -> "%s"', ditl_recette_libelle( $ditl_id ), $ditl_nature, (string) ( $ditl_bloc['bouton_url'] ?? '' ), $ditl_url ) );
+			$ditl_bloc['bouton_url'] = $ditl_url;
+
+			if ( '_ditl_accueil_presentation' === $ditl_meta ) {
+				$ditl_pres = $ditl_bloc;
+			} else {
+				$ditl_part = $ditl_bloc;
+			}
+
+			$ditl_ecrire[ $ditl_meta ] = $ditl_bloc;
+		}
+
+		if ( ! $GLOBALS['ditl_recette_dry_run'] ) {
+			foreach ( $ditl_ecrire as $ditl_meta => $ditl_valeur ) {
+				update_post_meta( $ditl_id, $ditl_meta, wp_slash( (string) wp_json_encode( $ditl_valeur, $ditl_json ) ) );
+			}
+		}
+	}
+}
+
+WP_CLI::log( '' );
+WP_CLI::log( '--- Livrable : carte interactive comme la page de reference ---' );
+list( $ditl_ref, $ditl_autres ) = ditl_recette_pages( 'page-templates/livrable.php' );
+
+if ( $ditl_ref ) {
+	$ditl_ref_carte = ditl_get_meta_json( $ditl_ref, '_ditl_livrable_carte' );
+
+	if ( 0 === (int) ( $ditl_ref_carte['map_id'] ?? 0 ) ) {
+		foreach ( $ditl_autres as $ditl_id ) {
+			$ditl_carte = ditl_get_meta_json( $ditl_id, '_ditl_livrable_carte' );
+
+			if ( 0 === (int) ( $ditl_carte['map_id'] ?? 0 ) ) {
+				continue;
+			}
+
+			// Comme en FR et EN : carte retiree, alternative textuelle gardee.
+			if ( ditl_recette_ecrire( sprintf( 'livrable %s : carte %d retiree', ditl_recette_libelle( $ditl_id ), (int) $ditl_carte['map_id'] ) ) ) {
+				$ditl_carte['map_id'] = 0;
+				update_post_meta( $ditl_id, '_ditl_livrable_carte', wp_slash( (string) wp_json_encode( $ditl_carte, $ditl_json ) ) );
+			}
+		}
 	}
 }
 
