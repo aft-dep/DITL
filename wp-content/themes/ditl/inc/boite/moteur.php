@@ -183,24 +183,11 @@ function ditl_boite_args_langue( array $args, $lang ) {
 /**
  * Accueil du site dans une langue (repli si la page Boite a outils manque).
  *
- * A deplacer dans l'adaptateur multilingue (multilingue.php) a la prochaine
- * evolution de celui-ci.
- *
  * @param string $lang Code de langue.
  * @return string URL.
  */
 function ditl_boite_accueil_langue( $lang ) {
-	$extension = ditl_ml_extension();
-
-	if ( 'polylang' === $extension && function_exists( 'pll_home_url' ) ) {
-		return (string) pll_home_url( $lang );
-	}
-
-	if ( 'wpml' === $extension ) {
-		return (string) apply_filters( 'wpml_permalink', home_url( '/' ), $lang );
-	}
-
-	return home_url( '/' );
+	return ditl_ml_url_accueil( $lang );
 }
 
 /**
@@ -1185,8 +1172,14 @@ function ditl_boite_requete_fiches( array $ids, $page, $par_page = DITL_BOITE_PA
 		'ignore_sticky_posts' => true,
 	);
 
+	// IDs deja filtres par langue (index de la langue de la page) : aucun
+	// filtre de langue de l'extension sur cette requete. Sous WPML,
+	// suppress_filters coupe aussi les autres filtres posts_* : acceptable,
+	// type et statut "publish" etant imposes et les IDs issus de l'index.
 	if ( 'polylang' === ditl_ml_extension() ) {
 		$args['lang'] = '';
+	} elseif ( 'wpml' === ditl_ml_extension() ) {
+		$args['suppress_filters'] = true;
 	}
 
 	return new WP_Query( $args );

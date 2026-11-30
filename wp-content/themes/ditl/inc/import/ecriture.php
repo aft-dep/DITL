@@ -1544,12 +1544,18 @@ function ditl_import_exporter_referentiels() {
 		$codes = array();
 
 		foreach ( $langues as $lang ) {
-			$termes = get_terms(
-				array(
-					'taxonomy'   => $taxonomie,
-					'hide_empty' => false,
-					'lang'       => $lang,
-				)
+			// Polylang : argument "lang" ; WPML : bascule de langue.
+			$termes = ditl_ml_avec_langue(
+				$lang,
+				static function () use ( $taxonomie, $lang ) {
+					return get_terms(
+						array(
+							'taxonomy'   => $taxonomie,
+							'hide_empty' => false,
+							'lang'       => $lang,
+						)
+					);
+				}
 			);
 
 			foreach ( is_array( $termes ) ? $termes : array() as $terme ) {

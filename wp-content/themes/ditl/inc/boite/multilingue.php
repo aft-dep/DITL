@@ -7,9 +7,12 @@
  * import des fiches) passe par ces fonctions plutot que par l'API d'une
  * extension : le jour de la migration, seule cette couche change.
  *
- * Branche Polylang : utilisee et verifiee en local.
- * Branche WPML : ecrite d'apres l'API publique documentee (hooks wpml_*),
- * A RECETTER en phase 2 une fois l'extension installee.
+ * Branche Polylang : utilisee jusqu'a la phase 2, conservee pour le retour
+ * arriere (reactiver Polylang suffit, aucun code a reprendre).
+ * Branche WPML : en service depuis la phase 2 (WPML 5.4, recettee en local
+ * le 30/11/2026). Le theme parle toujours en codes courts (fr, en, pt, es,
+ * de) : l'adaptateur traduit les codes propres a WPML (pt-pt) dans les deux
+ * sens, voir ditl_ml_codes_wpml().
  * Sans extension multilingue : une seule langue, deduite de la locale.
  *
  * Compatibilite requise : PHP 7.4 (production actuelle) et PHP 8.x (cible).
@@ -39,6 +42,59 @@ function ditl_ml_extension() {
 }
 
 /**
+ * Codes de langue propres a WPML, par code du theme.
+ *
+ * Le theme manipule partout les codes courts de Polylang (slugs de termes
+ * {code}-{langue}, cles de textes, colonne "langue" de l'import, classes et
+ * attributs du selecteur). WPML 5 impose "pt-pt" pour le portugais du
+ * Portugal (le code "pt" lui est reserve) ; son code d'URL et son hreflang
+ * restent "pt" (cli/configurer-wpml.php).
+ *
+ * @return string[] Tableau [code du theme => code WPML].
+ */
+function ditl_ml_codes_wpml() {
+	$codes = apply_filters( 'ditl_ml_codes_wpml', array( 'pt' => 'pt-pt' ) );
+
+	return is_array( $codes ) ? $codes : array();
+}
+
+/**
+ * Code du theme correspondant a un code de l'extension active.
+ *
+ * @param mixed $code Code de l'extension (ex. "pt-pt").
+ * @return string Code du theme (ex. "pt") ; code inchange hors WPML.
+ */
+function ditl_ml_code_theme( $code ) {
+	$code = is_scalar( $code ) ? (string) $code : '';
+
+	if ( '' === $code || 'wpml' !== ditl_ml_extension() ) {
+		return $code;
+	}
+
+	$theme = array_search( $code, ditl_ml_codes_wpml(), true );
+
+	return false === $theme ? $code : (string) $theme;
+}
+
+/**
+ * Code de l'extension active correspondant a un code du theme.
+ *
+ * @param mixed $code Code du theme (ex. "pt").
+ * @return string Code de l'extension (ex. "pt-pt") ; code inchange hors WPML.
+ */
+function ditl_ml_code_extension( $code ) {
+	$code = is_scalar( $code ) ? (string) $code : '';
+
+	if ( '' === $code || 'wpml' !== ditl_ml_extension() ) {
+		return $code;
+	}
+
+	$codes = ditl_ml_codes_wpml();
+
+	return isset( $codes[ $code ] ) ? (string) $codes[ $code ] : $code;
+}
+
+/**
  * Codes des langues du site (ex. array( 'fr', 'en', 'pt', 'es', 'de' )).
  *
  * @return string[] Codes de langue a deux lettres.
@@ -55,7 +111,7 @@ function ditl_ml_langues() {
 	if ( 'wpml' === $extension ) {
 		$langues = apply_filters( 'wpml_active_languages', null, array( 'skip_missing' => 0 ) );
 
-		return is_array( $langues ) ? array_values( array_map( 'strval', array_keys( $langues ) ) ) : array();
+		return is_array( $langues ) ? array_values( array_map( 'ditl_ml_code_theme', array_keys( $langues ) ) ) : array();
 	}
 
 	return array( substr( (string) get_locale(), 0, 2 ) );
@@ -74,7 +130,7 @@ function ditl_ml_langue_courante() {
 	}
 
 	if ( 'wpml' === $extension ) {
-		return (string) apply_filters( 'wpml_current_language', null );
+		return ditl_ml_code_theme( apply_filters( 'wpml_current_language', null ) );
 	}
 
 	return substr( (string) get_locale(), 0, 2 );
@@ -93,7 +149,7 @@ function ditl_ml_langue_defaut() {
 	}
 
 	if ( 'wpml' === $extension ) {
-		return (string) apply_filters( 'wpml_default_language', null );
+		return ditl_ml_code_theme( apply_filters( 'wpml_default_language', null ) );
 	}
 
 	return substr( (string) get_locale(), 0, 2 );
@@ -126,14 +182,129 @@ function ditl_ml_avec_langue( $lang, $traitement ) {
 		return call_user_func( $traitement );
 	}
 
-	$precedente = apply_filters( 'wpml_current_language', null );
-	do_action( 'wpml_switch_language', $lang );
+	do_action( 'wpml_switch_language', ditl_ml_code_extension( $lang ) );
 
 	try {
 		return call_user_func( $traitement );
 	} finally {
-		do_action( 'wpml_switch_language', $precedente );
+		// null depile la bascule (langue de WPML ET locale de String
+		// Translation) : repasser la langue precedente empilerait un nouvel
+		// etat et laisserait l'ecran dans la locale de cette langue.
+		do_action( 'wpml_switch_language', null );
 	}
+}
+
+/**
+ * Execute un traitement sur toutes les langues a la fois.
+ *
+ * Sous WPML, get_terms et WP_Query ne voient que la langue courante (en
+ * administration : celle choisie dans la barre d'administration) : on bascule
+ * sur "all" le temps du traitement. Sous Polylang, les appelants passent
+ * "lang" => '' a leurs requetes : la bascule est sans objet.
+ *
+ * @param callable $traitement Traitement a executer.
+ * @return mixed Valeur retournee par le traitement.
+ */
+function ditl_ml_toutes_langues( $traitement ) {
+	if ( 'wpml' !== ditl_ml_extension() ) {
+		return call_user_func( $traitement );
+	}
+
+	do_action( 'wpml_switch_language', 'all' );
+
+	try {
+		return call_user_func( $traitement );
+	} finally {
+		// null depile la bascule (langue de WPML ET locale de String
+		// Translation) : repasser la langue precedente empilerait un nouvel
+		// etat et laisserait l'ecran dans la locale de cette langue.
+		do_action( 'wpml_switch_language', null );
+	}
+}
+
+/**
+ * Terme lu tel qu'enregistre, sans substitution par sa traduction.
+ *
+ * Sur le site public (et en WP-CLI), WPML remplace le terme renvoye par
+ * get_term() par sa traduction dans la langue courante (reglage "ajuster les
+ * identifiants") : la langue, les traductions et la liaison d'un terme
+ * doivent etre lues sur le terme demande lui-meme.
+ *
+ * @param int $term_id ID du terme.
+ * @return WP_Term|null Terme, ou null s'il n'existe pas.
+ */
+function ditl_ml_terme_brut( $term_id ) {
+	global $icl_adjust_id_url_filter_off;
+
+	$avant                        = $icl_adjust_id_url_filter_off;
+	$icl_adjust_id_url_filter_off = true;
+	$terme                        = get_term( absint( $term_id ) );
+	$icl_adjust_id_url_filter_off = $avant;
+
+	return $terme instanceof WP_Term ? $terme : null;
+}
+
+/**
+ * Accueil du site dans une langue.
+ *
+ * @param string $lang Code de langue du theme.
+ * @return string URL de l'accueil de la langue.
+ */
+function ditl_ml_url_accueil( $lang ) {
+	$extension = ditl_ml_extension();
+
+	if ( 'polylang' === $extension && function_exists( 'pll_home_url' ) ) {
+		return (string) pll_home_url( $lang );
+	}
+
+	if ( 'wpml' === $extension ) {
+		return (string) apply_filters( 'wpml_permalink', home_url( '/' ), ditl_ml_code_extension( $lang ) );
+	}
+
+	return home_url( '/' );
+}
+
+/**
+ * Langues proposees par le selecteur pour la requete en cours (WPML).
+ *
+ * Sous Polylang, le selecteur du menu et les og:locale:alternate sont
+ * produits par l'extension elle-meme : la liste est vide.
+ *
+ * @return array[] Par code du theme, dans l'ordre des langues du site :
+ *                 code, locale (ex. fr_FR), nom (nom natif), url (traduction
+ *                 de la page, ou accueil de la langue a defaut), traduite
+ *                 (bool), courante (bool).
+ */
+function ditl_ml_langues_selecteur() {
+	if ( 'wpml' !== ditl_ml_extension() ) {
+		return array();
+	}
+
+	$langues = apply_filters( 'wpml_active_languages', null, array( 'skip_missing' => 0 ) );
+	$liste   = array();
+
+	// Page introuvable : aucune langue n'est "traduite" (liens vers les
+	// accueils), comme sous Polylang.
+	$introuvable = is_404();
+
+	foreach ( is_array( $langues ) ? $langues : array() as $code_wpml => $langue ) {
+		if ( ! is_array( $langue ) ) {
+			continue;
+		}
+
+		$code = ditl_ml_code_theme( $code_wpml );
+
+		$liste[ $code ] = array(
+			'code'     => $code,
+			'locale'   => isset( $langue['default_locale'] ) ? (string) $langue['default_locale'] : '',
+			'nom'      => isset( $langue['native_name'] ) ? (string) $langue['native_name'] : $code,
+			'url'      => isset( $langue['url'] ) ? (string) $langue['url'] : ditl_ml_url_accueil( $code ),
+			'traduite' => ! $introuvable && empty( $langue['missing'] ),
+			'courante' => ! empty( $langue['active'] ),
+		);
+	}
+
+	return $liste;
 }
 
 /**
@@ -153,7 +324,7 @@ function ditl_ml_langue_post( $post_id ) {
 	if ( 'wpml' === $extension ) {
 		$details = apply_filters( 'wpml_post_language_details', null, $post_id );
 
-		return is_array( $details ) && isset( $details['language_code'] ) ? (string) $details['language_code'] : '';
+		return is_array( $details ) && isset( $details['language_code'] ) ? ditl_ml_code_theme( $details['language_code'] ) : '';
 	}
 
 	return ditl_ml_langue_defaut();
@@ -188,7 +359,7 @@ function ditl_ml_definir_langue_post( $post_id, $lang ) {
 				'element_id'    => $post_id,
 				'element_type'  => apply_filters( 'wpml_element_type', get_post_type( $post_id ) ),
 				'trid'          => false,
-				'language_code' => $lang,
+				'language_code' => ditl_ml_code_extension( $lang ),
 			)
 		);
 
@@ -220,7 +391,7 @@ function ditl_ml_traductions_post( $post_id ) {
 
 		foreach ( (array) $traductions as $code => $traduction ) {
 			if ( is_object( $traduction ) && ! empty( $traduction->element_id ) ) {
-				$correspondance[ (string) $code ] = absint( $traduction->element_id );
+				$correspondance[ ditl_ml_code_theme( $code ) ] = absint( $traduction->element_id );
 			}
 		}
 
@@ -275,12 +446,14 @@ function ditl_ml_langue_terme( $term_id ) {
 	}
 
 	if ( 'wpml' === $extension ) {
-		$terme = get_term( $term_id );
+		$terme = ditl_ml_terme_brut( $term_id );
 
-		if ( ! $terme instanceof WP_Term ) {
+		if ( null === $terme ) {
 			return '';
 		}
 
+		// WPML attend le type de la taxonomie sans prefixe ("tax_" ajoute
+		// par lui-meme) et identifie un terme par son term_taxonomy_id.
 		$details = apply_filters(
 			'wpml_element_language_details',
 			null,
@@ -290,7 +463,7 @@ function ditl_ml_langue_terme( $term_id ) {
 			)
 		);
 
-		return is_object( $details ) && isset( $details->language_code ) ? (string) $details->language_code : '';
+		return is_object( $details ) && isset( $details->language_code ) ? ditl_ml_code_theme( $details->language_code ) : '';
 	}
 
 	return ditl_ml_langue_defaut();
@@ -319,9 +492,9 @@ function ditl_ml_definir_langue_terme( $term_id, $lang ) {
 	}
 
 	if ( 'wpml' === $extension ) {
-		$terme = get_term( $term_id );
+		$terme = ditl_ml_terme_brut( $term_id );
 
-		if ( ! $terme instanceof WP_Term ) {
+		if ( null === $terme ) {
 			return false;
 		}
 
@@ -332,7 +505,7 @@ function ditl_ml_definir_langue_terme( $term_id, $lang ) {
 				'element_id'    => (int) $terme->term_taxonomy_id,
 				'element_type'  => apply_filters( 'wpml_element_type', $terme->taxonomy ),
 				'trid'          => false,
-				'language_code' => $lang,
+				'language_code' => ditl_ml_code_extension( $lang ),
 			)
 		);
 
@@ -357,9 +530,9 @@ function ditl_ml_traductions_terme( $term_id ) {
 	}
 
 	if ( 'wpml' === $extension ) {
-		$terme = get_term( $term_id );
+		$terme = ditl_ml_terme_brut( $term_id );
 
-		if ( ! $terme instanceof WP_Term ) {
+		if ( null === $terme ) {
 			return array();
 		}
 
@@ -370,7 +543,7 @@ function ditl_ml_traductions_terme( $term_id ) {
 
 		foreach ( (array) $traductions as $code => $traduction ) {
 			if ( is_object( $traduction ) && ! empty( $traduction->term_id ) ) {
-				$correspondance[ (string) $code ] = absint( $traduction->term_id );
+				$correspondance[ ditl_ml_code_theme( $code ) ] = absint( $traduction->term_id );
 			}
 		}
 
@@ -435,7 +608,7 @@ function ditl_ml_nettoyer_correspondance( $correspondance ) {
  *
  * La langue par defaut sert d'original si elle est presente, sinon la
  * premiere langue fournie. Les autres elements rejoignent son groupe de
- * traduction (trid). A RECETTER en phase 2.
+ * traduction (trid). Les codes recus sont ceux du theme, traduits pour WPML.
  *
  * @param int[]  $correspondance Tableau [code de langue => ID].
  * @param string $nature         "post" ou "term".
@@ -448,9 +621,9 @@ function ditl_ml_wpml_lier( $correspondance, $nature ) {
 
 	foreach ( $correspondance as $lang => $id ) {
 		if ( 'term' === $nature ) {
-			$terme = get_term( $id );
+			$terme = ditl_ml_terme_brut( $id );
 
-			if ( ! $terme instanceof WP_Term ) {
+			if ( null === $terme ) {
 				continue;
 			}
 
@@ -488,8 +661,8 @@ function ditl_ml_wpml_lier( $correspondance, $nature ) {
 				'element_id'           => $element['id'],
 				'element_type'         => $element['type'],
 				'trid'                 => $trid,
-				'language_code'        => $lang,
-				'source_language_code' => $lang_original,
+				'language_code'        => ditl_ml_code_extension( $lang ),
+				'source_language_code' => ditl_ml_code_extension( $lang_original ),
 			)
 		);
 	}

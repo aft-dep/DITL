@@ -27,6 +27,16 @@
 		translate (recopies a la creation d'une traduction, puis propres a chaque langue), JSON dont seules
 		les sous-cles de custom-fields-texts sont a traduire.
 	-->
+	<!--
+		Pages a gabarit sur mesure (phases 1 a 6, declarees au lot 3 de la phase 2 WPML) : le contenu de ces pages vit
+		dans les metas _ditl_* et non dans post_content. Contenus et identifiants de medias ou de formulaire = copy-once :
+		une traduction creee par WPML nait avec le contenu de son original (a traduire ensuite dans les champs du theme),
+		puis chaque langue garde ses propres valeurs ; JAMAIS copy (l'original ecraserait les autres langues a chaque
+		enregistrement). Exceptions en ignore : modules e-learning (exports propres a chaque langue) et textes de la Boite
+		a outils (valeur vide = textes par defaut traduits par le theme ; une copie afficherait ceux d'une autre langue),
+		ainsi que les metas techniques (variante, marqueur et empreinte de la declaration d'accessibilite, sauvegardes de
+		migration, donnees de demonstration). Lu aussi par Polylang : copy-once = recopie a la creation d'une traduction.
+	-->
 	<custom-types>
 		<!-- Boite a outils (phase 3) -->
 		<custom-type translate="1">ditl_ressource</custom-type>
@@ -63,6 +73,39 @@
 		<custom-field action="copy">_ditl_regl_drapeau_id</custom-field>
 		<custom-field action="translate" encoding="json">_ditl_regl_sections</custom-field>
 		<custom-field action="translate" encoding="json">_ditl_regl_retour</custom-field>
+		<!-- Pages a gabarit sur mesure (phase 2, lot 3) : contenus -->
+		<custom-field action="copy-once">_ditl_hero_title</custom-field>
+		<custom-field action="copy-once">_ditl_intro_title</custom-field>
+		<custom-field action="copy-once">_ditl_intro_content</custom-field>
+		<custom-field action="copy-once">_ditl_sections</custom-field>
+		<custom-field action="copy-once">_ditl_bandeau_texte</custom-field>
+		<custom-field action="copy-once">_ditl_bandeau_bouton_texte</custom-field>
+		<custom-field action="copy-once">_ditl_bandeau_bouton_url</custom-field>
+		<custom-field action="copy-once">_ditl_accueil_hero</custom-field>
+		<custom-field action="copy-once">_ditl_accueil_presentation</custom-field>
+		<custom-field action="copy-once">_ditl_accueil_livrables</custom-field>
+		<custom-field action="copy-once">_ditl_accueil_actualites</custom-field>
+		<custom-field action="copy-once">_ditl_accueil_partenaires</custom-field>
+		<custom-field action="copy-once">_ditl_partenaires</custom-field>
+		<custom-field action="copy-once">_ditl_contact_coordonnees</custom-field>
+		<custom-field action="copy-once">_ditl_livrable_carte</custom-field>
+		<custom-field action="copy-once">_ditl_livrables</custom-field>
+		<!-- Pages a gabarit sur mesure (phase 2, lot 3) : identifiants de medias et de formulaire -->
+		<custom-field action="copy-once">_ditl_hero_image_id</custom-field>
+		<custom-field action="copy-once">_ditl_bandeau_image_id</custom-field>
+		<custom-field action="copy-once">_ditl_carousel_ids</custom-field>
+		<custom-field action="copy-once">_ditl_contact_formulaire</custom-field>
+		<!-- Pages a gabarit sur mesure (phase 2, lot 3) : propres a chaque langue -->
+		<custom-field action="ignore">_ditl_elearning_modules</custom-field>
+		<custom-field action="ignore">_ditl_boite_textes</custom-field>
+		<!-- Metas techniques (phase 2, lot 3) -->
+		<custom-field action="ignore">_ditl_variante</custom-field>
+		<custom-field action="ignore">_ditl_declaration_accessibilite</custom-field>
+		<custom-field action="ignore">_ditl_declaration_empreinte</custom-field>
+		<custom-field action="ignore">_ditl_elearning_template_avant</custom-field>
+		<custom-field action="ignore">_ditl_backup_post_content</custom-field>
+		<custom-field action="ignore">_ditl_demo_reglementation</custom-field>
+		<custom-field action="ignore">_ditl_demo_reglementation_id</custom-field>
 	</custom-fields>
 	<custom-fields-texts>
 		<!-- Reglementation (phase 6) : sous-cles a traduire des metas JSON -->

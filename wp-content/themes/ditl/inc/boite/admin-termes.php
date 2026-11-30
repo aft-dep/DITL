@@ -241,12 +241,10 @@ function ditl_boite_termes_doublons_code( $taxonomie, $code, $term_id ) {
 			$args['lang'] = $lang;
 		}
 
-		$termes = '' === $lang ? get_terms( $args ) : ditl_ml_avec_langue(
-			$lang,
-			static function () use ( $args ) {
-				return get_terms( $args );
-			}
-		);
+		$requete = static function () use ( $args ) {
+			return get_terms( $args );
+		};
+		$termes  = '' === $lang ? ditl_ml_toutes_langues( $requete ) : ditl_ml_avec_langue( $lang, $requete );
 
 		foreach ( is_array( $termes ) ? $termes : array() as $terme ) {
 			if ( ! $terme instanceof WP_Term ) {
@@ -341,12 +339,16 @@ function ditl_boite_termes_familles( $taxonomie, $lang = '' ) {
 		'update_term_meta_cache' => true,
 	);
 
-	// Polylang : "lang" vide = toutes les langues.
+	// Polylang : "lang" vide = toutes les langues ; WPML : bascule sur "all".
 	if ( 'polylang' === ditl_ml_extension() ) {
 		$args['lang'] = '';
 	}
 
-	$termes   = get_terms( $args );
+	$termes   = ditl_ml_toutes_langues(
+		static function () use ( $args ) {
+			return get_terms( $args );
+		}
+	);
 	$familles = array();
 	$exactes  = array();
 
@@ -795,12 +797,16 @@ function ditl_boite_termes_renommer_famille( $term_id, $taxonomie, $ancien, $nou
 			),
 		);
 
-		// Polylang : "lang" vide = toutes les langues.
+		// Polylang : "lang" vide = toutes les langues ; WPML : bascule sur "all".
 		if ( 'polylang' === ditl_ml_extension() ) {
 			$args['lang'] = '';
 		}
 
-		$ids = get_terms( $args );
+		$ids = ditl_ml_toutes_langues(
+			static function () use ( $args ) {
+				return get_terms( $args );
+			}
+		);
 		$ids = is_array( $ids ) ? $ids : array();
 
 		if ( count( $ids ) >= 500 ) {
@@ -1241,15 +1247,19 @@ function ditl_boite_termes_erreur_parent( $taxonomie, $parent_id, $term_id ) {
 	}
 
 	if ( $term_id > 0 ) {
-		$enfants = get_terms(
-			array(
-				'taxonomy'   => $taxonomie,
-				'parent'     => $term_id,
-				'hide_empty' => false,
-				'number'     => 1,
-				'fields'     => 'ids',
-				'lang'       => '',
-			)
+		$enfants = ditl_ml_toutes_langues(
+			static function () use ( $taxonomie, $term_id ) {
+				return get_terms(
+					array(
+						'taxonomy'   => $taxonomie,
+						'parent'     => $term_id,
+						'hide_empty' => false,
+						'number'     => 1,
+						'fields'     => 'ids',
+						'lang'       => '',
+					)
+				);
+			}
 		);
 
 		if ( is_array( $enfants ) && array() !== $enfants ) {

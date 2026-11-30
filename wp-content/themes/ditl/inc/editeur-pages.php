@@ -149,6 +149,17 @@ function ditl_edition_blocs_caches() {
 }
 
 /**
+ * Blocs toujours affiches, meme si l'utilisateur les a masques dans ses
+ * options d'ecran : "Langue" de WPML (langue de la page, traductions,
+ * creation d'une traduction).
+ *
+ * @return string[] Identifiants de metabox.
+ */
+function ditl_edition_blocs_toujours_visibles() {
+	return array( 'icl_div' );
+}
+
+/**
  * Blocs ranges tout en bas, dans cet ordre, et toujours fermes.
  *
  * @return string[] Identifiants de metabox.
@@ -229,9 +240,9 @@ function ditl_edition_ranger_blocs( $post_type ) {
 add_action( 'do_meta_boxes', 'ditl_edition_ranger_blocs', PHP_INT_MAX );
 
 /**
- * Blocs masques imposes : les blocs du theme, Yoast SEO et Revisions sont
- * toujours affiches ; les blocs retires, Identifiant et Auteur toujours
- * masques.
+ * Blocs masques imposes : les blocs du theme, Yoast SEO, Revisions et la
+ * boite Langue de WPML sont toujours affiches ; les blocs retires,
+ * Identifiant et Auteur toujours masques.
  *
  * @param string[]  $masques Blocs masques (choix de l'utilisateur ou defaut).
  * @param WP_Screen $ecran   Ecran courant.
@@ -245,7 +256,7 @@ function ditl_edition_blocs_masques( $masques, $ecran ) {
 	$masques = array_filter(
 		(array) $masques,
 		static function ( $id ) {
-			return 0 !== strpos( (string) $id, 'ditl' ) && ! in_array( $id, ditl_edition_blocs_en_bas(), true );
+			return 0 !== strpos( (string) $id, 'ditl' ) && ! in_array( $id, ditl_edition_blocs_en_bas(), true ) && ! in_array( $id, ditl_edition_blocs_toujours_visibles(), true );
 		}
 	);
 

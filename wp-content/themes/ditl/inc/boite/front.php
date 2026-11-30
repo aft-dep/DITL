@@ -173,7 +173,8 @@ function ditl_boite_front_chaine_parcours() {
  *
  * Polylang : filtre pll_translation_url (URL de la traduction, null si la
  * page n'est pas traduite : rien n'est ajoute a l'accueil de repli).
- * Equivalent WPML a brancher en phase 2 (filtre icl_ls_languages).
+ * WPML : filtre ditl_ml_url_traduction du selecteur du theme (inc/langues.php),
+ * applique aux seules langues traduites, avec le code de langue du theme.
  *
  * @param string|null $url  URL de la traduction.
  * @param string      $lang Code de la langue cible.
@@ -199,12 +200,17 @@ function ditl_boite_front_url_traduction( $url, $lang ) {
 	return ditl_boite_ajouter_requete( $url, $chaine );
 }
 add_filter( 'pll_translation_url', 'ditl_boite_front_url_traduction', 10, 2 );
+add_filter( 'ditl_ml_url_traduction', 'ditl_boite_front_url_traduction', 10, 2 );
 
 /**
  * Liens hreflang du <head> : Polylang les construit avec les memes URL de
  * traduction que le selecteur ; le parcours en est retire pour qu'ils
  * restent les URL propres (coherentes avec le canonical de Yoast, sans
  * parametre), exactement comme avant l'ajout du parcours au selecteur.
+ * WPML (filtre wpml_hreflangs, cles = codes hreflang) : ses hreflang ne
+ * passent pas par le selecteur du theme et sont deja propres ; le filtre
+ * garde la meme garantie si un reglage de WPML recopiait un jour les
+ * parametres d'URL.
  *
  * @param array $hreflangs URL par code de langue.
  * @return array URL sans le parcours.
@@ -234,6 +240,7 @@ function ditl_boite_front_hreflang_sans_parcours( $hreflangs ) {
 	return $hreflangs;
 }
 add_filter( 'pll_rel_hreflang_attributes', 'ditl_boite_front_hreflang_sans_parcours' );
+add_filter( 'wpml_hreflangs', 'ditl_boite_front_hreflang_sans_parcours' );
 
 /* -------------------------------------------------------------------------
  * Aides de rendu partagees par les gabarits.

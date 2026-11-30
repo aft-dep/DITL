@@ -11,7 +11,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'DITL_THEME_VERSION', '0.39.0' );
+define( 'DITL_THEME_VERSION', '0.40.0' );
 
 /*
  * Metaboxes des gabarits sur mesure (remplacement progressif d'Elementor).
@@ -118,6 +118,14 @@ require_once get_stylesheet_directory() . '/inc/elearning.php';
  * administration des contenus (inc/boite/, point d'entree boite.php).
  */
 require_once get_stylesheet_directory() . '/inc/boite/boite.php';
+
+/*
+ * Langues sous WPML (phase 2) : selecteur de langue du menu principal,
+ * og:locale:alternate de Yoast SEO et administration en francais, comme
+ * sous Polylang. Apres la boite a outils : utilise son adaptateur
+ * multilingue (inc/boite/multilingue.php).
+ */
+require_once get_stylesheet_directory() . '/inc/langues.php';
 
 /*
  * Ecran d'edition des pages a gabarit sur mesure : pas d'editeur de blocs
