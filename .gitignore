@@ -12,7 +12,9 @@ wp-content/backup*/
 wp-content/backups/
 wp-content/ai1wm-backups/
 wp-content/updraft/
-wp-content/languages/
+# Traductions versionnees (DISALLOW_FILE_MODS sur les serveurs), sauf les
+# fichiers generes par WPML depuis la base de chaque environnement (journaux)
+wp-content/languages/wpml/
 wp-content/debug.log
 wp-content/temp-write-test-*
 *.log.php

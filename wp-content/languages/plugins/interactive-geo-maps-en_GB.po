@@ -1,0 +1,950 @@
+# Translation of Plugins - MapGeo &#8211; Interactive Geo Maps - Stable (latest release) in English (UK)
+# This file is distributed under the same license as the Plugins - MapGeo &#8211; Interactive Geo Maps - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-09-25 23:11:08+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: en_GB\n"
+"Project-Id-Version: Plugins - MapGeo &#8211; Interactive Geo Maps - Stable (latest release)\n"
+
+#: src/models/post-type.php:182
+msgid "MapGeo Global Settings"
+msgstr "MapGeo Global Settings"
+
+#. Author of the plugin
+#: interactive-geo-maps.php src/models/post-type.php:104
+#: src/models/post-type.php:106
+msgid "MapGeo"
+msgstr "MapGeo"
+
+#. Plugin Name of the plugin
+#: interactive-geo-maps.php
+msgid "MapGeo - Interactive Geo Maps"
+msgstr "MapGeo - Interactive Geo Maps"
+
+#. Author URI of the plugin
+#: interactive-geo-maps.php
+msgid "https://interactivegeomaps.com"
+msgstr "https://interactivegeomaps.com"
+
+#: src/models/post-type.php:251
+msgid "Enable this to remove automatic paragraphs, rendering content as it was written. Default is false."
+msgstr "Enable this to remove automatic paragraphs, rendering content as it was written. Default is false."
+
+#. translators: field type = input type (textarea, rich text editor...)
+#: src/models/post-type.php:250
+msgid "Render as HTML"
+msgstr "Render as HTML"
+
+#: src/Plugin/Assets.php:146
+msgid "Are you sure you want to reset the labels positions?"
+msgstr "Are you sure you want to reset the labels positions?"
+
+#: src/Plugin/Assets.php:145
+msgid "Click + to add region to the map"
+msgstr "Click + to add region to the map"
+
+#: src/Plugin/Integrations/ElementorMapWidget.php:38
+msgid "Interactive Geo Map"
+msgstr "Interactive Geo Map"
+
+#: src/models/post-type.php:547
+msgid "Leave blank to use the same value above. On mobile there might be the need for the map to take more vertical space. You can increase the map height here, to change its aspect ratio."
+msgstr "Leave blank to use the same value above. On mobile there might be the need for the map to take more vertical space. You can increase the map height here, to change its aspect ratio."
+
+#: src/models/post-type.php:541
+msgid "Map Height on Mobile"
+msgstr "Map Height on Mobile"
+
+#: src/Plugin/Assets.php:143
+msgid "<strong>Attention!</strong> Your map has too many entries for your server to handle when saving it. <br> To prevent loosing map data, avoid updating your map until this issue is solved. <a href=\"https://interactivegeomaps.com/docs/max-input-vars-issue\" target=\"_blank\">Read more about this issue here</a>."
+msgstr "<strong>Attention!</strong> Your map has too many entries for your server to handle when saving it. <br> To prevent loosing map data, avoid updating your map until this issue is solved. <a href=\"https://interactivegeomaps.com/docs/max-input-vars-issue\" target=\"_blank\">Read more about this issue here</a>."
+
+#: interactive-geo-maps.php:106
+msgid "Get Pro Features"
+msgstr "Get Pro Features"
+
+#: interactive-geo-maps.php:105
+msgid "Free 7 Day Pro Trial"
+msgstr "Free 7 Day Pro Trial"
+
+#: src/models/post-type.php:869
+msgid "More Information"
+msgstr "More Information"
+
+#: src/models/post-type.php:849
+msgid "Live Examples"
+msgstr "Live Examples"
+
+#: src/models/post-type.php:840
+msgid "External search dropdown"
+msgstr "External search dropdown"
+
+#: src/models/post-type.php:835
+msgid "Globe map projection"
+msgstr "Globe map projection"
+
+#: src/models/post-type.php:827
+msgid "Cluster Markers"
+msgstr "Cluster Markers"
+
+#: src/models/post-type.php:815
+msgid "Create heatmaps, using external data"
+msgstr "Create heatmaps, using external data"
+
+#: src/models/post-type.php:810
+msgid "Overlay different maps"
+msgstr "Overlay different maps"
+
+#: src/models/post-type.php:805
+msgid "Live filter menu, to show/hide different markers, from different maps"
+msgstr "Live filter menu, to show/hide different markers, from different maps"
+
+#: src/models/post-type.php:800
+msgid "Colour each region/country differently"
+msgstr "Colour each region/country differently"
+
+#: src/models/post-type.php:795
+msgid "Custom marker images"
+msgstr "Custom marker images"
+
+#: src/models/post-type.php:790
+msgid "Labels, vector icon markers and lines"
+msgstr "Labels, vector icon markers and lines"
+
+#: src/models/post-type.php:227
+msgid "On rare occasions the image preview saving process might cause errors on your server.<br>In that case you could disable the option to save the image preview of the map."
+msgstr "On rare occasions the image preview saving process might cause errors on your server.<br>In that case you could disable the option to save the image preview of the map."
+
+#: src/models/post-type.php:226
+msgid "Save Image Preview"
+msgstr "Save Image Preview"
+
+#: src/models/post-type.php:221
+msgid "The live preview might slow down the edit screen if you're building a map with a big amount of data.<br>When disabled, only non blocking preview changes will be processed."
+msgstr "The live preview might slow down the edit screen if you're building a map with a big amount of data.<br>When disabled, only non blocking preview changes will be processed."
+
+#: src/models/post-type.php:220
+msgid "Enable Live Preview"
+msgstr "Enable Live Preview"
+
+#: src/models/post-type.php:216
+msgid "Preview"
+msgstr "Preview"
+
+#: src/models/post-type.php:867
+msgid "From $2.49/month<br> Lifetime License Available<br>Multi-license deals"
+msgstr "From $2.49/month<br> Lifetime Licence Available<br>Multi-licence deals"
+
+#: src/models/post-type.php:820
+msgid "Change center point and initial zoom of a map"
+msgstr "Change centre point and initial zoom of a map"
+
+#: src/models/post-type.php:416
+msgid "Map not displaying?"
+msgstr "Map not displaying?"
+
+#: src/models/post-type.php:292
+msgid "BETA FEATURE. Do not render maps. Preview will also not render the map. You can programatically load them with the code <pre>iMaps.init(false);</pre>"
+msgstr "BETA FEATURE. Do not render maps. Preview will also not render the map. You can programatically load them with the code <pre>iMaps.init(false);</pre>"
+
+#: src/models/post-type.php:291
+msgid "Hold Map rendering"
+msgstr "Hold Map rendering"
+
+#: src/models/post-type.php:610 src/models/post-type.php:738
+msgid "Don't forget to select a click action below."
+msgstr "Don't forget to select a click action below."
+
+#: src/models/post-type.php:304
+msgid "If you're using the correct region codes in all your maps, you can disable this.<br>It will prevent the plugin from trying to convert any region name that needs to be converted into a proper region code.<br>This might help prevent memory issues on maps with a big number of regions."
+msgstr "If you're using the correct region codes in all your maps, you can disable this.<br>It will prevent the plugin from trying to convert any region name that needs to be converted into a proper region code.<br>This might help prevent memory issues on maps with a big number of regions."
+
+#: src/models/post-type.php:303
+msgid "Region Name Conversion"
+msgstr "Region Name Conversion"
+
+#: src/models/post-type.php:263
+msgid "Options to improve performance of the overall maps loading and rendering.<br>Not all features will work the same for all users, some might be incompatible with other settings or plugins you might have installed, so review the options carefully."
+msgstr "Options to improve performance of the overall maps loading and rendering.<br>Not all features will work the same for all users, some might be incompatible with other settings or plugins you might have installed, so review the options carefully."
+
+#: src/models/post-type.php:232
+msgid "Other Fields"
+msgstr "Other Fields"
+
+#: src/models/post-type.php:198
+msgid "Coordinates Fields Options"
+msgstr "Coordinates Fields Options"
+
+#: src/models/post-type.php:194
+msgid "Options to control the Map edit screen."
+msgstr "Options to control the Map edit screen."
+
+#. translators: %s: number of maps
+#: src/models/post-type.php:152
+msgid "%s Map permanently deleted."
+msgstr "%s Map permanently deleted."
+
+#: src/models/post-type.php:150
+msgid "Map permanently deleted."
+msgstr "Map permanently deleted."
+
+#. translators: %s: number of maps
+#: src/models/post-type.php:149
+msgid "%s Map not updated, somebody is editing them."
+msgstr "%s Map not updated, somebody is editing them."
+
+#: src/models/post-type.php:147
+msgid "Map not updated, somebody is editing it."
+msgstr "Map not updated, somebody is editing it."
+
+#. translators: %s: number of maps
+#: src/models/post-type.php:146
+msgid "%s Maps updated."
+msgstr "%s Maps updated."
+
+#: src/models/post-type.php:144
+msgid "Map updated."
+msgstr "Map updated."
+
+#: src/models/post-type.php:141
+msgid "Map draft updated. <a href=\"{preview_url}\" target=\"_blank\">Preview</a>"
+msgstr "Map draft updated. <a href=\"{preview_url}\" target=\"_blank\">Preview</a>"
+
+#: src/models/post-type.php:140
+msgid "Map publishing scheduled for {date}. <a href=\"{preview_url}\" target=\"_blank\">Preview</a>"
+msgstr "Map publishing scheduled for {date}. <a href=\"{preview_url}\" target=\"_blank\">Preview</a>"
+
+#: src/models/post-type.php:139
+msgid "Map submitted. <a href=\"{preview_url}\" target=\"_blank\">Preview</a>"
+msgstr "Map submitted. <a href=\"{preview_url}\" target=\"_blank\">Preview</a>"
+
+#: src/models/post-type.php:138
+msgid "Map information saved."
+msgstr "Map information saved."
+
+#: src/models/post-type.php:137
+msgid "Map Published"
+msgstr "Map Published"
+
+#: src/models/post-type.php:136
+msgid "Custom field deleted"
+msgstr "Custom field deleted"
+
+#: src/models/post-type.php:135
+msgid "Custom field updated"
+msgstr "Custom field updated"
+
+#: src/models/post-type.php:133 src/models/post-type.php:134
+msgid "Map information updated."
+msgstr "Map information updated."
+
+#: src/models/post-type.php:298
+msgid "Backend Improvements"
+msgstr "Back-end Improvements"
+
+#: src/models/post-type.php:267
+msgid "Frontend Improvements"
+msgstr "Front-end Improvements"
+
+#. translators: %s: number of maps
+#: src/models/post-type.php:158
+msgid "%s Maps recovered from trash"
+msgstr "%s Maps recovered from bin"
+
+#: src/models/post-type.php:156
+msgid "Map recovered from trash."
+msgstr "Map recovered from bin."
+
+#. translators: %s: number of maps
+#: src/models/post-type.php:155
+msgid "%s Maps moved to the trash."
+msgstr "%s Maps moved to the bin."
+
+#: src/models/post-type.php:153
+msgid "Map moved to the trash."
+msgstr "Map moved to the bin."
+
+#: src/Plugin/Integrations/ElementorMapWidget.php:133
+msgid "Preview Only"
+msgstr "Preview Only"
+
+#: src/Plugin/Integrations/ElementorMapWidget.php:93
+msgid "Select Map to display"
+msgstr "Select Map to display"
+
+#: src/models/post-type.php:884
+msgid "What is this?"
+msgstr "What is this?"
+
+#: src/models/post-type.php:878
+msgid "Min Requirements"
+msgstr "Min Requirements"
+
+#: src/models/post-type.php:659
+msgid "Only regions with data will display in the map."
+msgstr "Only regions with data will display in the map."
+
+#: src/models/post-type.php:658
+msgid "Only include active regions"
+msgstr "Only include active regions"
+
+#: src/models/post-type.php:285
+msgid "BETA FEATURE. When enabled the map scripts and source files will load asynchronously. <br>Don't use this option if you want the maps to work on older Internet Explorer versions. <br> When using a cache/minify plugin, double check if this works when the scripts are cached/minified."
+msgstr "BETA FEATURE. When enabled the map scripts and source files will load asynchronously. <br>Don't use this option if you want the maps to work on older Internet Explorer versions. <br> When using a cache/minify plugin, double check if this works when the scripts are cached/minified."
+
+#: src/models/post-type.php:284
+msgid "Async Loading"
+msgstr "Async Loading"
+
+#: src/models/post-type.php:691
+msgid "Correct format: Latitude: 41.1579, Longitude: -8.6291<br> Wrong format: Latitude: <strike>41.1579° N</strike> Longitude: <strike>8.6291° W</strike>"
+msgstr "Correct format: Latitude: 41.1579, Longitude: -8.6291<br> Wrong format: Latitude: <strike>41.1579° N</strike> Longitude: <strike>8.6291° W</strike>"
+
+#: src/models/post-type.php:581
+msgid "Give interactivity to the regions of the selected map.<br>Click \"Add New Region\" below or the plus sign on the region list in the sidebar, to start adding data and interactivity to the regions."
+msgstr "Give interactivity to the regions of the selected map.<br>Click \"Add New Region\" below or the plus sign on the region list in the sidebar, to start adding data and interactivity to the regions."
+
+#: src/models/post-type.php:473
+msgid "A map projection is a way to flatten a globe's surface into a plane in order to make a map. There are different techniques which render the map differently."
+msgstr "A map projection is a way to flatten a globe's surface into a plane in order to make a map. There are different techniques which render the map differently."
+
+#: src/models/post-type.php:452
+msgid "\"Low\" maps will have less details and therefore load faster.<br> \"High\" maps have more detail, but they are bigger files."
+msgstr "\"Low\" maps will have less details and therefore load faster.<br> \"High\" maps have more detail, but they are bigger files."
+
+#: src/models/post-type.php:451
+msgid "Select one of the available maps."
+msgstr "Select one of the available maps."
+
+#: src/models/post-type.php:569
+msgid "Do you want to change the initial zoom and map center position? <a href=\"https://interactivegeomaps.com/feature/change-initial-zoom-and-center/\" target=\"_blank\">Go Pro</a>"
+msgstr "Do you want to change the initial zoom and map centre position? <a href=\"https://interactivegeomaps.com/feature/change-initial-zoom-and-center/\" target=\"_blank\">Go Pro</a>"
+
+#: src/models/post-type.php:93
+msgid "Clone Map"
+msgstr "Clone Map"
+
+#: src/models/post-type.php:862
+msgid "Display content next to or below the map"
+msgstr "Display content next to or below the map"
+
+#: src/models/post-type.php:861
+msgid "Open content in a lightbox"
+msgstr "Open content in a lightbox"
+
+#: src/models/post-type.php:859
+msgid "Advanced click actions:"
+msgstr "Advanced click actions:"
+
+#: src/models/post-type.php:858
+msgid "Drilldown Maps"
+msgstr "Drilldown Maps"
+
+#: src/models/post-type.php:857
+msgid "Enable advanced zoom options"
+msgstr "Enable advanced zoom options"
+
+#: src/models/post-type.php:855
+msgid "Populate map automatically from tags or categories"
+msgstr "Populate map automatically from tags or categories"
+
+#: src/models/post-type.php:854
+msgid "Control the size, colour and action of each marker"
+msgstr "Control the size, colour and action of each marker"
+
+#. translators: %1s is just an icon
+#: src/models/post-type.php:782
+msgid "Start a <a href=\"https://interactivegeomaps.com/pricing\" target=\"_blank\">Free 7 Days Trial</a> %1s today and get access to the following features:"
+msgstr "Start a <a href=\"https://interactivegeomaps.com/pricing\" target=\"_blank\">Free 7 Days Trial</a> %1s today and get access to the following features:"
+
+#: src/models/post-type.php:775
+msgid "Premium Features"
+msgstr "Premium Features"
+
+#: src/models/post-type.php:746
+msgid "Do you want to colour or change the size of each marker individually? <a href=\"https://interactivegeomaps.com/pricing\">Go Pro</a>"
+msgstr "Do you want to colour or change the size of each marker individually? <a href=\"https://interactivegeomaps.com/pricing\">Go Pro</a>"
+
+#: src/models/post-type.php:618
+msgid "Do you want to colour each region individually? <a href=\"https://interactivegeomaps.com/pricing\" target=\"_blank\">Go Pro</a>"
+msgstr "Do you want to colour each region individually? <a href=\"https://interactivegeomaps.com/pricing\" target=\"_blank\">Go Pro</a>"
+
+#: src/models/post-type.php:49
+msgid "Download Map Export File"
+msgstr "Download Map Export File"
+
+#: src/models/post-type.php:94
+msgid "Create a copy of this map"
+msgstr "Create a copy of this map"
+
+#: src/models/post-type.php:863
+msgid "Trigger custom javascript code"
+msgstr "Trigger custom JavaScript code"
+
+#: src/models/post-type.php:856
+msgid "Customize tooltip appearance"
+msgstr "Customise tooltip appearance"
+
+#: src/models/post-type.php:853
+msgid "Color each marker and region individually"
+msgstr "Colour each marker and region individually"
+
+#: src/models/post-type.php:468
+msgid "We suggest you to select AlbersUSA projection below."
+msgstr "We suggest you to select AlbersUSA projection below."
+
+#: src/Plugin/Assets.php:144
+msgid "Add this region to map"
+msgstr "Add this region to map"
+
+#: src/Plugin/MapList.php:24
+msgid "Portugal Maps"
+msgstr "Portugal Maps"
+
+#: src/models/post-type.php:415
+msgid "Save your map to restart the live preview."
+msgstr "Save your map to restart the live preview."
+
+#: src/models/post-type.php:161
+msgid "Enter map title here"
+msgstr "Enter map title here"
+
+#: src/models/post-type.php:643 src/models/post-type.php:766
+msgid "More information about click actions"
+msgstr "More information about click actions"
+
+#: src/models/post-type.php:334
+msgid "Available features in the Pro version."
+msgstr "Available features in the Pro version."
+
+#: src/models/post-type.php:327
+msgid "Unlock Pro Features"
+msgstr "Unlock Pro Features"
+
+#: src/models/post-type.php:244
+msgid "Text Input"
+msgstr "Text Input"
+
+#: src/models/post-type.php:317
+msgid "Enable simple zoom controls for all maps by default."
+msgstr "Enable simple zoom controls for all maps by default."
+
+#: src/models/post-type.php:316
+msgid "Zoom"
+msgstr "Zoom"
+
+#: src/models/post-type.php:311
+msgid "Map Features"
+msgstr "Map Features"
+
+#. translators: equivalent to classic editor in a way
+#: src/models/post-type.php:243
+msgid "WP Rich Text Editor"
+msgstr "WP Rich Text Editor"
+
+#: src/models/post-type.php:241
+msgid "Textarea"
+msgstr "Textarea"
+
+#: src/models/post-type.php:238
+msgid "Type of field to use to edit the tooltip content. <br> When using the Rich Text Editor, if you have a lot of entries, you might come across the \"<a href='https://interactivegeomaps.com/docs/max-input-vars-issue/' target='_blank'>Too much data\" issue</a>."
+msgstr "Type of field to use to edit the tooltip content. <br> When using the Rich Text Editor, if you have a lot of entries, you might come across the \"<a href='https://interactivegeomaps.com/docs/max-input-vars-issue/' target='_blank'>Too much data\" issue</a>."
+
+#. translators: field type = input type (textarea, rich text editor...)
+#: src/models/post-type.php:237
+msgid "Tooltip field type"
+msgstr "Tooltip field type"
+
+#: src/models/post-type.php:189
+msgid "Editing"
+msgstr "Editing"
+
+#: src/Plugin/Assets.php:142
+msgid "Error: can't process data"
+msgstr "Error: can't process data"
+
+#: src/Plugin/Assets.php:141
+msgid "Full Available Data"
+msgstr "Full Available Data"
+
+#: src/Plugin/Assets.php:140
+msgid "Region Name"
+msgstr "Region Name"
+
+#. translators: region code refers to a alphanumeric code that represents a
+#. particular region
+#: src/Plugin/Assets.php:139
+msgid "Region Code"
+msgstr "Region Code"
+
+#. translators: %s will be a link to an external website
+#: src/models/post-type.php:689
+msgid "You can get the latitude and longitude for a specific location clicking it on the map or from sites like %s."
+msgstr "You can get the latitude and longitude for a specific location clicking it on the map or from sites like %s."
+
+#: src/models/post-type.php:430
+msgid "No image generated yet."
+msgstr "No image generated yet."
+
+#: src/models/post-type.php:423
+msgid "Map Image"
+msgstr "Map Image"
+
+#: src/models/post-type.php:277
+msgid "Lazy Loading"
+msgstr "Lazy Loading"
+
+#: src/models/post-type.php:272
+msgid "Animations will increase CPU usage. That is OK for basic maps, but for ones that have a lot of data, it might be a good idea to disable animations."
+msgstr "Animations will increase CPU usage. That is OK for basic maps, but for ones that have a lot of data, it might be a good idea to disable animations."
+
+#: src/models/post-type.php:271
+msgid "Animations"
+msgstr "Animations"
+
+#: src/models/post-type.php:258
+msgid "Performance"
+msgstr "Performance"
+
+#: src/models/post-type.php:69
+msgid "Image Preview"
+msgstr "Image Preview"
+
+#: src/models/post-type.php:278
+msgid "By default all maps will render on page load, even if they are way outside the current viewport. If you enable this option you can ensure that the map will only start initializing when its container scrolls into view."
+msgstr "By default all maps will render on page load, even if they are way outside the current viewport. If you enable this option you can ensure that the map will only start initialising when its container scrolls into view."
+
+#: src/models/post-type.php:686
+msgid "Add round coloured markers to the map.<br>Click \"Add New Marker\" below to start adding markers."
+msgstr "Add round coloured markers to the map.<br>Click \"Add New Marker\" below to start adding markers."
+
+#: src/models/post-type.php:680
+msgid "Round Markers"
+msgstr "Round Markers"
+
+#: src/models/post-type.php:673
+msgid "Exclude regions specified here. Separate each region code with a comma.<br>For example <code>AQ</code> will exclude Antarctica."
+msgstr "Exclude regions specified here. Separate each region code with a comma.<br>For example <code>AQ</code> will exclude Antarctica."
+
+#: src/models/post-type.php:672
+msgid "Exclude regions"
+msgstr "Exclude regions"
+
+#: src/models/post-type.php:666
+msgid "Only include regions specified here. Separate each region code with a comma."
+msgstr "Only include regions specified here. Separate each region code with a comma."
+
+#: src/models/post-type.php:665
+msgid "Include Regions"
+msgstr "Include Regions"
+
+#: src/models/post-type.php:650
+msgid "When a region is clicked a function will be called where the object with the data from the clicked region will be passed. You can write the contents of the function here."
+msgstr "When a region is clicked a function will be called where the object with the data from the clicked region will be passed. You can write the contents of the function here."
+
+#. translators: action that gets triggered on click
+#: src/models/post-type.php:642 src/models/post-type.php:765
+msgid "Click Action"
+msgstr "Click Action"
+
+#: src/models/post-type.php:637
+msgid "For dataless and inactive regions"
+msgstr "For dataless and inactive regions"
+
+#. translators: color to use to fill the map region
+#: src/models/post-type.php:623 src/models/post-type.php:755
+msgid "Fill Color"
+msgstr "Fill Color"
+
+#: src/models/post-type.php:617 src/models/post-type.php:745
+msgid "Default values"
+msgstr "Default values"
+
+#: src/models/post-type.php:610
+msgid "URL or content to trigger when region is clicked."
+msgstr "URL or content to trigger when region is clicked."
+
+#: src/models/post-type.php:609 src/models/post-type.php:737
+msgid "Action Content"
+msgstr "Action Content"
+
+#: src/models/post-type.php:605 src/models/post-type.php:733
+msgid "Tooltip Content"
+msgstr "Tooltip Content"
+
+#: src/models/post-type.php:597
+msgid "Check the table on the right to see the available region codes or start typing a region name."
+msgstr "Check the table on the right to see the available region codes or start typing a region name."
+
+#: src/models/post-type.php:596
+msgid "Region Code *"
+msgstr "Region Code *"
+
+#: src/models/post-type.php:589
+msgid "Name"
+msgstr "Name"
+
+#: src/models/post-type.php:585
+msgid "Add New Region"
+msgstr "Add New Region"
+
+#: src/models/post-type.php:575
+msgid "Regions"
+msgstr "Regions"
+
+#: src/models/post-type.php:563
+msgid "Leave blank or write \"inherit\" to inherit the font-family from the page or container."
+msgstr "Leave blank or write \"inherit\" to inherit the font-family from the page or container."
+
+#: src/models/post-type.php:561
+msgid "Font Family"
+msgstr "Font Family"
+
+#: src/models/post-type.php:552
+msgid "Leave empty if you always want your map to take 100% of the available space. Otherwise set a maximum pixel width for the map."
+msgstr "Leave empty if you always want your map to take 100% of the available space. Otherwise set a maximum pixel width for the map."
+
+#: src/models/post-type.php:551
+msgid "Map Max-Width"
+msgstr "Map Max-Width"
+
+#: src/models/post-type.php:537
+msgid "The default 56% corresponds to a 16:9 aspect ratio. Use percentual values to make sure the map is responsive and calculates the height based on it's width."
+msgstr "The default 56% corresponds to a 16:9 aspect ratio. Use percentual values to make sure the map is responsive and calculates the height based on it's width."
+
+#: src/models/post-type.php:531
+msgid "Map Height"
+msgstr "Map Height"
+
+#: src/models/post-type.php:520
+msgid "Region borders width."
+msgstr "Region borders width."
+
+#: src/models/post-type.php:519
+msgid "Borders Width"
+msgstr "Borders Width"
+
+#: src/models/post-type.php:505
+msgid "Default Visual Settings"
+msgstr "Default Visual Settings"
+
+#: src/models/post-type.php:497
+msgid "Visual Settings"
+msgstr "Visual Settings"
+
+#: src/models/post-type.php:491
+msgid "Map description."
+msgstr "Map description."
+
+#: src/models/post-type.php:486
+msgid "The AlbersUSA projection will only work well with USA High/Low maps"
+msgstr "The AlbersUSA projection will only work well with USA High/Low maps"
+
+#: src/models/post-type.php:474
+msgid "Select map projection."
+msgstr "Select map projection."
+
+#: src/models/post-type.php:472
+msgid "Projection"
+msgstr "Projection"
+
+#: src/models/post-type.php:461
+msgid "Link to geojson file."
+msgstr "Link to geojson file."
+
+#: src/models/post-type.php:460
+msgid "Custom URL Source"
+msgstr "Custom URL Source"
+
+#: src/models/post-type.php:454 src/models/post-type.php:476
+msgid "Please select..."
+msgstr "Please select..."
+
+#: src/models/post-type.php:450
+#: src/Plugin/Integrations/ElementorMapWidget.php:98
+msgid "Map to display"
+msgstr "Map to display"
+
+#: src/models/post-type.php:444
+msgid "General Details"
+msgstr "General Details"
+
+#: src/models/post-type.php:440
+msgid "Map Settings"
+msgstr "Map Settings"
+
+#: src/models/post-type.php:414
+msgid "Click actions will not be fully executed in the preview."
+msgstr "Click actions will not be fully executed in the preview."
+
+#: src/models/post-type.php:413
+msgid "Clicked Coordinates"
+msgstr "Clicked Coordinates"
+
+#: src/models/post-type.php:412
+msgid "Clicked Region/Marker"
+msgstr "Clicked Region/Marker"
+
+#: src/models/post-type.php:411
+msgid "Map Information"
+msgstr "Map Information"
+
+#: src/models/post-type.php:372
+msgid "Map Preview"
+msgstr "Map Preview"
+
+#: src/models/post-type.php:363
+msgid "Place this shortcode where you want the map to display."
+msgstr "Place this shortcode where you want the map to display."
+
+#. translators: type of quality
+#: src/Plugin/Utils/MapListOutput.php:71
+msgid "Ultra"
+msgstr "Ultra"
+
+#. translators: type of quality
+#: src/Plugin/Utils/MapListOutput.php:67
+msgid "High"
+msgstr "High"
+
+#. translators: type of quality
+#: src/Plugin/Utils/MapListOutput.php:63
+msgid "Low"
+msgstr "Low"
+
+#: src/Plugin/Utils/MapListOutput.php:58
+msgid "Default"
+msgstr "Default"
+
+#: src/Plugin/Utils/MapListCurrent.php:37
+msgid "World Map Preview"
+msgstr "World Map Preview"
+
+#. translators: %s is the name of the current map displaying
+#: src/Plugin/Utils/MapListCurrent.php:35
+msgid "%s Map Preview"
+msgstr "%s Map Preview"
+
+#: src/Plugin/Utils/MapListDropdown.php:49
+msgid "Select a map to preview"
+msgstr "Select a map to preview"
+
+#. translators: "Open URL (new tab)" is one of the options for "Click Action"
+#: src/Plugin/Actions.php:36
+msgid "Open URL (new tab)"
+msgstr "Open URL (new tab)"
+
+#. translators: "Open URL" is one of the options for "Click Action"
+#: src/Plugin/Actions.php:34
+msgid "Open URL"
+msgstr "Open URL"
+
+#. translators: "None" is one of the options for "Click Action"
+#: src/Plugin/Actions.php:32
+msgid "None"
+msgstr "None"
+
+#. translators: used in block editor when no map is selected.
+#: src/Plugin/Blocks/MapBlock.php:51
+#: src/Plugin/Integrations/ElementorMapWidget.php:135
+msgid "Please select a map"
+msgstr "Please select a map"
+
+#: src/models/post-type.php:751
+msgid "Radius"
+msgstr "Radius"
+
+#: src/models/post-type.php:738
+msgid "URL or content to trigger when marker is clicked."
+msgstr "URL or content to trigger when marker is clicked."
+
+#: src/models/post-type.php:724
+msgid "Longitude"
+msgstr "Longitude"
+
+#: src/models/post-type.php:718
+msgid "Latitude"
+msgstr "Latitude"
+
+#: src/models/post-type.php:710
+msgid "Location"
+msgstr "Location"
+
+#: src/models/post-type.php:706
+msgid "Coordinates"
+msgstr "Coordinates"
+
+#: src/models/post-type.php:699
+msgid "Title"
+msgstr "Title"
+
+#: src/models/post-type.php:695
+msgid "Add New Marker"
+msgstr "Add New Marker"
+
+#: src/models/post-type.php:346
+msgid "Select a map to display and save the changes to see the list of available regions."
+msgstr "Select a map to display and save the changes to see the list of available regions."
+
+#: src/models/post-type.php:339
+msgid "Region Codes"
+msgstr "Region Codes"
+
+#: src/models/post-type.php:209
+msgid "When writing a location name or address for a marker, there will be autocomplete suggestions.<br>In order for this to work, you will also need to have the \"Places API\" connected with your project/API Key added above."
+msgstr "When writing a location name or address for a marker, there will be autocomplete suggestions.<br>In order for this to work, you will also need to have the \"Places API\" connected with your project/API Key added above."
+
+#: src/models/post-type.php:208
+msgid "Autocomplete"
+msgstr "Autocomplete"
+
+#: src/models/post-type.php:203
+msgid "The API Key is not mandatory, the maps will still work without it. The API Key is only necessary it you want to automatically get the coordinates for an address/location when adding a marker. You can still enter the coordinates manually."
+msgstr "The API Key is not mandatory, the maps will still work without it. The API Key is only necessary it you want to automatically get the coordinates for an address/location when adding a marker. You can still enter the coordinates manually."
+
+#: src/models/post-type.php:202
+msgid "Google API Key"
+msgstr "Google API Key"
+
+#: src/models/post-type.php:183
+msgid "Settings"
+msgstr "Settings"
+
+#: src/models/post-type.php:84 src/models/post-type.php:356
+msgid "Shortcode"
+msgstr "Shortcode"
+
+#: src/models/post-type.php:54 src/models/post-type.php:490
+msgid "Description"
+msgstr "Description"
+
+#: src/models/post-type.php:129
+msgid "Maps list"
+msgstr "Maps list"
+
+#: src/models/post-type.php:128
+msgid "Maps list navigation"
+msgstr "Maps list navigation"
+
+#: src/models/post-type.php:127
+msgid "Filter maps list"
+msgstr "Filter maps list"
+
+#: src/models/post-type.php:126
+msgid "Use featured image"
+msgstr "Use featured image"
+
+#: src/models/post-type.php:125
+msgid "Remove featured image"
+msgstr "Remove featured image"
+
+#: src/models/post-type.php:124
+msgid "Set featured image"
+msgstr "Set featured image"
+
+#: src/models/post-type.php:123
+msgid "Featured Image"
+msgstr "Featured Image"
+
+#: src/models/post-type.php:122
+msgid "Upload to this map"
+msgstr "Upload to this map"
+
+#: src/models/post-type.php:121
+msgid "Insert into Map"
+msgstr "Insert into Map"
+
+#: src/models/post-type.php:120
+msgid "Map Attributes"
+msgstr "Map Attributes"
+
+#: src/models/post-type.php:119
+msgid "Map Archives"
+msgstr "Map Archives"
+
+#: src/models/post-type.php:118
+msgid "All Maps"
+msgstr "All Maps"
+
+#: src/models/post-type.php:117
+msgid "Parent Maps:"
+msgstr "Parent Maps:"
+
+#: src/models/post-type.php:115
+msgid "No maps found"
+msgstr "No maps found"
+
+#: src/models/post-type.php:114
+msgid "Search Maps"
+msgstr "Search Maps"
+
+#: src/models/post-type.php:113
+msgid "View Maps"
+msgstr "View Maps"
+
+#: src/models/post-type.php:112
+msgid "View Map"
+msgstr "View Map"
+
+#: src/models/post-type.php:111
+msgid "New Map"
+msgstr "New Map"
+
+#: src/models/post-type.php:110
+msgid "Edit Map"
+msgstr "Edit Map"
+
+#: src/models/post-type.php:108 src/models/post-type.php:109
+msgid "Add New Map"
+msgstr "Add New Map"
+
+#: src/models/post-type.php:100
+msgid "Maps"
+msgstr "Maps"
+
+#: src/models/post-type.php:99 src/models/post-type.php:105
+#: src/models/post-type.php:107
+#: src/Plugin/Integrations/ElementorMapWidget.php:106
+msgid "Map"
+msgstr "Map"
+
+#. Plugin URI of the plugin
+#: interactive-geo-maps.php
+msgid "https://interactivegeomaps.com/"
+msgstr "https://interactivegeomaps.com/"
+
+#: src/models/post-type.php:649
+msgid "Custom Javascript Action"
+msgstr "Custom JavaScript Action"
+
+#. translators: color to use in regions that have no data
+#: src/models/post-type.php:635
+msgid "Empty Color"
+msgstr "Empty Colour"
+
+#. translators: color to use to fill the map region when hovering it
+#: src/models/post-type.php:629 src/models/post-type.php:760
+msgid "Hover Color"
+msgstr "Hover Colour"
+
+#: src/models/post-type.php:514
+msgid "Borders Color"
+msgstr "Borders Colour"
+
+#: src/models/post-type.php:509
+msgid "Background Color"
+msgstr "Background Colour"
+
+#: src/models/post-type.php:116
+msgid "No maps found in trash"
+msgstr "No maps found in bin"
+
+#. Description of the plugin
+#: interactive-geo-maps.php
+msgid "Create interactive geographic vector maps of the world, continents or any country in the world. Color full regions or create markers on specific locations that will have information on hover and can also have actions on click. This plugin uses the online amcharts library to generate the maps."
+msgstr "Create interactive geographic vector maps of the world, continents or any country in the world. Colour full regions or create markers on specific locations that will have information on hover and can also have actions on click. This plugin uses the online amcharts library to generate the maps."
