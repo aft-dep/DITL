@@ -334,7 +334,7 @@ get_header(); ?>
 										<div class="ditl-fiche__rubrique">
 											<?php echo ditl_boite_front_icone( 'usine' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- SVG statique. ?>
 											<div class="ditl-fiche__rubrique-corps">
-												<h3 class="ditl-fiche__rubrique-titre"><?php echo esc_html( _n( 'Fabricant', 'Fabricants', count( $ditl_liste_fabricants ), 'ditl' ) ); ?></h3>
+												<h3 class="ditl-fiche__rubrique-titre"><?php echo esc_html( _n( 'Fabricant / Fournisseur', 'Fabricants / Fournisseurs', count( $ditl_liste_fabricants ), 'ditl' ) ); ?></h3>
 												<ul class="ditl-fiche__liens">
 													<?php foreach ( $ditl_liste_fabricants as $ditl_fabricant ) { ?>
 													<li>

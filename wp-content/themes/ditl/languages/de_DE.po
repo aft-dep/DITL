@@ -773,10 +773,10 @@ msgid "Aptitude"
 msgstr "Fähigkeit"
 
 #: single-ditl_ressource.php:337
-msgid "Fabricant"
-msgid_plural "Fabricants"
-msgstr[0] "Hersteller"
-msgstr[1] "Hersteller"
+msgid "Fabricant / Fournisseur"
+msgid_plural "Fabricants / Fournisseurs"
+msgstr[0] "Hersteller / Lieferant"
+msgstr[1] "Hersteller / Lieferanten"
 
 #: single-ditl_ressource.php:370
 msgid "Source"

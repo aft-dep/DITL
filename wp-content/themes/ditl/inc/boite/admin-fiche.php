@@ -230,17 +230,17 @@ function ditl_boite_admin_charger_assets( $ecran, $reglages = array() ) {
 				'pageTextes'        => null,
 				'i18n'              => array(
 					/* translators: %d : numero d'ordre du fabricant. */
-					'fabricant'        => __( 'Fabricant %d', 'ditl' ),
+					'fabricant'        => __( 'Fabricant ou fournisseur %d', 'ditl' ),
 					/* translators: %d : numero d'ordre du fabricant. */
-					'monter'           => __( 'Monter le fabricant %d', 'ditl' ),
+					'monter'           => __( 'Monter le fabricant ou fournisseur %d', 'ditl' ),
 					/* translators: %d : numero d'ordre du fabricant. */
-					'descendre'        => __( 'Descendre le fabricant %d', 'ditl' ),
+					'descendre'        => __( 'Descendre le fabricant ou fournisseur %d', 'ditl' ),
 					/* translators: %d : numero d'ordre du fabricant. */
-					'supprimer'        => __( 'Supprimer le fabricant %d', 'ditl' ),
-					'fabricantAjoute'  => __( 'Ligne de fabricant ajoutée.', 'ditl' ),
-					'fabricantRetire'  => __( 'Fabricant retiré.', 'ditl' ),
-					'fabricantDeplace' => __( 'Fabricant déplacé.', 'ditl' ),
-					'limiteFabricants' => __( 'Nombre maximal de fabricants atteint.', 'ditl' ),
+					'supprimer'        => __( 'Supprimer le fabricant ou fournisseur %d', 'ditl' ),
+					'fabricantAjoute'  => __( 'Ligne de fabricant ou fournisseur ajoutée.', 'ditl' ),
+					'fabricantRetire'  => __( 'Fabricant ou fournisseur retiré.', 'ditl' ),
+					'fabricantDeplace' => __( 'Fabricant ou fournisseur déplacé.', 'ditl' ),
+					'limiteFabricants' => __( 'Nombre maximal de fabricants ou fournisseurs atteint.', 'ditl' ),
 					/* translators: 1 : ratio de contraste (ex. 8,59), 2 : couleur du texte (ex. texte noir). */
 					'contraste'        => __( 'Contraste du texte : %1$s:1 (%2$s, choisi automatiquement).', 'ditl' ),
 					'texteCharte'      => __( 'texte bleu de la charte', 'ditl' ),
@@ -511,7 +511,7 @@ function ditl_boite_fiche_ligne_fabricant( $fabricant = array() ) {
 	<li class="ditl-boite-ligne">
 		<span class="ditl-boite-ligne-numero" aria-hidden="true"></span>
 		<label class="ditl-boite-ligne-champ">
-			<span class="ditl-boite-ligne-libelle"><?php esc_html_e( 'Nom du fabricant', 'ditl' ); ?></span>
+			<span class="ditl-boite-ligne-libelle"><?php esc_html_e( 'Nom du fabricant ou fournisseur', 'ditl' ); ?></span>
 			<input type="text" class="widefat" name="ditl_fabricants_nom[]" value="<?php echo esc_attr( $nom ); ?>" autocomplete="off" />
 		</label>
 		<label class="ditl-boite-ligne-champ">
@@ -567,14 +567,14 @@ function ditl_boite_fiche_afficher_metabox( $post ) {
 		</div>
 
 		<fieldset class="ditl-boite-champ ditl-boite-fabricants" aria-describedby="ditl-fabricants-aide">
-			<legend class="ditl-boite-libelle"><?php esc_html_e( 'Fabricants', 'ditl' ); ?></legend>
-			<p class="description" id="ditl-fabricants-aide"><?php esc_html_e( 'Nom et site web de chaque fabricant ou distributeur, dans l\'ordre d\'affichage. Une ligne laissée vide est ignorée.', 'ditl' ); ?></p>
+			<legend class="ditl-boite-libelle"><?php esc_html_e( 'Fabricants / Fournisseurs', 'ditl' ); ?></legend>
+			<p class="description" id="ditl-fabricants-aide"><?php esc_html_e( 'Nom et site web de chaque fabricant ou fournisseur, dans l\'ordre d\'affichage. Une ligne laissée vide est ignorée.', 'ditl' ); ?></p>
 			<ol class="ditl-boite-lignes">
 				<?php foreach ( array_slice( $fabricants, 0, DITL_BOITE_MAX_FABRICANTS ) as $fabricant ) : ?>
 					<?php ditl_boite_fiche_ligne_fabricant( is_array( $fabricant ) ? $fabricant : array() ); ?>
 				<?php endforeach; ?>
 			</ol>
-			<button type="button" class="button ditl-boite-ajouter"><?php esc_html_e( 'Ajouter un fabricant', 'ditl' ); ?></button>
+			<button type="button" class="button ditl-boite-ajouter"><?php esc_html_e( 'Ajouter un fabricant ou fournisseur', 'ditl' ); ?></button>
 			<script type="text/html" class="ditl-boite-modele-ligne">
 				<?php ditl_boite_fiche_ligne_fabricant(); ?>
 			</script>

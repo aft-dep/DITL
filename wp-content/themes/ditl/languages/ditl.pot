@@ -870,8 +870,8 @@ msgid "Aptitude"
 msgstr ""
 
 #: single-ditl_ressource.php:337
-msgid "Fabricant"
-msgid_plural "Fabricants"
+msgid "Fabricant / Fournisseur"
+msgid_plural "Fabricants / Fournisseurs"
 msgstr[0] ""
 msgstr[1] ""
 
