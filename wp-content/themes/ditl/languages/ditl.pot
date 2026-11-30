@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the DiTL theme.
 msgid ""
 msgstr ""
-"Project-Id-Version: DiTL 0.41.1\n"
+"Project-Id-Version: DiTL 0.42.0\n"
 "Report-Msgid-Bugs-To: \n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: DiTL\n"

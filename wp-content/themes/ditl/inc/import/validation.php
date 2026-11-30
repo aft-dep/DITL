@@ -553,6 +553,13 @@ function ditl_import_analyser_codes( &$ligne, $nom, $brut, $cible, $libelle, $la
 
 		$terme = ditl_import_terme( $taxonomie, $code, $lang );
 
+		// Tache commune aux familles (code court, ex. "conduire") : un terme
+		// par famille de la fiche (colonne metier), code "famille-tache".
+		if ( null === $terme && 'ditl_metier' === $taxonomie && 2 === $niveau ) {
+			ditl_import_analyser_tache_commune( $ligne, $code, $libelle, $lang );
+			continue;
+		}
+
 		if ( null === $terme ) {
 			ditl_import_message( $ligne, 'erreur', sprintf( '%1$s : code « %2$s » inconnu des référentiels en langue %3$s.', $libelle, $code, $lang ) );
 			continue;
@@ -567,6 +574,48 @@ function ditl_import_analyser_codes( &$ligne, $nom, $brut, $cible, $libelle, $la
 		if ( ! in_array( (int) $terme->term_id, $ligne['termes'][ $taxonomie ], true ) ) {
 			$ligne['termes'][ $taxonomie ][] = (int) $terme->term_id;
 		}
+	}
+}
+
+/**
+ * Resout une tache commune aux familles de metiers : les taches du
+ * referentiel sont les memes pour toutes les familles (12 taches, referentiel
+ * de l'AFT du 27/11/2026), mais chaque famille porte ses propres termes
+ * (niveau 2 de ditl_metier, code "famille-tache", ex. "conducteur_vl-conduire").
+ * Le fichier des fiches peut donc donner le code court de la tache
+ * ("conduire") : la tache est cochee sous chacune des familles de la fiche
+ * (colonne metier, lue avant la colonne tache dans le schema).
+ *
+ * @param array  $ligne   Ligne (par reference).
+ * @param string $code    Code court de la tache (normalise).
+ * @param string $libelle Libelle de la colonne pour les messages.
+ * @param string $lang    Langue validee.
+ */
+function ditl_import_analyser_tache_commune( &$ligne, $code, $libelle, $lang ) {
+	$familles = isset( $ligne['codes']['metier'] ) ? $ligne['codes']['metier'] : array();
+
+	if ( array() === $familles ) {
+		ditl_import_message( $ligne, 'erreur', sprintf( '%1$s : code « %2$s » inconnu des référentiels en langue %3$s, ou tâche commune sans famille (renseignez la colonne metier).', $libelle, $code, $lang ) );
+		return;
+	}
+
+	$absentes = array();
+
+	foreach ( $familles as $famille ) {
+		$terme = ditl_import_terme( 'ditl_metier', $famille . '-' . $code, $lang );
+
+		if ( null === $terme || 0 === (int) $terme->parent ) {
+			$absentes[] = $famille;
+			continue;
+		}
+
+		if ( ! in_array( (int) $terme->term_id, $ligne['termes']['ditl_metier'], true ) ) {
+			$ligne['termes']['ditl_metier'][] = (int) $terme->term_id;
+		}
+	}
+
+	if ( array() !== $absentes ) {
+		ditl_import_message( $ligne, 'erreur', sprintf( '%1$s : tâche « %2$s » inconnue des référentiels en langue %3$s pour la famille %4$s.', $libelle, $code, $lang, implode( ', ', $absentes ) ) );
 	}
 }
 
