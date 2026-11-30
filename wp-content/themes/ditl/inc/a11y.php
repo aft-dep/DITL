@@ -9,6 +9,12 @@
  * documentee avec le critere vise. Seule exception visible, validee : le
  * titre de la page de resultats de recherche traduit en francais (8.7).
  *
+ * Textes : chaines traduisibles du domaine 'ditl' (source francaise,
+ * languages/*.po). Les quelques chaines d'Astra sans traduction portugaise
+ * (lien d'evitement, nom du menu principal et de son bouton) sont
+ * remplacees par des chaines du theme, au texte identique dans les autres
+ * langues (RGAA 8.7).
+ *
  * Styles et script d'accompagnement : assets/css/a11y.css, assets/js/ditl-menu.js.
  *
  * Compatibilite requise : PHP 7.4 (production actuelle) et PHP 8.x (cible).
@@ -175,14 +181,76 @@ function ditl_a11y_menu_bouton_sous_menu( $attributes, $context, $item ) {
 
 	$attributes['type']       = 'button';
 	$attributes['aria-label'] = sprintf(
-		/* translators: %s: intitule de l'element de menu parent */
-		ditl_page_est_francaise() ? 'Sous-menu %s' : __( 'Submenu %s', 'ditl' ),
+		/* translators: %s : intitule de l'element de menu parent. */
+		__( 'Sous-menu %s', 'ditl' ),
 		$intitule
 	);
 
 	return $attributes;
 }
 add_filter( 'astra_attr_ast-menu-toggle', 'ditl_a11y_menu_bouton_sous_menu', 10, 3 );
+
+/**
+ * Lien d'evitement d'Astra : texte du theme.
+ *
+ * RGAA 8.7 : la chaine d'Astra ("Skip to content") n'a pas de traduction
+ * portugaise. Le texte est repris des traductions d'Astra dans les autres
+ * langues, a l'identique.
+ *
+ * @param array $strings Chaines par defaut d'Astra.
+ * @return array
+ */
+function ditl_a11y_astra_lien_evitement( $strings ) {
+	if ( ! is_array( $strings ) || is_admin() ) {
+		return $strings;
+	}
+
+	$strings['string-header-skip-link'] = __( 'Aller au contenu', 'ditl' );
+
+	return $strings;
+}
+add_filter( 'astra_default_strings', 'ditl_a11y_astra_lien_evitement' );
+
+/**
+ * Menu principal de l'en-tete : nom du landmark de navigation.
+ *
+ * RGAA 8.7 : "Primary Site Navigation" (Astra, sans traduction portugaise)
+ * devient une chaine du theme, au texte identique dans les autres langues.
+ * Seul le nom pose par Astra sur le menu principal est remplace.
+ *
+ * @param array $attributes Attributs du <nav>.
+ * @return array
+ */
+function ditl_a11y_menu_principal_nom( $attributes ) {
+	if ( is_array( $attributes ) && ! is_admin() && isset( $attributes['aria-label'] )
+		&& esc_attr__( 'Primary Site Navigation', 'astra' ) === $attributes['aria-label'] ) {
+		$attributes['aria-label'] = __( 'Navigation principale du site', 'ditl' );
+	}
+
+	return $attributes;
+}
+add_filter( 'astra_attr_site-navigation', 'ditl_a11y_menu_principal_nom' );
+
+/**
+ * Bouton du menu mobile : nom accessible.
+ *
+ * RGAA 8.7 : Astra ecrit "Main menu toggle" directement dans le gabarit du
+ * bouton (class-astra-builder-ui-controller.php), sans filtre ni traduction
+ * portugaise. Seul point d'accroche : le filtre de traduction du domaine
+ * astra, limite a cette chaine et au front.
+ *
+ * @param string $traduction Texte traduit par Astra.
+ * @param string $texte      Texte source.
+ * @return string
+ */
+function ditl_a11y_astra_bouton_menu( $traduction, $texte ) {
+	if ( 'Main menu toggle' !== $texte || is_admin() ) {
+		return $traduction;
+	}
+
+	return __( 'Permutateur du menu principal', 'ditl' );
+}
+add_filter( 'gettext_astra', 'ditl_a11y_astra_bouton_menu', 10, 2 );
 
 /**
  * Pied de page : le menu n'est plus un landmark de navigation.
@@ -230,9 +298,11 @@ add_action( 'wp', 'ditl_a11y_navigation_article_remplacer' );
  * l'article cible sans l'intitule visible. Ici : <ul class="nav-links"> et
  * <li class="nav-previous|nav-next"> (memes classes, meme CSS), lien sans
  * title dont le nom complet est "Article precedent : Titre" via un span
- * screen-reader-text. Les libelles visibles restent ceux d'Astra (traduits
- * dans les cinq langues du site) ; les liens adjacents sont ceux de
- * WordPress (Polylang filtre par langue).
+ * screen-reader-text. Libelles des articles : chaines du theme (celles
+ * d'Astra n'ont pas de traduction portugaise), au texte identique a celui
+ * d'Astra dans les autres langues ; autres types de contenu : libelles
+ * d'Astra. Les liens adjacents sont ceux de WordPress (filtres par langue
+ * par l'extension multilingue).
  */
 function ditl_a11y_navigation_article() {
 	if ( ! is_single() || ! apply_filters( 'astra_single_post_navigation_enabled', true ) ) {
@@ -245,27 +315,30 @@ function ditl_a11y_navigation_article() {
 		return;
 	}
 
-	$francais  = ditl_page_est_francaise();
-	$objet     = get_post_type_object( (string) get_post_type() );
-	$singulier = ( $objet && ! empty( $objet->labels->singular_name ) ) ? $objet->labels->singular_name : '';
+	$type = (string) get_post_type();
 
-	if ( function_exists( 'astra_default_strings' ) ) {
+	if ( 'post' !== $type && function_exists( 'astra_default_strings' ) ) {
+		$objet             = get_post_type_object( $type );
+		$singulier         = ( $objet && ! empty( $objet->labels->singular_name ) ) ? $objet->labels->singular_name : '';
 		$libelle_precedent = sprintf( (string) astra_default_strings( 'string-single-navigation-previous', false ), $singulier );
 		$libelle_suivant   = sprintf( (string) astra_default_strings( 'string-single-navigation-next', false ), $singulier );
+		$nom_navigation    = __( 'Posts', 'astra' );
 	} else {
-		$libelle_precedent = '<span class="ast-left-arrow" aria-hidden="true">&larr;</span> ' . ( $francais ? 'Article précédent' : __( 'Previous post', 'ditl' ) );
-		$libelle_suivant   = ( $francais ? 'Article suivant' : __( 'Next post', 'ditl' ) ) . ' <span class="ast-right-arrow" aria-hidden="true">&rarr;</span>';
+		$libelle_precedent = '<span class="ast-left-arrow" aria-hidden="true">&larr;</span> ' . esc_html( _x( 'Article précédent', 'navigation entre articles', 'ditl' ) );
+		$libelle_suivant   = esc_html( _x( 'Article suivant', 'navigation entre articles', 'ditl' ) ) . ' <span class="ast-right-arrow" aria-hidden="true">&rarr;</span>';
+		$nom_navigation    = _x( 'Articles', 'navigation entre articles', 'ditl' );
 	}
 
-	$separateur = $francais ? ' : ' : ': ';
-	$liens      = array();
+	/* translators: %s : titre de l'article vise, lu apres l'intitule visible du lien (le separateur fait partie de la chaine). */
+	$suite = __( ' : %s', 'ditl' );
+	$liens = array();
 
 	if ( $precedent instanceof WP_Post ) {
 		$liens[] = sprintf(
 			'<li class="nav-previous"><a href="%1$s" rel="prev">%2$s<span class="screen-reader-text">%3$s</span></a></li>',
 			esc_url( get_permalink( $precedent ) ),
 			wp_kses_post( $libelle_precedent ),
-			esc_html( $separateur . get_the_title( $precedent ) )
+			esc_html( sprintf( $suite, get_the_title( $precedent ) ) )
 		);
 	}
 	if ( $suivant instanceof WP_Post ) {
@@ -273,13 +346,13 @@ function ditl_a11y_navigation_article() {
 			'<li class="nav-next"><a href="%1$s" rel="next">%2$s<span class="screen-reader-text">%3$s</span></a></li>',
 			esc_url( get_permalink( $suivant ) ),
 			wp_kses_post( $libelle_suivant ),
-			esc_html( $separateur . get_the_title( $suivant ) )
+			esc_html( sprintf( $suite, get_the_title( $suivant ) ) )
 		);
 	}
 
 	printf(
 		'<nav class="navigation post-navigation" aria-label="%1$s"><ul class="nav-links">%2$s</ul></nav>',
-		esc_attr( $francais ? 'Articles' : __( 'Posts', 'astra' ) ),
+		esc_attr( $nom_navigation ),
 		implode( '', $liens ) // Deja echappe element par element.
 	);
 }
@@ -345,27 +418,29 @@ function ditl_a11y_pagination_liste( $output ) {
 add_filter( 'astra_pagination_markup', 'ditl_a11y_pagination_liste' );
 
 /**
- * Recherche : titre de la page de resultats en francais.
+ * Recherche : titre de la page de resultats dans la langue de la page.
  *
  * RGAA 8.7 : l'option Astra "section-search-page-title-custom-title" est
- * unique pour toutes les langues ("Search Results for:"). Seule correction
- * du lot qui change un texte visible, validee : le h1 des resultats FR
- * devient "Resultats de recherche pour :", l'anglais reste inchange. Le
- * <title> de la page est traduit par inc/seo.php (chaine du coeur).
+ * unique pour toutes les langues ("Search Results for:"). Le h1 des
+ * resultats est une chaine du theme : "Resultats de recherche pour :" en
+ * francais (correction validee), anglais inchange, traduit dans les autres
+ * langues. Le <title> de la page est traduit par inc/seo.php (chaine du
+ * coeur).
  *
  * @param mixed $valeur Valeur de l'option.
  * @return mixed
  */
-function ditl_a11y_titre_recherche_fr( $valeur ) {
+function ditl_a11y_titre_recherche( $valeur ) {
 	// Front uniquement : en admin (customizer), la valeur EN commune doit
 	// rester visible et enregistrable telle quelle.
-	if ( ! is_admin() && ditl_page_est_francaise() ) {
-		return 'Résultats de recherche pour :';
+	if ( is_admin() ) {
+		return $valeur;
 	}
 
-	return $valeur;
+	// Echappe ici : Astra affiche cette option sans echappement dans le h1.
+	return esc_html__( 'Résultats de recherche pour :', 'ditl' );
 }
-add_filter( 'astra_get_option_section-search-page-title-custom-title', 'ditl_a11y_titre_recherche_fr' );
+add_filter( 'astra_get_option_section-search-page-title-custom-title', 'ditl_a11y_titre_recherche' );
 
 /**
  * Formulaire de contact WPForms : finalite des champs a completer.
@@ -620,23 +695,26 @@ function ditl_a11y_wpforms_tel_fin( $field, $form_data ) {
 add_action( 'wpforms_display_field_after', 'ditl_a11y_wpforms_tel_fin', 1, 2 );
 
 /**
- * Champ telephone : message de refus du serveur en francais.
+ * Champ telephone : message de refus du serveur.
  *
  * Le champ reste un champ Nombre cote serveur : une saisie que sa
  * validation rejette (points de separation, par exemple) produit le
- * message anglais du plugin quand la traduction fr_FR n'est pas installee
- * (wp-content/languages n'est pas versionne). Le message est traduit ici
- * et rendu explicite sur le format attendu.
+ * message du plugin, anglais quand sa traduction n'existe pas pour la
+ * langue (portugais). En francais, le message est
+ * explicite sur le format attendu ; dans les autres langues, la traduction
+ * reprend le message generique du plugin (rendu anglais, allemand et
+ * espagnol inchange).
  *
  * @param string $label Message du plugin.
  * @return string
  */
 function ditl_a11y_wpforms_tel_message_serveur( $label ) {
-	if ( is_admin() || ! ditl_page_est_francaise() ) {
+	if ( is_admin() ) {
 		return $label;
 	}
 
-	return 'Veuillez saisir un numéro sans point de séparation, par exemple 01 23 45 67 89.';
+	/* translators: message d'erreur du champ telephone (champ Nombre de WPForms). Hors francais, reprendre le message generique "Please enter a valid number." du plugin. */
+	return __( 'Veuillez saisir un numéro sans point de séparation, par exemple 01 23 45 67 89.', 'ditl' );
 }
 add_filter( 'wpforms_valid_number_label', 'ditl_a11y_wpforms_tel_message_serveur' );
 
@@ -658,24 +736,24 @@ function ditl_a11y_wpforms_asterisque( $label_html ) {
 		return $label_html;
 	}
 
-	$mention = ditl_page_est_francaise() ? 'obligatoire' : __( 'required', 'ditl' );
+	/* translators: mention lue apres l'intitule d'un champ obligatoire, entre parentheses. */
+	$mention = __( 'obligatoire', 'ditl' );
 
 	return ' <span class="wpforms-required-label" aria-hidden="true">*</span><span class="screen-reader-text"> (' . esc_html( $mention ) . ')</span>';
 }
 add_filter( 'wpforms_get_field_required_label', 'ditl_a11y_wpforms_asterisque', 11 );
 
 /**
- * Messages de validation du formulaire : francais et exemple de saisie.
+ * Messages de validation du formulaire : langue de la page et exemple de saisie.
  *
  * RGAA 11.11 / 11.10 : les messages de jQuery Validate sont transmis par
- * WPForms dans wpforms_settings (wp_localize_script). Sur les pages
- * francaises, ils sont poses ici en francais quelle que soit la traduction
- * installee (wp-content/languages/ n'est pas versionne : la traduction fr_FR
- * de WPForms presente en local n'est pas garantie sur les autres
- * environnements) ; le message de l'e-mail donne un exemple de format. Sur
- * les pages anglaises, seul le message de l'e-mail change (exemple ajoute).
- * Aucun texte n'est visible tant qu'aucune erreur n'est commise. Seules les
- * cles deja presentes sont remplacees.
+ * WPForms dans wpforms_settings (wp_localize_script). Ils sont poses ici
+ * dans la langue de la page, sans dependre de la traduction installee du
+ * plugin (WPForms n'a pas de traduction portugaise) ; le message de l'e-mail donne un exemple de
+ * format. Seules les cles emises par WPForms Lite sont traitees, et
+ * seulement si elles sont presentes. Aucun texte n'est visible tant
+ * qu'aucune erreur n'est commise. Les accolades ({suggestion}, {#},
+ * {count}, {limit}, {0}) sont remplacees par le script de WPForms.
  *
  * @param array $strings Chaines transmises au script front de WPForms.
  * @return array
@@ -685,50 +763,43 @@ function ditl_a11y_wpforms_messages( $strings ) {
 		return $strings;
 	}
 
-	if ( ditl_page_est_francaise() ) {
-		$francais = array(
-			'val_required'               => 'Ce champ est obligatoire.',
-			'val_email'                  => 'Veuillez saisir une adresse e-mail valide, par exemple prenom.nom@exemple.fr',
-			'val_email_suggestion'       => 'Vouliez-vous dire {suggestion} ?',
-			'val_email_suggestion_title' => 'Cliquez pour accepter cette suggestion.',
-			'val_email_restricted'       => 'Cette adresse e-mail n’est pas autorisée.',
-			'val_number'                 => 'Veuillez saisir un nombre valide.',
-			'val_number_positive'        => 'Veuillez saisir un nombre positif valide.',
-			'val_minimum_price'          => 'Le montant saisi est inférieur au minimum requis.',
-			'val_confirm'                => 'Les valeurs des deux champs ne correspondent pas.',
-			'val_checklimit'             => 'Vous avez dépassé le nombre de sélections autorisées : {#}.',
-			'val_limit_characters'       => '{count} caractères sur {limit} maximum.',
-			'val_limit_words'            => '{count} mots sur {limit} maximum.',
-			'val_min'                    => 'Veuillez saisir une valeur supérieure ou égale à {0}.',
-			'val_max'                    => 'Veuillez saisir une valeur inférieure ou égale à {0}.',
-			// Cles des champs de la version Pro : sans effet ici (WPForms
-			// Lite ne les emet pas), posees pour rester couvert si le
-			// client passe un jour a la version payante.
-			'val_phone'                  => 'Veuillez saisir un numéro de téléphone valide, par exemple 01 23 45 67 89.',
-			'val_url'                    => 'Veuillez saisir une adresse web valide, par exemple https://www.exemple.fr',
-			'val_fileextension'          => 'Ce type de fichier n’est pas autorisé.',
-			'val_filesize'               => 'Ce fichier dépasse la taille maximale autorisée.',
-			'val_time12h'                => 'Veuillez saisir une heure au format 12 heures, par exemple 09:30 am.',
-			'val_time24h'                => 'Veuillez saisir une heure au format 24 heures, par exemple 21:30.',
-			'val_time_limit'             => 'Veuillez saisir une heure comprise entre {minTime} et {maxTime}.',
-			'val_password_strength'      => 'Veuillez saisir un mot de passe plus robuste.',
-			'val_recaptcha_fail_msg'     => 'La vérification Google reCAPTCHA a échoué, veuillez réessayer plus tard.',
-			'val_turnstile_fail_msg'     => 'La vérification Cloudflare Turnstile a échoué, veuillez réessayer plus tard.',
-			'val_inputmask_incomplete'   => 'Veuillez remplir le champ au format attendu.',
-			'val_requiredpayment'        => 'Le paiement est obligatoire.',
-			'val_creditcard'             => 'Veuillez saisir un numéro de carte bancaire valide.',
-		);
-		foreach ( $francais as $cle => $message ) {
-			if ( isset( $strings[ $cle ] ) ) {
-				$strings[ $cle ] = $message;
-			}
+	$messages = array(
+		'val_required'               => __( 'Ce champ est obligatoire.', 'ditl' ),
+		'val_email'                  => __( 'Veuillez saisir une adresse e-mail valide, par exemple prenom.nom@exemple.fr', 'ditl' ),
+		/* translators: {suggestion} : adresse proposee par WPForms, a conserver telle quelle. */
+		'val_email_suggestion'       => __( 'Vouliez-vous dire {suggestion} ?', 'ditl' ),
+		'val_email_suggestion_title' => __( 'Cliquez pour accepter cette suggestion.', 'ditl' ),
+		'val_email_restricted'       => __( 'Cette adresse e-mail n’est pas autorisée.', 'ditl' ),
+		'val_number'                 => __( 'Veuillez saisir un nombre valide.', 'ditl' ),
+		'val_number_positive'        => __( 'Veuillez saisir un nombre positif valide.', 'ditl' ),
+		'val_minimum_price'          => __( 'Le montant saisi est inférieur au minimum requis.', 'ditl' ),
+		'val_confirm'                => __( 'Les valeurs des deux champs ne correspondent pas.', 'ditl' ),
+		/* translators: {#} : nombre maximal de choix, a conserver tel quel. */
+		'val_checklimit'             => __( 'Vous avez dépassé le nombre de sélections autorisées : {#}.', 'ditl' ),
+		/* translators: {count} et {limit} : nombres remplaces par WPForms, a conserver tels quels. */
+		'val_limit_characters'       => __( '{count} caractères sur {limit} maximum.', 'ditl' ),
+		/* translators: {count} et {limit} : nombres remplaces par WPForms, a conserver tels quels. */
+		'val_limit_words'            => __( '{count} mots sur {limit} maximum.', 'ditl' ),
+		/* translators: {0} : valeur minimale, a conserver telle quelle. */
+		'val_min'                    => __( 'Veuillez saisir une valeur supérieure ou égale à {0}.', 'ditl' ),
+		/* translators: {0} : valeur maximale, a conserver telle quelle. */
+		'val_max'                    => __( 'Veuillez saisir une valeur inférieure ou égale à {0}.', 'ditl' ),
+		'val_recaptcha_fail_msg'     => __( 'La vérification Google reCAPTCHA a échoué, veuillez réessayer plus tard.', 'ditl' ),
+		'val_turnstile_fail_msg'     => __( 'La vérification Cloudflare Turnstile a échoué, veuillez réessayer plus tard.', 'ditl' ),
+		'val_inputmask_incomplete'   => __( 'Veuillez remplir le champ au format attendu.', 'ditl' ),
+		'val_requiredpayment'        => __( 'Le paiement est obligatoire.', 'ditl' ),
+		'val_creditcard'             => __( 'Veuillez saisir un numéro de carte bancaire valide.', 'ditl' ),
+	);
+
+	// Texte brut : le script de WPForms reinjecte ces messages en HTML
+	// (jQuery Validate, suggestion d'e-mail) et le titre de la suggestion
+	// dans un attribut ; une traduction saisie dans String Translation ne
+	// doit pas pouvoir y glisser de balise.
+	foreach ( $messages as $cle => $message ) {
+		if ( isset( $strings[ $cle ] ) ) {
+			$message         = wp_strip_all_tags( $message );
+			$strings[ $cle ] = ( 'val_email_suggestion_title' === $cle ) ? esc_attr( $message ) : $message;
 		}
-
-		return $strings;
-	}
-
-	if ( ditl_page_est_anglaise() && isset( $strings['val_email'] ) ) {
-		$strings['val_email'] = 'Please enter a valid email address, for example first.last@example.com';
 	}
 
 	return $strings;

@@ -11,7 +11,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'DITL_THEME_VERSION', '0.40.1' );
+define( 'DITL_THEME_VERSION', '0.41.0' );
 
 /*
  * Metaboxes des gabarits sur mesure (remplacement progressif d'Elementor).
@@ -276,12 +276,11 @@ function ditl_query_dernieres_actus() {
 /**
  * Indique si la page rendue est en francais.
  *
- * Centralise le test de langue des libelles en dur du theme (site
- * multilingue sans fichiers de traduction du theme). Ne sert plus a aucune
- * variante de mise en page : une seule mise en page par gabarit pour toutes
- * les langues depuis l'harmonisation du 26/11/2026.
- * NB : cette logique sera revisitee en phase 2 (fichiers .po) ; ce helper
- * centralise seulement le point de decision.
+ * Ne sert plus aux textes : ceux du theme sont des chaines traduisibles du
+ * domaine 'ditl' (source francaise, languages/*.po) depuis le 30/11/2026, ni
+ * a la mise en page (une seule par gabarit depuis le 26/11/2026). Reste un
+ * seul usage : l'attribut lang="en" du sous-titre du bandeau de la page
+ * d'accueil francaise (page-templates/accueil.php, slogan laisse en anglais).
  *
  * @return bool True si la locale courante est francaise.
  */

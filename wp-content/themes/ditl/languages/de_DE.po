@@ -1,11 +1,11 @@
-# Traductions de l'interface de la boite a outils (theme DiTL), source francaise.
+# Traductions de l'interface du theme DiTL (boite a outils et textes du front), source francaise.
 # PREMIERE VERSION A FAIRE RELIRE par un locuteur natif avant mise en ligne.
-# Les chaines des ecrans d'administration (inc/boite/admin-*.php) restent en francais (non traduites).
+# Les chaines des ecrans d'administration restent en francais : non traduites (inc/boite/admin-*.php) ou absentes de ce fichier (import, metaboxes, reglementation).
 # Regenerer : wp i18n make-pot (voir .pot) puis completer ce fichier et wp i18n make-mo.
 msgid ""
 msgstr ""
 "Project-Id-Version: DiTL\n"
-"PO-Revision-Date: 2026-11-17 18:00+0000\n"
+"PO-Revision-Date: 2026-11-30 21:00+0000\n"
 "Last-Translator: DiTL\n"
 "Language-Team: Deutsch\n"
 "Language: de_DE\n"
@@ -1115,3 +1115,224 @@ msgstr "Mehr als 500 Elemente waren der Familie „%s“ zugeordnet: Nur die ers
 #, php-format
 msgid "Cette page utilise le gabarit « %s » : son contenu se modifie dans les champs ci-dessous (bannière et sections propres au gabarit), puis avec le bouton « Mettre à jour ». Ce gabarit n'a pas de zone de texte libre."
 msgstr "Diese Seite verwendet die Vorlage „%s“: Ihr Inhalt wird in den Feldern unten bearbeitet (Banner und Abschnitte der Vorlage) und dann mit der Schaltfläche „Aktualisieren“ gespeichert. Diese Vorlage hat keinen freien Textbereich."
+
+#. translators: %s : intitule de l'element de menu parent.
+#: inc/a11y.php:185
+#, php-format
+msgid "Sous-menu %s"
+msgstr "Untermenü %s"
+
+#: inc/a11y.php:208
+msgid "Aller au contenu"
+msgstr "Zum Inhalt springen"
+
+#: inc/a11y.php:227
+msgid "Navigation principale du site"
+msgstr "Primäre Website-Navigation"
+
+#: inc/a11y.php:251
+msgid "Permutateur du menu principal"
+msgstr "Hauptmenü-Umschalter"
+
+#: inc/a11y.php:327
+msgctxt "navigation entre articles"
+msgid "Article précédent"
+msgstr "Vorheriger Beitrag"
+
+#: inc/a11y.php:328
+msgctxt "navigation entre articles"
+msgid "Article suivant"
+msgstr "Nächster Beitrag"
+
+#: inc/a11y.php:329
+msgctxt "navigation entre articles"
+msgid "Articles"
+msgstr "Beiträge"
+
+#. translators: %s : titre de l'article vise, lu apres l'intitule visible du lien (le separateur fait partie de la chaine).
+#: inc/a11y.php:333
+#, php-format
+msgid " : %s"
+msgstr ": %s"
+
+#: inc/a11y.php:440
+msgid "Résultats de recherche pour :"
+msgstr "Suchergebnisse für:"
+
+#. translators: message d'erreur du champ telephone (champ Nombre de WPForms). Hors francais, reprendre le message generique "Please enter a valid number." du plugin.
+#: inc/a11y.php:716
+msgid "Veuillez saisir un numéro sans point de séparation, par exemple 01 23 45 67 89."
+msgstr "Bitte gib eine gültige Zahl ein."
+
+#. translators: mention lue apres l'intitule d'un champ obligatoire, entre parentheses.
+#: inc/a11y.php:739
+msgid "obligatoire"
+msgstr "Pflichtfeld"
+
+#: inc/a11y.php:767
+msgid "Ce champ est obligatoire."
+msgstr "Dieses Feld ist erforderlich."
+
+#: inc/a11y.php:768
+msgid "Veuillez saisir une adresse e-mail valide, par exemple prenom.nom@exemple.fr"
+msgstr "Bitte gib eine gültige E-Mail-Adresse ein."
+
+#. translators: {suggestion} : adresse proposee par WPForms, a conserver telle quelle.
+#: inc/a11y.php:770
+msgid "Vouliez-vous dire {suggestion} ?"
+msgstr "Meintest du {suggestion}?"
+
+#: inc/a11y.php:771
+msgid "Cliquez pour accepter cette suggestion."
+msgstr "Klicken, um diesen Vorschlag anzunehmen."
+
+#: inc/a11y.php:772
+msgid "Cette adresse e-mail n’est pas autorisée."
+msgstr "Diese E-Mail-Adresse ist nicht erlaubt."
+
+#: inc/a11y.php:773
+msgid "Veuillez saisir un nombre valide."
+msgstr "Bitte gib eine gültige Zahl ein."
+
+#: inc/a11y.php:774
+msgid "Veuillez saisir un nombre positif valide."
+msgstr "Bitte gib eine gültige Telefonnummer ein."
+
+#: inc/a11y.php:775
+msgid "Le montant saisi est inférieur au minimum requis."
+msgstr "Der eingegebene Betrag liegt unter dem erforderlichen Mindestbetrag."
+
+#: inc/a11y.php:776
+msgid "Les valeurs des deux champs ne correspondent pas."
+msgstr "Feld-Werte stimmen nicht überein."
+
+#. translators: {#} : nombre maximal de choix, a conserver tel quel.
+#: inc/a11y.php:778
+msgid "Vous avez dépassé le nombre de sélections autorisées : {#}."
+msgstr "Du hast die maximal erlaubte Anzahl von Auswahlmöglichkeiten überschritten: {#}."
+
+#. translators: {count} et {limit} : nombres remplaces par WPForms, a conserver tels quels.
+#: inc/a11y.php:780
+msgid "{count} caractères sur {limit} maximum."
+msgstr "{count} von maximal {limit} Zeichen."
+
+#. translators: {count} et {limit} : nombres remplaces par WPForms, a conserver tels quels.
+#: inc/a11y.php:782
+msgid "{count} mots sur {limit} maximum."
+msgstr "{count} von maximal {limit} Wörtern."
+
+#. translators: {0} : valeur minimale, a conserver telle quelle.
+#: inc/a11y.php:784
+msgid "Veuillez saisir une valeur supérieure ou égale à {0}."
+msgstr "Bitte gib einen Wert ein, der größer oder gleich {0} ist."
+
+#. translators: {0} : valeur maximale, a conserver telle quelle.
+#: inc/a11y.php:786
+msgid "Veuillez saisir une valeur inférieure ou égale à {0}."
+msgstr "Bitte gib einen Wert ein, der kleiner oder gleich {0} ist."
+
+#: inc/a11y.php:787
+msgid "La vérification Google reCAPTCHA a échoué, veuillez réessayer plus tard."
+msgstr "Google-reCAPTCHA-Prüfung gescheitert, bitte später erneut versuchen."
+
+#: inc/a11y.php:788
+msgid "La vérification Cloudflare Turnstile a échoué, veuillez réessayer plus tard."
+msgstr "Cloudflare-Turnstile-Verifizierung fehlgeschlagen, bitte versuche es später noch einmal."
+
+#: inc/a11y.php:789
+msgid "Veuillez remplir le champ au format attendu."
+msgstr "Bitte fülle das Feld im erforderlichen Format aus."
+
+#: inc/a11y.php:790
+msgid "Le paiement est obligatoire."
+msgstr "Zahlung ist erforderlich."
+
+#: inc/a11y.php:791
+msgid "Veuillez saisir un numéro de carte bancaire valide."
+msgstr "Bitte gib eine gültige Kreditkartennummer ein."
+
+#: inc/accessibilite.php:79
+msgid "Accessibilité : non conforme"
+msgstr "Barrierefreiheit: nicht konform"
+
+#: inc/accessibilite.php:80
+msgid "Accessibilité : partiellement conforme"
+msgstr "Barrierefreiheit: teilweise konform"
+
+#: inc/accessibilite.php:81
+msgid "Accessibilité : totalement conforme"
+msgstr "Barrierefreiheit: vollständig konform"
+
+#: inc/elearning.php:198
+msgid "Afficher le module en pleine page"
+msgstr "Modul ganzseitig anzeigen"
+
+#: inc/metaboxes/accueil.php:407
+#: page-templates/accueil.php:109
+msgid "Logos des partenaires"
+msgstr "Partnerlogos"
+
+#: inc/recherche.php:63
+msgid "Recherche"
+msgstr "Suche"
+
+#: inc/recherche.php:64
+msgid "Afficher la recherche"
+msgstr "Suchfeld anzeigen"
+
+#: inc/recherche.php:65
+msgid "Fermer la recherche"
+msgstr "Suchfeld schließen"
+
+#: inc/recherche.php:66
+msgid "Rechercher sur le site"
+msgstr "Website durchsuchen"
+
+#: inc/recherche.php:67
+msgid "Rechercher..."
+msgstr "Hier suchen..."
+
+#. translators: 1 : position de la diapositive, 2 : nombre de diapositives.
+#: page-templates/accueil.php:112
+#: page-templates/actualites.php:46
+#, php-format
+msgid "Diapositive %1$d sur %2$d"
+msgstr "Folie %1$d von %2$d"
+
+#: page-templates/accueil.php:113
+msgid "Logo précédent"
+msgstr "Vorheriges Logo"
+
+#: page-templates/accueil.php:114
+msgid "Logo suivant"
+msgstr "Nächstes Logo"
+
+#: page-templates/accueil.php:115
+#: page-templates/actualites.php:49
+msgid "Mettre en pause le défilement automatique"
+msgstr "Automatischen Bildlauf anhalten"
+
+#: page-templates/accueil.php:116
+#: page-templates/actualites.php:50
+msgid "Reprendre le défilement automatique"
+msgstr "Automatischen Bildlauf fortsetzen"
+
+#: page-templates/actualites.php:43
+msgid "Dernières actualités"
+msgstr "Neueste Nachrichten"
+
+#: page-templates/actualites.php:47
+msgctxt "carrousel des actualites"
+msgid "Article précédent"
+msgstr "Vorheriger Artikel"
+
+#: page-templates/actualites.php:48
+msgctxt "carrousel des actualites"
+msgid "Article suivant"
+msgstr "Nächster Artikel"
+
+#. translators: %s : titre de l'article.
+#: page-templates/actualites.php:52
+#, php-format
+msgid "Lire l'article : %s"
+msgstr "Artikel lesen: %s"

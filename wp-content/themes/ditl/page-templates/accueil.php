@@ -103,17 +103,17 @@ get_header(); ?>
 
 				$ditl_part_visible = ( '' !== $ditl_part_titre || '' !== trim( wp_strip_all_tags( $ditl_part_texte ) ) || array() !== $ditl_part_logo_ids );
 
-				// Libelles selon la langue de la page (site multilingue sans
-				// fichiers de traduction du theme : francais, sinon anglais).
-				$ditl_fr     = ditl_page_est_francaise();
+				// Libelles du carrousel des partenaires (chaines traduisibles,
+				// source francaise).
 				$ditl_labels = array(
-					'region' => $ditl_fr ? 'Logos des partenaires' : 'Partner logos',
-					'role'   => $ditl_fr ? 'carrousel' : 'carousel',
-					'slide'  => $ditl_fr ? 'Diapositive %1$d sur %2$d' : 'Slide %1$d of %2$d',
-					'prev'   => $ditl_fr ? 'Logo précédent' : 'Previous logo',
-					'next'   => $ditl_fr ? 'Logo suivant' : 'Next logo',
-					'pause'  => $ditl_fr ? 'Mettre en pause le défilement automatique' : 'Pause automatic sliding',
-					'resume' => $ditl_fr ? 'Reprendre le défilement automatique' : 'Resume automatic sliding',
+					'region' => __( 'Logos des partenaires', 'ditl' ),
+					'role'   => __( 'carrousel', 'ditl' ),
+					/* translators: 1 : position de la diapositive, 2 : nombre de diapositives. */
+					'slide'  => __( 'Diapositive %1$d sur %2$d', 'ditl' ),
+					'prev'   => __( 'Logo précédent', 'ditl' ),
+					'next'   => __( 'Logo suivant', 'ditl' ),
+					'pause'  => __( 'Mettre en pause le défilement automatique', 'ditl' ),
+					'resume' => __( 'Reprendre le défilement automatique', 'ditl' ),
 				);
 
 				// Passage anglais laisse en dur ("by" des cartes, comme sur le
@@ -155,7 +155,7 @@ get_header(); ?>
 								// Sous-titre en anglais sur la page francaise seulement
 								// (slogan du projet laisse en anglais) ; les pages ES,
 								// PT et DE ont un sous-titre traduit (RGAA 8.7).
-								'sous_titre_lang' => $ditl_fr ? 'en' : '',
+								'sous_titre_lang' => ditl_page_est_francaise() ? 'en' : '',
 								'bouton_texte'    => isset( $ditl_hero['bouton_texte'] ) ? (string) $ditl_hero['bouton_texte'] : '',
 								'bouton_url'      => isset( $ditl_hero['bouton_url'] ) ? (string) $ditl_hero['bouton_url'] : '',
 							)

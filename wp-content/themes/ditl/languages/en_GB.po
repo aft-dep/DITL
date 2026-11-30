@@ -1,11 +1,12 @@
-# Traductions de l'interface de la boite a outils (theme DiTL), source francaise.
+# Traductions de l'interface du theme DiTL (boite a outils et textes du front), source francaise.
 # Traduction anglaise (chaines du front et libelles du modele), a faire valider par le client.
-# Les chaines des ecrans d'administration (inc/boite/admin-*.php) restent en francais (non traduites).
+# Textes du front hors boite a outils : reprise a l'identique de l'anglais affiche avant le passage en gettext (theme, Astra, WPForms).
+# Les chaines des ecrans d'administration restent en francais : non traduites (inc/boite/admin-*.php) ou absentes de ce fichier (import, metaboxes, reglementation).
 # Regenerer : wp i18n make-pot (voir .pot) puis completer ce fichier et wp i18n make-mo.
 msgid ""
 msgstr ""
 "Project-Id-Version: DiTL\n"
-"PO-Revision-Date: 2026-11-17 18:00+0000\n"
+"PO-Revision-Date: 2026-11-30 21:00+0000\n"
 "Last-Translator: DiTL\n"
 "Language-Team: English (UK)\n"
 "Language: en_GB\n"
@@ -1114,3 +1115,224 @@ msgstr "More than 500 items were linked to the family “%s”: only the first 5
 #, php-format
 msgid "Cette page utilise le gabarit « %s » : son contenu se modifie dans les champs ci-dessous (bannière et sections propres au gabarit), puis avec le bouton « Mettre à jour ». Ce gabarit n'a pas de zone de texte libre."
 msgstr "This page uses the “%s” template: its content is edited in the fields below (banner and template sections), then saved with the “Update” button. This template has no free text area."
+
+#. translators: %s : intitule de l'element de menu parent.
+#: inc/a11y.php:185
+#, php-format
+msgid "Sous-menu %s"
+msgstr "Submenu %s"
+
+#: inc/a11y.php:208
+msgid "Aller au contenu"
+msgstr "Skip to content"
+
+#: inc/a11y.php:227
+msgid "Navigation principale du site"
+msgstr "Primary Site Navigation"
+
+#: inc/a11y.php:251
+msgid "Permutateur du menu principal"
+msgstr "Main menu toggle"
+
+#: inc/a11y.php:327
+msgctxt "navigation entre articles"
+msgid "Article précédent"
+msgstr "Previous Post"
+
+#: inc/a11y.php:328
+msgctxt "navigation entre articles"
+msgid "Article suivant"
+msgstr "Next Post"
+
+#: inc/a11y.php:329
+msgctxt "navigation entre articles"
+msgid "Articles"
+msgstr "Posts"
+
+#. translators: %s : titre de l'article vise, lu apres l'intitule visible du lien (le separateur fait partie de la chaine).
+#: inc/a11y.php:333
+#, php-format
+msgid " : %s"
+msgstr ": %s"
+
+#: inc/a11y.php:440
+msgid "Résultats de recherche pour :"
+msgstr "Search Results for:"
+
+#. translators: message d'erreur du champ telephone (champ Nombre de WPForms). Hors francais, reprendre le message generique "Please enter a valid number." du plugin.
+#: inc/a11y.php:716
+msgid "Veuillez saisir un numéro sans point de séparation, par exemple 01 23 45 67 89."
+msgstr "Please enter a valid number."
+
+#. translators: mention lue apres l'intitule d'un champ obligatoire, entre parentheses.
+#: inc/a11y.php:739
+msgid "obligatoire"
+msgstr "required"
+
+#: inc/a11y.php:767
+msgid "Ce champ est obligatoire."
+msgstr "This field is required."
+
+#: inc/a11y.php:768
+msgid "Veuillez saisir une adresse e-mail valide, par exemple prenom.nom@exemple.fr"
+msgstr "Please enter a valid email address, for example first.last@example.com"
+
+#. translators: {suggestion} : adresse proposee par WPForms, a conserver telle quelle.
+#: inc/a11y.php:770
+msgid "Vouliez-vous dire {suggestion} ?"
+msgstr "Did you mean {suggestion}?"
+
+#: inc/a11y.php:771
+msgid "Cliquez pour accepter cette suggestion."
+msgstr "Click to accept this suggestion."
+
+#: inc/a11y.php:772
+msgid "Cette adresse e-mail n’est pas autorisée."
+msgstr "This email address is not allowed."
+
+#: inc/a11y.php:773
+msgid "Veuillez saisir un nombre valide."
+msgstr "Please enter a valid number."
+
+#: inc/a11y.php:774
+msgid "Veuillez saisir un nombre positif valide."
+msgstr "Please enter a valid positive number."
+
+#: inc/a11y.php:775
+msgid "Le montant saisi est inférieur au minimum requis."
+msgstr "Amount entered is less than the required minimum."
+
+#: inc/a11y.php:776
+msgid "Les valeurs des deux champs ne correspondent pas."
+msgstr "Field values do not match."
+
+#. translators: {#} : nombre maximal de choix, a conserver tel quel.
+#: inc/a11y.php:778
+msgid "Vous avez dépassé le nombre de sélections autorisées : {#}."
+msgstr "You have exceeded the number of allowed selections: {#}."
+
+#. translators: {count} et {limit} : nombres remplaces par WPForms, a conserver tels quels.
+#: inc/a11y.php:780
+msgid "{count} caractères sur {limit} maximum."
+msgstr "{count} of {limit} max characters."
+
+#. translators: {count} et {limit} : nombres remplaces par WPForms, a conserver tels quels.
+#: inc/a11y.php:782
+msgid "{count} mots sur {limit} maximum."
+msgstr "{count} of {limit} max words."
+
+#. translators: {0} : valeur minimale, a conserver telle quelle.
+#: inc/a11y.php:784
+msgid "Veuillez saisir une valeur supérieure ou égale à {0}."
+msgstr "Please enter a value greater than or equal to {0}."
+
+#. translators: {0} : valeur maximale, a conserver telle quelle.
+#: inc/a11y.php:786
+msgid "Veuillez saisir une valeur inférieure ou égale à {0}."
+msgstr "Please enter a value less than or equal to {0}."
+
+#: inc/a11y.php:787
+msgid "La vérification Google reCAPTCHA a échoué, veuillez réessayer plus tard."
+msgstr "Google reCAPTCHA verification failed, please try again later."
+
+#: inc/a11y.php:788
+msgid "La vérification Cloudflare Turnstile a échoué, veuillez réessayer plus tard."
+msgstr "Cloudflare Turnstile verification failed, please try again later."
+
+#: inc/a11y.php:789
+msgid "Veuillez remplir le champ au format attendu."
+msgstr "Please fill out the field in required format."
+
+#: inc/a11y.php:790
+msgid "Le paiement est obligatoire."
+msgstr "Payment is required."
+
+#: inc/a11y.php:791
+msgid "Veuillez saisir un numéro de carte bancaire valide."
+msgstr "Please enter a valid credit card number."
+
+#: inc/accessibilite.php:79
+msgid "Accessibilité : non conforme"
+msgstr "Accessibility: not compliant"
+
+#: inc/accessibilite.php:80
+msgid "Accessibilité : partiellement conforme"
+msgstr "Accessibility: partially compliant"
+
+#: inc/accessibilite.php:81
+msgid "Accessibilité : totalement conforme"
+msgstr "Accessibility: fully compliant"
+
+#: inc/elearning.php:198
+msgid "Afficher le module en pleine page"
+msgstr "Open the module in full-page view"
+
+#: inc/metaboxes/accueil.php:407
+#: page-templates/accueil.php:109
+msgid "Logos des partenaires"
+msgstr "Partner logos"
+
+#: inc/recherche.php:63
+msgid "Recherche"
+msgstr "Search"
+
+#: inc/recherche.php:64
+msgid "Afficher la recherche"
+msgstr "Show the search field"
+
+#: inc/recherche.php:65
+msgid "Fermer la recherche"
+msgstr "Close the search field"
+
+#: inc/recherche.php:66
+msgid "Rechercher sur le site"
+msgstr "Search the site"
+
+#: inc/recherche.php:67
+msgid "Rechercher..."
+msgstr "Search here..."
+
+#. translators: 1 : position de la diapositive, 2 : nombre de diapositives.
+#: page-templates/accueil.php:112
+#: page-templates/actualites.php:46
+#, php-format
+msgid "Diapositive %1$d sur %2$d"
+msgstr "Slide %1$d of %2$d"
+
+#: page-templates/accueil.php:113
+msgid "Logo précédent"
+msgstr "Previous logo"
+
+#: page-templates/accueil.php:114
+msgid "Logo suivant"
+msgstr "Next logo"
+
+#: page-templates/accueil.php:115
+#: page-templates/actualites.php:49
+msgid "Mettre en pause le défilement automatique"
+msgstr "Pause automatic sliding"
+
+#: page-templates/accueil.php:116
+#: page-templates/actualites.php:50
+msgid "Reprendre le défilement automatique"
+msgstr "Resume automatic sliding"
+
+#: page-templates/actualites.php:43
+msgid "Dernières actualités"
+msgstr "Latest news"
+
+#: page-templates/actualites.php:47
+msgctxt "carrousel des actualites"
+msgid "Article précédent"
+msgstr "Previous post"
+
+#: page-templates/actualites.php:48
+msgctxt "carrousel des actualites"
+msgid "Article suivant"
+msgstr "Next post"
+
+#. translators: %s : titre de l'article.
+#: page-templates/actualites.php:52
+#, php-format
+msgid "Lire l'article : %s"
+msgstr "Read the post: %s"

@@ -2,14 +2,14 @@
 # This file is distributed under the same license as the DiTL theme.
 msgid ""
 msgstr ""
-"Project-Id-Version: DiTL 0.38.0\n"
+"Project-Id-Version: DiTL 0.41.0\n"
 "Report-Msgid-Bugs-To: \n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: DiTL\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-17T14:55:29+00:00\n"
+"POT-Creation-Date: 2026-11-30T20:25:57+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: ditl\n"
@@ -55,6 +55,153 @@ msgstr ""
 msgid "Revenir à la page d'accueil"
 msgstr ""
 
+#. translators: %s : intitule de l'element de menu parent.
+#: inc/a11y.php:185
+#, php-format
+msgid "Sous-menu %s"
+msgstr ""
+
+#: inc/a11y.php:208
+msgid "Aller au contenu"
+msgstr ""
+
+#: inc/a11y.php:227
+msgid "Navigation principale du site"
+msgstr ""
+
+#: inc/a11y.php:251
+msgid "Permutateur du menu principal"
+msgstr ""
+
+#: inc/a11y.php:327
+msgctxt "navigation entre articles"
+msgid "Article précédent"
+msgstr ""
+
+#: inc/a11y.php:328
+msgctxt "navigation entre articles"
+msgid "Article suivant"
+msgstr ""
+
+#: inc/a11y.php:329
+msgctxt "navigation entre articles"
+msgid "Articles"
+msgstr ""
+
+#. translators: %s : titre de l'article vise, lu apres l'intitule visible du lien (le separateur fait partie de la chaine).
+#: inc/a11y.php:333
+#, php-format
+msgid " : %s"
+msgstr ""
+
+#: inc/a11y.php:440
+msgid "Résultats de recherche pour :"
+msgstr ""
+
+#. translators: message d'erreur du champ telephone (champ Nombre de WPForms). Hors francais, reprendre le message generique "Please enter a valid number." du plugin.
+#: inc/a11y.php:716
+msgid "Veuillez saisir un numéro sans point de séparation, par exemple 01 23 45 67 89."
+msgstr ""
+
+#. translators: mention lue apres l'intitule d'un champ obligatoire, entre parentheses.
+#: inc/a11y.php:739
+msgid "obligatoire"
+msgstr ""
+
+#: inc/a11y.php:767
+msgid "Ce champ est obligatoire."
+msgstr ""
+
+#: inc/a11y.php:768
+msgid "Veuillez saisir une adresse e-mail valide, par exemple prenom.nom@exemple.fr"
+msgstr ""
+
+#. translators: {suggestion} : adresse proposee par WPForms, a conserver telle quelle.
+#: inc/a11y.php:770
+msgid "Vouliez-vous dire {suggestion} ?"
+msgstr ""
+
+#: inc/a11y.php:771
+msgid "Cliquez pour accepter cette suggestion."
+msgstr ""
+
+#: inc/a11y.php:772
+msgid "Cette adresse e-mail n’est pas autorisée."
+msgstr ""
+
+#: inc/a11y.php:773
+msgid "Veuillez saisir un nombre valide."
+msgstr ""
+
+#: inc/a11y.php:774
+msgid "Veuillez saisir un nombre positif valide."
+msgstr ""
+
+#: inc/a11y.php:775
+msgid "Le montant saisi est inférieur au minimum requis."
+msgstr ""
+
+#: inc/a11y.php:776
+msgid "Les valeurs des deux champs ne correspondent pas."
+msgstr ""
+
+#. translators: {#} : nombre maximal de choix, a conserver tel quel.
+#: inc/a11y.php:778
+msgid "Vous avez dépassé le nombre de sélections autorisées : {#}."
+msgstr ""
+
+#. translators: {count} et {limit} : nombres remplaces par WPForms, a conserver tels quels.
+#: inc/a11y.php:780
+msgid "{count} caractères sur {limit} maximum."
+msgstr ""
+
+#. translators: {count} et {limit} : nombres remplaces par WPForms, a conserver tels quels.
+#: inc/a11y.php:782
+msgid "{count} mots sur {limit} maximum."
+msgstr ""
+
+#. translators: {0} : valeur minimale, a conserver telle quelle.
+#: inc/a11y.php:784
+msgid "Veuillez saisir une valeur supérieure ou égale à {0}."
+msgstr ""
+
+#. translators: {0} : valeur maximale, a conserver telle quelle.
+#: inc/a11y.php:786
+msgid "Veuillez saisir une valeur inférieure ou égale à {0}."
+msgstr ""
+
+#: inc/a11y.php:787
+msgid "La vérification Google reCAPTCHA a échoué, veuillez réessayer plus tard."
+msgstr ""
+
+#: inc/a11y.php:788
+msgid "La vérification Cloudflare Turnstile a échoué, veuillez réessayer plus tard."
+msgstr ""
+
+#: inc/a11y.php:789
+msgid "Veuillez remplir le champ au format attendu."
+msgstr ""
+
+#: inc/a11y.php:790
+msgid "Le paiement est obligatoire."
+msgstr ""
+
+#: inc/a11y.php:791
+msgid "Veuillez saisir un numéro de carte bancaire valide."
+msgstr ""
+
+#: inc/accessibilite.php:79
+msgid "Accessibilité : non conforme"
+msgstr ""
+
+#: inc/accessibilite.php:80
+msgid "Accessibilité : partiellement conforme"
+msgstr ""
+
+#: inc/accessibilite.php:81
+msgid "Accessibilité : totalement conforme"
+msgstr ""
+
 #. translators: %d : numero d'ordre du fabricant.
 #: inc/boite/admin-fiche.php:233
 #, php-format
@@ -97,28 +244,28 @@ msgstr ""
 
 #. translators: 1 : ratio de contraste (ex. 8,59), 2 : couleur du texte (ex. texte noir).
 #: inc/boite/admin-fiche.php:245
-#: inc/boite/admin-termes.php:443
+#: inc/boite/admin-termes.php:452
 #, php-format
 msgid "Contraste du texte : %1$s:1 (%2$s, choisi automatiquement)."
 msgstr ""
 
 #: inc/boite/admin-fiche.php:246
-#: inc/boite/admin-termes.php:436
+#: inc/boite/admin-termes.php:445
 msgid "texte bleu de la charte"
 msgstr ""
 
 #: inc/boite/admin-fiche.php:247
-#: inc/boite/admin-termes.php:437
+#: inc/boite/admin-termes.php:446
 msgid "texte blanc"
 msgstr ""
 
 #: inc/boite/admin-fiche.php:248
-#: inc/boite/admin-termes.php:438
+#: inc/boite/admin-termes.php:447
 msgid "texte noir"
 msgstr ""
 
 #: inc/boite/admin-fiche.php:249
-#: inc/boite/admin-termes.php:431
+#: inc/boite/admin-termes.php:440
 msgid "Aucune couleur : le badge garde le style par défaut."
 msgstr ""
 
@@ -127,7 +274,7 @@ msgid "Couleur non valide : saisir un code hexadécimal, ex. #00b0cf."
 msgstr ""
 
 #: inc/boite/admin-fiche.php:251
-#: inc/boite/admin-termes.php:533
+#: inc/boite/admin-termes.php:542
 msgid "Exemple"
 msgstr ""
 
@@ -181,6 +328,7 @@ msgid "Descendre"
 msgstr ""
 
 #: inc/boite/admin-fiche.php:524
+#: inc/metaboxes/banniere.php:279
 msgid "Supprimer"
 msgstr ""
 
@@ -323,110 +471,117 @@ msgid "Chaque élément est à créer dans toutes les langues du site et à reli
 msgstr ""
 
 #. translators: 1 : code, 2 : liste des elements qui l'utilisent, 3 : conclusion.
-#: inc/boite/admin-termes.php:287
+#: inc/boite/admin-termes.php:285
 #, php-format
 msgid "Le code « %1$s » est déjà utilisé par %2$s dans cette liste. %3$s"
 msgstr ""
 
-#: inc/boite/admin-termes.php:407
-#: inc/boite/admin-termes.php:1422
+#: inc/boite/admin-termes.php:416
+#: inc/boite/admin-termes.php:1491
 msgid "Aucune famille"
 msgstr ""
 
 #. translators: %s : code de la famille enregistree.
-#: inc/boite/admin-termes.php:415
-#: inc/boite/admin-termes.php:1429
+#: inc/boite/admin-termes.php:424
+#: inc/boite/admin-termes.php:1498
 #, php-format
 msgid "%s (famille introuvable)"
 msgstr ""
 
-#: inc/boite/admin-termes.php:461
+#: inc/boite/admin-termes.php:470
 msgid "Choisir la couleur dans la palette"
 msgstr ""
 
-#: inc/boite/admin-termes.php:479
+#: inc/boite/admin-termes.php:488
 msgid "Identifiant neutre, identique dans toutes les langues, utilisé par l'import et les adresses du questionnaire. Minuscules, chiffres, « _ » et « - »."
 msgstr ""
 
-#: inc/boite/admin-termes.php:482
+#: inc/boite/admin-termes.php:491
 msgid "Laisser vide pour le remplir automatiquement (code de la traduction liée, sinon déduit du libellé)."
 msgstr ""
 
-#: inc/boite/admin-termes.php:483
+#: inc/boite/admin-termes.php:492
 msgid "À ne pas modifier une fois le site en ligne : les adresses déjà partagées et les statistiques en dépendent. Le changement s'applique aussi aux traductions."
 msgstr ""
 
-#: inc/boite/admin-termes.php:487
+#: inc/boite/admin-termes.php:496
 msgid "Rang dans les listes du questionnaire et des filtres : les plus petits nombres en premier, à égalité par ordre alphabétique. 0 par défaut."
 msgstr ""
 
-#: inc/boite/admin-termes.php:491
+#: inc/boite/admin-termes.php:500
 msgid "Famille de métiers (première question du questionnaire) à laquelle ce métier appartient, identique dans toutes les langues. Dans les résultats, le filtre « Métiers » ne propose que les métiers de la famille choisie ; sans famille, le métier n'apparaît que dans « Voir tous les outils »."
 msgstr ""
 
-#: inc/boite/admin-termes.php:494
+#: inc/boite/admin-termes.php:503
 msgid "Code hexadécimal, ex. #00b0cf. Laisser vide : badge sans couleur. La couleur du texte (bleu de la charte, noir ou blanc) est choisie automatiquement pour rester lisible (contraste d'au moins 4,5:1)."
 msgstr ""
 
-#: inc/boite/admin-termes.php:514
-#: inc/boite/admin-termes.php:563
-#: inc/boite/admin-termes.php:1343
-#: inc/boite/admin-termes.php:1359
-#: inc/boite/admin-termes.php:1376
+#: inc/boite/admin-termes.php:523
+#: inc/boite/admin-termes.php:572
+#: inc/boite/admin-termes.php:1412
+#: inc/boite/admin-termes.php:1428
+#: inc/boite/admin-termes.php:1445
+#: inc/import/admin.php:286
 msgid "Code"
 msgstr ""
 
-#: inc/boite/admin-termes.php:515
+#: inc/boite/admin-termes.php:524
 msgid "automatique"
 msgstr ""
 
-#: inc/boite/admin-termes.php:519
-#: inc/boite/admin-termes.php:571
+#: inc/boite/admin-termes.php:528
+#: inc/boite/admin-termes.php:580
 msgid "Ordre d'affichage"
 msgstr ""
 
-#: inc/boite/admin-termes.php:525
-#: inc/boite/admin-termes.php:579
+#: inc/boite/admin-termes.php:534
+#: inc/boite/admin-termes.php:588
 msgid "Famille de métiers"
 msgstr ""
 
-#: inc/boite/admin-termes.php:532
-#: inc/boite/admin-termes.php:588
+#: inc/boite/admin-termes.php:541
+#: inc/boite/admin-termes.php:597
 msgid "Couleur du badge"
 msgstr ""
 
 #. translators: 1 : code saisi, 2 : code retenu.
-#: inc/boite/admin-termes.php:661
+#: inc/boite/admin-termes.php:670
 #, php-format
 msgid "Le code « %1$s » a été normalisé en « %2$s » (minuscules, chiffres, « _ » et « - » uniquement)."
 msgstr ""
 
 #. translators: 1 : code saisi, 2 : code des traductions.
-#: inc/boite/admin-termes.php:675
+#: inc/boite/admin-termes.php:684
 #, php-format
 msgid "Le code « %1$s » n'a pas été retenu : une traduction porte le même code que l'élément d'origine (« %2$s »). Pour changer le code de tout le groupe, modifiez-le une fois l'élément créé."
 msgstr ""
 
-#: inc/boite/admin-termes.php:685
+#: inc/boite/admin-termes.php:694
 msgid "Il a tout de même été repris des traductions : corrigez le code de l'un des deux éléments."
 msgstr ""
 
 #. translators: %s : code conserve.
-#: inc/boite/admin-termes.php:703
+#: inc/boite/admin-termes.php:712
 #, php-format
 msgid "Le code ne peut pas être vidé : le code « %s » a été conservé."
 msgstr ""
 
-#: inc/boite/admin-termes.php:724
+#: inc/boite/admin-termes.php:733
 msgid "Il n'a pas été enregistré : un code automatique a été attribué, à vérifier dans la colonne Code."
 msgstr ""
 
-#: inc/boite/admin-termes.php:725
+#: inc/boite/admin-termes.php:734
 msgid "Il n'a pas été enregistré : l'ancien code est conservé."
 msgstr ""
 
+#. translators: %s : ancien code de la famille.
+#: inc/boite/admin-termes.php:848
+#, php-format
+msgid "Plus de 500 éléments étaient rattachés à la famille « %s » : seuls les 500 premiers ont été mis à jour, vérifiez la famille des autres."
+msgstr ""
+
 #. translators: 1 : nombre d'elements, 2 : ancien code, 3 : nouveau code.
-#: inc/boite/admin-termes.php:793
+#: inc/boite/admin-termes.php:858
 #, php-format
 msgid "%1$s élément rattaché à la famille « %2$s » a été rattaché au nouveau code « %3$s »."
 msgid_plural "%1$s éléments rattachés à la famille « %2$s » ont été rattachés au nouveau code « %3$s »."
@@ -434,70 +589,71 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %s : code saisi.
-#: inc/boite/admin-termes.php:836
+#: inc/boite/admin-termes.php:901
 #, php-format
 msgid "Famille « %s » introuvable dans la liste des familles de métiers : la famille n'a pas été modifiée."
 msgstr ""
 
-#: inc/boite/admin-termes.php:849
+#: inc/boite/admin-termes.php:914
 msgid "Aucune famille de métiers choisie : ce métier n'apparaîtra que dans « Voir tous les outils », jamais dans les filtres des résultats."
 msgstr ""
 
 #. translators: %s : valeur saisie.
-#: inc/boite/admin-termes.php:876
+#: inc/boite/admin-termes.php:941
 #, php-format
 msgid "Ordre d'affichage non valide (« %s ») : 0 a été enregistré."
 msgstr ""
 
 #. translators: %s : valeur saisie.
-#: inc/boite/admin-termes.php:906
+#: inc/boite/admin-termes.php:971
 #, php-format
 msgid "Couleur non valide (« %s ») : saisir un code hexadécimal, ex. #00b0cf. La couleur n'a pas été modifiée."
 msgstr ""
 
-#: inc/boite/admin-termes.php:1098
+#: inc/boite/admin-termes.php:1163
 msgid "Ce code a été déduit du libellé : modifiez-le sur l'un des deux éléments."
 msgstr ""
 
-#: inc/boite/admin-termes.php:1121
+#: inc/boite/admin-termes.php:1186
 msgid "Élément ajouté, avec un avertissement :"
 msgstr ""
 
-#: inc/boite/admin-termes.php:1175
+#: inc/boite/admin-termes.php:1240
 msgid "Cette liste n'a qu'un niveau : un élément ne peut pas avoir de parent."
 msgstr ""
 
-#: inc/boite/admin-termes.php:1181
+#: inc/boite/admin-termes.php:1246
 msgid "Le parent choisi est déjà un élément de second niveau : choisissez un élément de premier niveau."
 msgstr ""
 
-#: inc/boite/admin-termes.php:1197
+#: inc/boite/admin-termes.php:1266
 msgid "Cet élément a des sous-éléments : il ne peut pas être rattaché à un parent."
 msgstr ""
 
-#: inc/boite/admin-termes.php:1255
+#: inc/boite/admin-termes.php:1324
 msgid "Le parent n'a pas été modifié."
 msgstr ""
 
-#: inc/boite/admin-termes.php:1344
-#: inc/boite/admin-termes.php:1360
-#: inc/boite/admin-termes.php:1377
+#: inc/boite/admin-termes.php:1413
+#: inc/boite/admin-termes.php:1429
+#: inc/boite/admin-termes.php:1446
+#: inc/reglementation.php:531
 msgid "Ordre"
 msgstr ""
 
-#: inc/boite/admin-termes.php:1361
+#: inc/boite/admin-termes.php:1430
 msgid "Couleur"
 msgstr ""
 
-#: inc/boite/admin-termes.php:1378
+#: inc/boite/admin-termes.php:1447
 msgid "Famille"
 msgstr ""
 
-#: inc/boite/admin-termes.php:1410
+#: inc/boite/admin-termes.php:1479
 msgid "Aucun code"
 msgstr ""
 
-#: inc/boite/admin-termes.php:1439
+#: inc/boite/admin-termes.php:1508
 msgid "Aucune couleur"
 msgstr ""
 
@@ -608,7 +764,7 @@ msgstr ""
 msgid "Tous les outils"
 msgstr ""
 
-#: inc/boite/front.php:456
+#: inc/boite/front.php:463
 #: inc/boite/modele.php:109
 #: single-ditl_ressource.php:327
 msgid "Environnement"
@@ -616,34 +772,34 @@ msgid_plural "Environnements"
 msgstr[0] ""
 msgstr[1] ""
 
-#: inc/boite/front.php:514
+#: inc/boite/front.php:521
 msgid "(voir tous les outils pour ce métier)"
 msgstr ""
 
-#: inc/boite/front.php:576
+#: inc/boite/front.php:583
 msgid "Environnement :"
 msgstr ""
 
-#: inc/boite/front.php:654
+#: inc/boite/front.php:661
 msgid "Fil d'Ariane"
 msgstr ""
 
-#: inc/boite/front.php:686
+#: inc/boite/front.php:693
 msgctxt "fenetre de la boite a outils"
 msgid "Fermer"
 msgstr ""
 
-#: inc/boite/front.php:836
+#: inc/boite/front.php:843
 #: inc/boite/modele.php:108
 msgid "Environnements"
 msgstr ""
 
-#: inc/boite/front.php:837
+#: inc/boite/front.php:844
 #: inc/boite/modele.php:132
 msgid "Métiers"
 msgstr ""
 
-#: inc/boite/front.php:915
+#: inc/boite/front.php:924
 msgid "Autres métiers"
 msgstr ""
 
@@ -700,6 +856,7 @@ msgid "Métiers précis (ex. cariste, conducteur autocar), rattachés chacun à 
 msgstr ""
 
 #: inc/boite/modele.php:182
+#: inc/import/admin.php:453
 msgid "Fiches outils"
 msgstr ""
 
@@ -790,6 +947,7 @@ msgid "Ajouter"
 msgstr ""
 
 #: inc/boite/modele.php:232
+#: inc/import/admin.php:290
 msgid "Libellé"
 msgstr ""
 
@@ -802,6 +960,7 @@ msgid "Parent (niveau 1) :"
 msgstr ""
 
 #: inc/boite/modele.php:235
+#: inc/recherche.php:68
 msgid "Rechercher"
 msgstr ""
 
@@ -848,8 +1007,1395 @@ msgstr ""
 msgid "%1$s, page %2$s"
 msgstr ""
 
+#. translators: %s : nom du gabarit de la page.
+#: inc/editeur-pages.php:116
+#, php-format
+msgid "Cette page utilise le gabarit « %s » : son contenu se modifie dans les champs ci-dessous (bannière et sections propres au gabarit), puis avec le bouton « Mettre à jour ». Ce gabarit n'a pas de zone de texte libre."
+msgstr ""
+
+#: inc/elearning.php:198
+msgid "Afficher le module en pleine page"
+msgstr ""
+
+#: inc/import/admin.php:86
+msgid "Import abandonné : les fichiers envoyés ont été supprimés."
+msgstr ""
+
+#: inc/import/admin.php:87
+msgid "Abandon impossible pour l'instant : un lot de cet import est en cours d'exécution. Attendre la fin du lot puis réessayer."
+msgstr ""
+
+#: inc/import/admin.php:88
+msgid "Envoi refusé : fichier trop volumineux pour le serveur. Pour les images, utiliser la Médiathèque puis envoyer le CSV seul."
+msgstr ""
+
+#: inc/import/admin.php:89
+msgid "Aucun fichier CSV reçu."
+msgstr ""
+
+#: inc/import/admin.php:90
+msgid "Type de fichier refusé : un fichier .csv est attendu (et une archive .zip pour les images)."
+msgstr ""
+
+#: inc/import/admin.php:91
+msgid "Choisir le type de fichier (référentiels ou fiches)."
+msgstr ""
+
+#: inc/import/admin.php:92
+msgid "Envoi du fichier impossible. Réessayer."
+msgstr ""
+
+#: inc/import/admin.php:93
+msgid "Dossier de travail impossible à créer (droits du dossier des médias)."
+msgstr ""
+
+#: inc/import/admin.php:94
+msgid "Cet import n'existe plus (terminé, abandonné ou de plus de 24 heures)."
+msgstr ""
+
+#: inc/import/admin.php:108
+#: inc/import/admin.php:345
+msgid "Importer des fiches outils"
+msgstr ""
+
+#: inc/import/admin.php:109
+msgid "Importer"
+msgstr ""
+
+#. translators: 1: lignes traitees, 2: total.
+#: inc/import/admin.php:178
+#, php-format
+msgid "Lignes traitées : %1$s sur %2$s."
+msgstr ""
+
+#: inc/import/admin.php:179
+msgid "Import en cours, ne pas fermer cette page."
+msgstr ""
+
+#: inc/import/admin.php:180
+msgid "Un lot est déjà en cours d'exécution, nouvelle tentative dans quelques secondes."
+msgstr ""
+
+#: inc/import/admin.php:181
+msgid "L'import s'est interrompu. Les lignes déjà traitées sont enregistrées : relancer pour reprendre."
+msgstr ""
+
+#: inc/import/admin.php:182
+msgid "Erreur de communication avec le serveur. Relancer pour reprendre (les lignes déjà traitées ne sont pas refaites)."
+msgstr ""
+
+#: inc/import/admin.php:183
+msgid "Session expirée : reconnectez-vous puis relancez l'import (il reprendra là où il s'est arrêté)."
+msgstr ""
+
+#: inc/import/admin.php:184
+#: inc/import/admin.php:639
+msgid "Reprendre l'import"
+msgstr ""
+
+#: inc/import/admin.php:185
+msgid "L'import est en cours : quitter la page l'interrompt."
+msgstr ""
+
+#: inc/import/admin.php:186
+msgid "Rapport final de l'import"
+msgstr ""
+
+#: inc/import/admin.php:187
+msgid "Import terminé. Le dossier de travail a été supprimé."
+msgstr ""
+
+#: inc/import/admin.php:188
+msgid "Nouvel import"
+msgstr ""
+
+#: inc/import/admin.php:190
+msgid "Lignes"
+msgstr ""
+
+#: inc/import/admin.php:191
+msgid "Créées"
+msgstr ""
+
+#: inc/import/admin.php:192
+msgid "Mises à jour"
+msgstr ""
+
+#: inc/import/admin.php:193
+msgid "Inchangées"
+msgstr ""
+
+#: inc/import/admin.php:194
+msgid "Ignorées"
+msgstr ""
+
+#: inc/import/admin.php:195
+msgid "Rejetées (erreur)"
+msgstr ""
+
+#: inc/import/admin.php:196
+msgid "Échecs"
+msgstr ""
+
+#: inc/import/admin.php:197
+msgid "Lignes avec avertissement"
+msgstr ""
+
+#: inc/import/admin.php:199
+#: inc/import/admin.php:591
+msgid "Messages sur le fichier"
+msgstr ""
+
+#: inc/import/admin.php:200
+#: inc/import/admin.php:596
+msgid "Contrôles par fiche (group_id)"
+msgstr ""
+
+#: inc/import/admin.php:201
+#: inc/import/admin.php:286
+msgid "Groupe"
+msgstr ""
+
+#: inc/import/admin.php:202
+msgid "Lignes avec erreur, avertissement ou information"
+msgstr ""
+
+#: inc/import/admin.php:203
+#: inc/import/admin.php:619
+msgid "Aucune ligne avec erreur ou avertissement."
+msgstr ""
+
+#: inc/import/admin.php:205
+#: inc/import/admin.php:284
+msgid "Ligne"
+msgstr ""
+
+#: inc/import/admin.php:206
+msgid "Id ou code"
+msgstr ""
+
+#: inc/import/admin.php:207
+#: inc/import/admin.php:288
+msgid "Langue"
+msgstr ""
+
+#: inc/import/admin.php:208
+msgid "Titre ou libellé"
+msgstr ""
+
+#: inc/import/admin.php:209
+#: inc/import/admin.php:291
+msgid "Résultat"
+msgstr ""
+
+#: inc/import/admin.php:210
+#: inc/import/admin.php:292
+msgid "Messages"
+msgstr ""
+
+#: inc/import/admin.php:213
+#: inc/import/admin.php:239
+msgid "Erreur"
+msgstr ""
+
+#: inc/import/admin.php:214
+#: inc/import/admin.php:240
+msgid "Avertissement"
+msgstr ""
+
+#: inc/import/admin.php:215
+#: inc/import/admin.php:241
+msgid "Information"
+msgstr ""
+
+#: inc/import/admin.php:218
+msgid "créée"
+msgstr ""
+
+#: inc/import/admin.php:219
+msgid "mise à jour"
+msgstr ""
+
+#: inc/import/admin.php:220
+msgid "inchangée"
+msgstr ""
+
+#: inc/import/admin.php:221
+msgid "ignorée"
+msgstr ""
+
+#: inc/import/admin.php:222
+msgid "rejetée (erreur)"
+msgstr ""
+
+#: inc/import/admin.php:223
+msgid "échec"
+msgstr ""
+
+#: inc/import/admin.php:238
+msgid "Erreur bloquante"
+msgstr ""
+
+#: inc/import/admin.php:285
+msgid "Id"
+msgstr ""
+
+#: inc/import/admin.php:285
+msgid "Liste"
+msgstr ""
+
+#: inc/import/admin.php:290
+msgid "Titre"
+msgstr ""
+
+#: inc/import/admin.php:291
+msgid "Action prévue"
+msgstr ""
+
+#: inc/import/admin.php:325
+#: inc/import/admin.php:719
+#: inc/import/admin.php:837
+#: inc/import/admin.php:880
+#: inc/import/admin.php:928
+msgid "Accès refusé."
+msgstr ""
+
+#: inc/import/admin.php:392
+msgid "Imports analysés non terminés :"
+msgstr ""
+
+#. translators: 1: nom du fichier, 2: type, 3: date.
+#: inc/import/admin.php:401
+#, php-format
+msgid "%1$s (%2$s, %3$s)"
+msgstr ""
+
+#: inc/import/admin.php:415
+msgid "Mode d'emploi"
+msgstr ""
+
+#: inc/import/admin.php:417
+msgid "Importer d'abord les RÉFÉRENTIELS (listes de choix : types, sous-types, difficultés, empêchements, familles de métiers et tâches, métiers rattachés à leur famille, environnements, avec leurs libellés dans chaque langue). Les fiches y font référence par leurs codes."
+msgstr ""
+
+#: inc/import/admin.php:418
+msgid "Préparer les IMAGES : soit une archive .zip envoyée avec le fichier de fiches, soit (archive trop lourde) un dépôt préalable par la Médiathèque, sous le nom de fichier indiqué dans la colonne image. L'image est facultative : une cellule image vide laisse l'illustration de la fiche inchangée (une image se retire dans l'administration). Les images manquantes peuvent être ajoutées plus tard : compléter les colonnes image et image_alt (texte alternatif) du même fichier et relancer l'import."
+msgstr ""
+
+#: inc/import/admin.php:419
+msgid "Importer enfin les FICHES. Chaque envoi commence par une analyse complète sans aucune écriture : l'import ne se lance qu'après lecture du rapport."
+msgstr ""
+
+#: inc/import/admin.php:421
+msgid "Format : CSV UTF-8, séparateur point-virgule (Excel : « CSV UTF-8 »). Une ligne = une fiche dans une langue ; group_id identique pour les traductions d'une même fiche ; id unique sur l'ensemble des fichiers, à ne jamais renuméroter. Plusieurs valeurs dans une cellule : séparées par |. Textes longs : un retour à la ligne = un paragraphe, une ligne commençant par « - » = une puce, **texte** = gras. Fabricants et sources sont communs à toutes les langues d'une fiche."
+msgstr ""
+
+#: inc/import/admin.php:422
+msgid "Un nouvel import du même fichier est sans risque : les lignes identiques ne sont pas réécrites, les fiches modifiées dans l'administration depuis le dernier import sont ignorées (sauf option ci-dessous), aucune fiche n'est jamais supprimée. Seule exception : une fiche modifiée dans l'administration et encore sans image reçoit l'image fournie (et son texte alternatif si la fiche n'en a pas), sans que le reste de la fiche soit touché, sauf si son image a été retirée dans l'administration. Une image choisie dans l'administration n'est jamais remplacée (sauf option ci-dessous). Les nouvelles fiches sont créées en brouillon."
+msgstr ""
+
+#. translators: 1: taille maximale d'un envoi, 2: taille maximale d'une image.
+#: inc/import/admin.php:428
+#, php-format
+msgid "Taille maximale d'un envoi sur ce serveur : %1$s (CSV et archive ensemble). Image : %2$s maximum."
+msgstr ""
+
+#: inc/import/admin.php:436
+msgid "Télécharger le modèle de fichier de fiches (CSV)"
+msgstr ""
+
+#: inc/import/admin.php:437
+msgid "Exporter les référentiels actuels (CSV)"
+msgstr ""
+
+#: inc/import/admin.php:440
+msgid "Analyser un fichier"
+msgstr ""
+
+#: inc/import/admin.php:446
+msgid "Type de fichier"
+msgstr ""
+
+#: inc/import/admin.php:449
+msgid "Référentiels (listes de choix)"
+msgstr ""
+
+#: inc/import/admin.php:458
+msgid "Fichier CSV (obligatoire)"
+msgstr ""
+
+#: inc/import/admin.php:463
+msgid "Images : archive .zip (facultatif, fiches seulement)"
+msgstr ""
+
+#: inc/import/admin.php:465
+msgid "Images jpg, png, webp ou gif, nommées comme dans la colonne image."
+msgstr ""
+
+#: inc/import/admin.php:470
+msgid "Écraser aussi les fiches modifiées dans l'administration depuis le dernier import"
+msgstr ""
+
+#: inc/import/admin.php:473
+msgid "Analyser le fichier (aucune écriture)"
+msgstr ""
+
+#: inc/import/admin.php:558
+msgid "Rapport d'analyse (simulation, aucune écriture)"
+msgstr ""
+
+#. translators: %s : nom du fichier.
+#: inc/import/admin.php:561
+#, php-format
+msgid "Fichier : %s"
+msgstr ""
+
+#. translators: %s : type d'import.
+#: inc/import/admin.php:562
+#, php-format
+msgid "Type : %s"
+msgstr ""
+
+#. translators: %s : type d'import.
+#: inc/import/admin.php:562
+msgid "fiches outils"
+msgstr ""
+
+#. translators: %s : type d'import.
+#: inc/import/admin.php:562
+msgid "référentiels"
+msgstr ""
+
+#. translators: 1: separateur, 2: encodage.
+#: inc/import/admin.php:564
+#, php-format
+msgid "Séparateur : %1$s ; encodage : %2$s"
+msgstr ""
+
+#. translators: 1: separateur, 2: encodage.
+#: inc/import/admin.php:564
+msgid "tabulation"
+msgstr ""
+
+#: inc/import/admin.php:566
+msgid "Option : les fiches modifiées dans l'administration seront écrasées."
+msgstr ""
+
+#: inc/import/admin.php:566
+msgid "Les fiches modifiées dans l'administration depuis le dernier import seront ignorées (seule une image manquante leur sera ajoutée)."
+msgstr ""
+
+#. translators: 1: position, 2: total.
+#: inc/import/admin.php:568
+#, php-format
+msgid "Import interrompu : %1$d ligne(s) traitée(s) sur %2$d."
+msgstr ""
+
+#: inc/import/admin.php:574
+msgid "Import impossible :"
+msgstr ""
+
+#: inc/import/admin.php:578
+msgid "Actions prévues"
+msgstr ""
+
+#. translators: %d : nombre.
+#: inc/import/admin.php:580
+#, php-format
+msgid "Lignes : %d"
+msgstr ""
+
+#. translators: %d : nombre.
+#: inc/import/admin.php:581
+#, php-format
+msgid "À créer : %d"
+msgstr ""
+
+#. translators: %d : nombre.
+#: inc/import/admin.php:582
+#, php-format
+msgid "À mettre à jour : %d"
+msgstr ""
+
+#. translators: %d : nombre.
+#: inc/import/admin.php:583
+#, php-format
+msgid "Inchangées : %d"
+msgstr ""
+
+#. translators: %d : nombre.
+#: inc/import/admin.php:584
+#, php-format
+msgid "Ignorées : %d"
+msgstr ""
+
+#. translators: %d : nombre.
+#: inc/import/admin.php:585
+#, php-format
+msgid "Rejetées (erreur) : %d"
+msgstr ""
+
+#. translators: %d : nombre.
+#: inc/import/admin.php:586
+#, php-format
+msgid "Lignes avec avertissement : %d"
+msgstr ""
+
+#. translators: %s : group_id.
+#: inc/import/admin.php:600
+#, php-format
+msgid "Groupe %s"
+msgstr ""
+
+#. translators: %d : nombre de lignes.
+#: inc/import/admin.php:614
+#, php-format
+msgid "Lignes avec erreur, avertissement ou information (%d)"
+msgstr ""
+
+#. translators: %d : nombre de lignes.
+#: inc/import/admin.php:623
+#, php-format
+msgid "Toutes les lignes (%d)"
+msgstr ""
+
+#. translators: %d : nombre de lignes.
+#: inc/import/admin.php:624
+msgid "Toutes les lignes du fichier"
+msgstr ""
+
+#: inc/import/admin.php:631
+msgid "L'exécution de l'import par lots demande JavaScript. À défaut, faire lancer l'import en ligne de commande (WP-CLI) : wp eval-file wp-content/themes/ditl/cli/importer-fiches.php."
+msgstr ""
+
+#: inc/import/admin.php:639
+msgid "Lancer l'import"
+msgstr ""
+
+#: inc/import/admin.php:646
+msgid "Abandonner (supprimer les fichiers envoyés)"
+msgstr ""
+
+#: inc/import/admin.php:651
+msgid "Progression de l'import"
+msgstr ""
+
+#: inc/import/admin.php:874
+msgid "Import introuvable."
+msgstr ""
+
+#: inc/import/admin.php:886
+msgid "Import introuvable (terminé, abandonné ou de plus de 24 heures)."
+msgstr ""
+
+#: inc/import/admin.php:894
+msgid "Un lot est déjà en cours d'exécution."
+msgstr ""
+
+#: inc/import/admin.php:934
+msgid "Téléchargement inconnu."
+msgstr ""
+
+#: inc/import/travail.php:543
+msgid "Cet import ne peut pas être lancé (erreur bloquante ou déjà terminé)."
+msgstr ""
+
+#: inc/import/travail.php:549
+msgid "Le fichier envoyé a changé depuis l'analyse : abandonner et recommencer."
+msgstr ""
+
+#: inc/import/travail.php:588
+msgid "Un autre import est en cours d'exécution (écran d'administration ou ligne de commande). Réessayer dans quelques minutes : l'import reprendra là où il s'est arrêté."
+msgstr ""
+
+#: inc/metaboxes/accueil.php:235
+msgid "Contenu du gabarit Accueil"
+msgstr ""
+
+#: inc/metaboxes/accueil.php:261
+msgid "Icone de la vignette"
+msgstr ""
+
+#: inc/metaboxes/accueil.php:263
+msgid "Texte de la vignette"
+msgstr ""
+
+#: inc/metaboxes/accueil.php:299
+msgid "Ces champs alimentent le gabarit \"Accueil\". Ils ne sont utilises que lorsque ce modele de page est selectionne. L'image et le titre H1 de la banniere se reglent dans la metabox \"Banniere du gabarit\"."
+msgstr ""
+
+#: inc/metaboxes/accueil.php:302
+msgid "Banniere (complements)"
+msgstr ""
+
+#: inc/metaboxes/accueil.php:305
+msgid "Sous-titre de la banniere (H2)"
+msgstr ""
+
+#: inc/metaboxes/accueil.php:310
+msgid "Libelle du bouton de la banniere"
+msgstr ""
+
+#: inc/metaboxes/accueil.php:315
+msgid "URL du bouton de la banniere"
+msgstr ""
+
+#: inc/metaboxes/accueil.php:317
+#: inc/metaboxes/accueil.php:340
+#: inc/metaboxes/resultats.php:191
+msgid "Preferer une URL relative (ex. /ditl-project-3/) pour rester valable sur tous les environnements."
+msgstr ""
+
+#: inc/metaboxes/accueil.php:320
+msgid "Bloc Presentation"
+msgstr ""
+
+#: inc/metaboxes/accueil.php:323
+#: inc/metaboxes/accueil.php:351
+#: inc/metaboxes/accueil.php:378
+#: inc/metaboxes/accueil.php:386
+msgid "Titre du bloc (H2)"
+msgstr ""
+
+#: inc/metaboxes/accueil.php:328
+msgid "Texte de presentation"
+msgstr ""
+
+#: inc/metaboxes/accueil.php:333
+#: inc/metaboxes/accueil.php:396
+#: inc/metaboxes/partenaires.php:239
+#: inc/metaboxes/resultats.php:184
+msgid "Libelle du bouton"
+msgstr ""
+
+#: inc/metaboxes/accueil.php:338
+#: inc/metaboxes/accueil.php:401
+#: inc/metaboxes/livrable.php:255
+#: inc/metaboxes/partenaires.php:244
+#: inc/metaboxes/resultats.php:189
+msgid "URL du bouton"
+msgstr ""
+
+#: inc/metaboxes/accueil.php:344
+msgid "Image d'illustration"
+msgstr ""
+
+#: inc/metaboxes/accueil.php:348
+msgid "Bloc Livrables"
+msgstr ""
+
+#: inc/metaboxes/accueil.php:356
+msgid "Texte d'introduction du bloc"
+msgstr ""
+
+#: inc/metaboxes/accueil.php:361
+msgid "Vignettes des livrables"
+msgstr ""
+
+#. translators: %d : numero d'ordre de la vignette.
+#: inc/metaboxes/accueil.php:362
+#, php-format
+msgid "Vignette %d"
+msgstr ""
+
+#: inc/metaboxes/accueil.php:368
+msgid "Ajouter une vignette"
+msgstr ""
+
+#: inc/metaboxes/accueil.php:375
+msgid "Bloc Actualites"
+msgstr ""
+
+#: inc/metaboxes/accueil.php:380
+msgid "La liste des derniers articles est generee automatiquement, seul le titre du bloc se regle ici."
+msgstr ""
+
+#: inc/metaboxes/accueil.php:383
+msgid "Bloc Partenaires"
+msgstr ""
+
+#: inc/metaboxes/accueil.php:391
+msgid "Texte du bloc"
+msgstr ""
+
+#: inc/metaboxes/accueil.php:403
+msgid "Preferer une URL relative (ex. /partenaires/) pour rester valable sur tous les environnements."
+msgstr ""
+
+#: inc/metaboxes/accueil.php:407
+#: page-templates/accueil.php:109
+msgid "Logos des partenaires"
+msgstr ""
+
+#: inc/metaboxes/accueil.php:414
+msgid "Afficher les logos en carrousel (decoche : grille statique)"
+msgstr ""
+
+#: inc/metaboxes/banniere.php:127
+msgid "Banniere du gabarit"
+msgstr ""
+
+#: inc/metaboxes/banniere.php:150
+msgid "Ces champs alimentent la banniere commune aux gabarits DiTL. Ils ne sont utilises que lorsqu'un gabarit DiTL est selectionne comme modele de page."
+msgstr ""
+
+#: inc/metaboxes/banniere.php:154
+msgid "Image de banniere"
+msgstr ""
+
+#: inc/metaboxes/banniere.php:159
+msgid "Titre de la banniere (H1)"
+msgstr ""
+
+#: inc/metaboxes/banniere.php:264
+msgid "Encadre d'information"
+msgstr ""
+
+#: inc/metaboxes/banniere.php:267
+msgid "Paragraphe=p;Titre de niveau 4=h4"
+msgstr ""
+
+#: inc/metaboxes/banniere.php:271
+#: inc/metaboxes/helpers.php:332
+msgid "Choisir une image"
+msgstr ""
+
+#: inc/metaboxes/banniere.php:272
+#: inc/metaboxes/helpers.php:375
+msgid "Choisir des images"
+msgstr ""
+
+#: inc/metaboxes/banniere.php:273
+msgid "Utiliser cette selection"
+msgstr ""
+
+#. translators: %d : numero d'ordre de la section.
+#: inc/metaboxes/banniere.php:275
+#, php-format
+msgid "Section %d"
+msgstr ""
+
+#: inc/metaboxes/banniere.php:277
+msgid "Monter la ligne"
+msgstr ""
+
+#: inc/metaboxes/banniere.php:278
+msgid "Descendre la ligne"
+msgstr ""
+
+#: inc/metaboxes/contact.php:308
+msgid "Contenu du gabarit Contact"
+msgstr ""
+
+#: inc/metaboxes/contact.php:338
+msgid "Icone du bloc"
+msgstr ""
+
+#: inc/metaboxes/contact.php:342
+msgid "Intitule du bloc (H3)"
+msgstr ""
+
+#: inc/metaboxes/contact.php:347
+msgid "Contenu du bloc"
+msgstr ""
+
+#: inc/metaboxes/contact.php:350
+msgid "Touche Entree pour aller a la ligne. Pour un numero ou une adresse e-mail cliquable, selectionnez le texte puis le bouton lien, avec tel:+33... ou mailto:... comme adresse. Attention : la couleur de l'intitule du premier bloc differe de celle des suivants (reprise du site existant), elle suit donc l'ordre des blocs."
+msgstr ""
+
+#. translators: %d : ID du formulaire.
+#: inc/metaboxes/contact.php:377
+#, php-format
+msgid "ID %d (formulaire non publie ou introuvable)"
+msgstr ""
+
+#: inc/metaboxes/contact.php:382
+msgid "Ces champs alimentent le gabarit \"Contact\". Ils ne sont utilises que lorsque ce modele de page est selectionne. L'image et le titre H1 de la banniere se reglent dans la metabox \"Banniere du gabarit\"."
+msgstr ""
+
+#: inc/metaboxes/contact.php:385
+msgid "Colonne formulaire"
+msgstr ""
+
+#: inc/metaboxes/contact.php:388
+#: inc/metaboxes/contact.php:410
+msgid "Titre de la colonne (H2)"
+msgstr ""
+
+#: inc/metaboxes/contact.php:393
+msgid "Formulaire affiche"
+msgstr ""
+
+#: inc/metaboxes/contact.php:395
+msgid "- Aucun formulaire -"
+msgstr ""
+
+#: inc/metaboxes/contact.php:401
+msgid "Aucun formulaire WPForms publie n'a ete trouve sur ce site."
+msgstr ""
+
+#: inc/metaboxes/contact.php:403
+msgid "Formulaire gere dans WPForms ; seul son choix se fait ici."
+msgstr ""
+
+#: inc/metaboxes/contact.php:407
+msgid "Colonne coordonnees"
+msgstr ""
+
+#: inc/metaboxes/contact.php:415
+msgid "Blocs de coordonnees"
+msgstr ""
+
+#. translators: %d : numero d'ordre du bloc.
+#: inc/metaboxes/contact.php:416
+#, php-format
+msgid "Bloc %d"
+msgstr ""
+
+#: inc/metaboxes/contact.php:422
+msgid "Ajouter un bloc"
+msgstr ""
+
+#: inc/metaboxes/elearning.php:127
+msgid "Modules e-learning"
+msgstr ""
+
+#: inc/metaboxes/elearning.php:145
+#: inc/metaboxes/helpers.php:411
+msgid "(sans titre)"
+msgstr ""
+
+#. translators: 1 : titre declare par l'export, 2 : code de langue de l'export, 3 : nom du dossier.
+#: inc/metaboxes/elearning.php:149
+#, php-format
+msgid "%1$s - langue %2$s (dossier %3$s)"
+msgstr ""
+
+#: inc/metaboxes/elearning.php:170
+msgid "Module affiche"
+msgstr ""
+
+#: inc/metaboxes/elearning.php:172
+msgid "- Choisir un module -"
+msgstr ""
+
+#: inc/metaboxes/elearning.php:180
+msgid "Titre du module (H2, facultatif)"
+msgstr ""
+
+#: inc/metaboxes/elearning.php:183
+msgid "Laisser vide pour un module seul sur la page : le titre de la page suffit."
+msgstr ""
+
+#: inc/metaboxes/elearning.php:185
+msgid "Introduction du module (facultatif)"
+msgstr ""
+
+#. translators: %s : nom du dossier du module.
+#: inc/metaboxes/elearning.php:214
+#, php-format
+msgid "Dossier %s (introuvable sur ce site : module non affiche)"
+msgstr ""
+
+#: inc/metaboxes/elearning.php:220
+msgid "Les modules choisis s'affichent sous le contenu de la page, dans l'ordre de la liste. Le titre et le texte de la page se modifient dans l'editeur habituel. Choisir le module de la langue de la page."
+msgstr ""
+
+#: inc/metaboxes/elearning.php:224
+msgid "Aucun module n'a ete trouve sur ce site : les exports eXeLearning doivent d'abord etre deposes dans le dossier des modules."
+msgstr ""
+
+#. translators: %s : liste des dossiers ignores.
+#: inc/metaboxes/elearning.php:231
+#, php-format
+msgid "Dossiers ignores (nom autorise : minuscules, chiffres, tirets et soulignes) : %s"
+msgstr ""
+
+#. translators: %d : numero d'ordre du module.
+#: inc/metaboxes/elearning.php:237
+#, php-format
+msgid "Module %d"
+msgstr ""
+
+#: inc/metaboxes/elearning.php:243
+msgid "Ajouter un module"
+msgstr ""
+
+#: inc/metaboxes/helpers.php:246
+msgid "Titre de la section"
+msgstr ""
+
+#: inc/metaboxes/helpers.php:247
+#: inc/metaboxes/livrable.php:246
+#: inc/metaboxes/projet-ditl.php:124
+#: inc/metaboxes/reglementation.php:374
+#: inc/metaboxes/resultats.php:162
+msgid "Contenu de la section"
+msgstr ""
+
+#: inc/metaboxes/helpers.php:259
+msgid "Ajouter une section"
+msgstr ""
+
+#: inc/metaboxes/helpers.php:333
+msgid "Retirer l'image"
+msgstr ""
+
+#: inc/metaboxes/helpers.php:369
+msgid "Retirer cette image"
+msgstr ""
+
+#. translators: 1 : titre de la publication, 2 : ID de la publication.
+#: inc/metaboxes/helpers.php:414
+#, php-format
+msgid "%1$s (ID %2$d)"
+msgstr ""
+
+#: inc/metaboxes/livrable.php:210
+msgid "Contenu du gabarit Livrable"
+msgstr ""
+
+#: inc/metaboxes/livrable.php:241
+#: inc/metaboxes/resultats.php:161
+msgid "Titre de la section (H2)"
+msgstr ""
+
+#: inc/metaboxes/livrable.php:244
+msgid "Mise en forme HTML conservee (em, strong, span...). Privilegier une mise en forme legere pour rester fidele au design."
+msgstr ""
+
+#: inc/metaboxes/livrable.php:250
+msgid "Libelle du bouton de telechargement"
+msgstr ""
+
+#: inc/metaboxes/livrable.php:258
+msgid "Fichier PDF du livrable en general. Pour un fichier du site, preferer une URL relative (ex. /wp-content/uploads/...)."
+msgstr ""
+
+#. translators: %d : ID de la carte.
+#: inc/metaboxes/livrable.php:283
+#, php-format
+msgid "ID %d (carte non publiee ou introuvable)"
+msgstr ""
+
+#: inc/metaboxes/livrable.php:288
+msgid "Ces champs alimentent le gabarit \"Livrable\". Ils ne sont utilises que lorsque ce modele de page est selectionne. Le titre H1 de la page se regle dans la metabox \"Banniere du gabarit\" (ce gabarit n'a pas d'image de banniere : laisser le champ image vide)."
+msgstr ""
+
+#: inc/metaboxes/livrable.php:291
+msgid "Carte interactive"
+msgstr ""
+
+#: inc/metaboxes/livrable.php:294
+msgid "Carte affichee"
+msgstr ""
+
+#: inc/metaboxes/livrable.php:296
+msgid "- Aucune carte -"
+msgstr ""
+
+#: inc/metaboxes/livrable.php:302
+msgid "Aucune carte Interactive Geo Maps publiee n'a ete trouvee sur ce site."
+msgstr ""
+
+#: inc/metaboxes/livrable.php:304
+msgid "Carte geree dans Interactive Geo Maps ; seul son choix se fait ici. Choisir la carte de la langue de la page."
+msgstr ""
+
+#: inc/metaboxes/livrable.php:309
+msgid "Alternative textuelle de la carte"
+msgstr ""
+
+#: inc/metaboxes/livrable.php:311
+msgid "Texte lu par les lecteurs d'ecran a la place de la carte : decrire l'information qu'elle porte (pays partenaires du projet et villes signalees), dans la langue de la page. Texte simple, sans HTML."
+msgstr ""
+
+#: inc/metaboxes/livrable.php:314
+msgid "Sections de livrables"
+msgstr ""
+
+#. translators: %d : numero d'ordre du livrable.
+#: inc/metaboxes/livrable.php:317
+#, php-format
+msgid "Livrable %d"
+msgstr ""
+
+#: inc/metaboxes/livrable.php:323
+msgid "Ajouter un livrable"
+msgstr ""
+
+#: inc/metaboxes/partenaires.php:189
+msgid "Contenu du gabarit Partenaires"
+msgstr ""
+
+#: inc/metaboxes/partenaires.php:221
+msgid "Pays (titre H2 du groupe)"
+msgstr ""
+
+#: inc/metaboxes/partenaires.php:224
+msgid "Les partenaires consecutifs de meme pays sont regroupes sous un seul titre. Laisser vide pour rattacher ce partenaire au meme pays que le precedent."
+msgstr ""
+
+#: inc/metaboxes/partenaires.php:226
+msgid "Logo du partenaire"
+msgstr ""
+
+#: inc/metaboxes/partenaires.php:230
+msgid "Titre du partenaire (H3)"
+msgstr ""
+
+#: inc/metaboxes/partenaires.php:233
+msgid "Mise en forme HTML conservee (memes balises que l'editeur de texte : em, strong, span, liens...). Privilegier une mise en forme legere pour rester fidele au design."
+msgstr ""
+
+#: inc/metaboxes/partenaires.php:235
+msgid "Presentation du partenaire"
+msgstr ""
+
+#: inc/metaboxes/partenaires.php:247
+msgid "Site du partenaire (URL externe complete). Pour un lien interne, preferer une URL relative (ex. /partenaires/)."
+msgstr ""
+
+#: inc/metaboxes/partenaires.php:249
+msgid "Image complementaire (optionnelle, affichee apres le bouton)"
+msgstr ""
+
+#: inc/metaboxes/partenaires.php:291
+msgid "Ces champs alimentent le gabarit \"Partenaires\". Ils ne sont utilises que lorsque ce modele de page est selectionne. La banniere se regle dans la metabox \"Banniere du gabarit\"."
+msgstr ""
+
+#: inc/metaboxes/partenaires.php:295
+#: inc/metaboxes/resultats.php:146
+msgid "Texte d'introduction"
+msgstr ""
+
+#: inc/metaboxes/partenaires.php:300
+msgid "Partenaires par pays"
+msgstr ""
+
+#. translators: %d : numero d'ordre du partenaire.
+#: inc/metaboxes/partenaires.php:301
+#, php-format
+msgid "Partenaire %d"
+msgstr ""
+
+#: inc/metaboxes/partenaires.php:307
+msgid "Ajouter un partenaire"
+msgstr ""
+
+#: inc/metaboxes/projet-ditl.php:82
+msgid "Contenu du gabarit Projet DiTL"
+msgstr ""
+
+#: inc/metaboxes/projet-ditl.php:106
+msgid "Ces champs alimentent le gabarit \"Projet DiTL\". Ils ne sont utilises que lorsque ce modele de page est selectionne. La banniere se regle dans la metabox \"Banniere du gabarit\"."
+msgstr ""
+
+#: inc/metaboxes/projet-ditl.php:110
+msgid "Titre d'introduction (H2)"
+msgstr ""
+
+#: inc/metaboxes/projet-ditl.php:115
+#: inc/metaboxes/resultats.php:151
+msgid "Sections de contenu"
+msgstr ""
+
+#: inc/metaboxes/projet-ditl.php:123
+msgid "Titre de la section (H3)"
+msgstr ""
+
+#: inc/metaboxes/projet-ditl.php:131
+msgid "Galerie d'images (carrousel)"
+msgstr ""
+
+#: inc/metaboxes/projet-ditl.php:133
+msgid "Galerie optionnelle affichee en bas de page. Laisser vide pour ne pas afficher de carrousel."
+msgstr ""
+
+#: inc/metaboxes/reglementation.php:334
+msgid "Contenu du pays"
+msgstr ""
+
+#: inc/metaboxes/reglementation.php:366
+msgid "Question (titre de la section)"
+msgstr ""
+
+#: inc/metaboxes/reglementation.php:370
+msgid "Image d'illustration (facultative)"
+msgstr ""
+
+#: inc/metaboxes/reglementation.php:372
+msgid "Image decorative, affichee en bandeau en tete de la reponse : elle ne doit porter aucune information absente du texte."
+msgstr ""
+
+#: inc/metaboxes/reglementation.php:376
+msgid "Encadre \"Plus d'informations\" : ecrire le paragraphe (texte et lien), puis le selectionner et choisir \"Encadre d'information\" dans le menu \"Formats\" de la barre d'outils. L'icone (i) est ajoutee automatiquement sur le site."
+msgstr ""
+
+#: inc/metaboxes/reglementation.php:394
+msgid "Une fiche = un pays dans une langue. Le titre saisi en haut de l'ecran est le nom du pays affiche dans son onglet sur la page \"Reglementation\". Seuls les pays publies apparaissent ; un brouillon reste invisible."
+msgstr ""
+
+#: inc/metaboxes/reglementation.php:397
+msgid "Ordre des onglets : champ \"Ordre\" de l'encadre \"Attributs\" (1 pour le premier pays, 2 pour le suivant...). Traduction : creer la traduction depuis l'encadre des langues ; chaque langue a sa propre fiche, le drapeau et l'ordre sont repris automatiquement."
+msgstr ""
+
+#: inc/metaboxes/reglementation.php:400
+#: inc/reglementation.php:525
+msgid "Drapeau"
+msgstr ""
+
+#: inc/metaboxes/reglementation.php:403
+msgid "Drapeau du pays"
+msgstr ""
+
+#: inc/metaboxes/reglementation.php:405
+msgid "Affiche a cote du nom du pays dans l'onglet. Image decorative (le nom du pays suffit) : aucun texte alternatif n'est necessaire. Image carree conseillee, 128 x 128 pixels au minimum."
+msgstr ""
+
+#: inc/metaboxes/reglementation.php:408
+msgid "Questions"
+msgstr ""
+
+#: inc/metaboxes/reglementation.php:411
+msgid "Chaque section est une question que le visiteur deplie pour lire la reponse. Une section n'est affichee sur le site que si sa question est renseignee ET qu'elle a un contenu ou une image : une question sans reponse peut donc etre preparee a l'avance sans apparaitre. Un pays sans aucune section affichable n'apparait pas dans les onglets. L'ordre ci-dessous est l'ordre d'affichage (fleches pour deplacer une section)."
+msgstr ""
+
+#. translators: %d : numero d'ordre de la question.
+#: inc/metaboxes/reglementation.php:415
+#, php-format
+msgid "Question %d"
+msgstr ""
+
+#: inc/metaboxes/reglementation.php:421
+msgid "Ajouter une question"
+msgstr ""
+
+#: inc/metaboxes/reglementation.php:500
+msgid "Contenu du gabarit Reglementation"
+msgstr ""
+
+#: inc/metaboxes/reglementation.php:524
+msgid "Ces champs alimentent le gabarit \"Reglementation\". Ils ne sont utilises que lorsque ce modele de page est selectionne. Le titre H1 de la page se regle dans la metabox \"Banniere du gabarit\" (champ \"Titre de la banniere (H1)\" ; s'il est vide, le titre de la page est utilise). Ce gabarit n'a pas d'image de banniere : laisser le champ image vide."
+msgstr ""
+
+#. translators: %s : lien vers la liste des pays.
+#: inc/metaboxes/reglementation.php:530
+#, php-format
+msgid "Les pays affiches en onglets se gerent dans le menu %s du tableau de bord : la page affiche automatiquement les pays publies dans sa langue, dans l'ordre choisi sur chaque fiche."
+msgstr ""
+
+#: inc/metaboxes/reglementation.php:531
+#: inc/reglementation.php:44
+msgid "Reglementation"
+msgstr ""
+
+#: inc/metaboxes/reglementation.php:536
+msgid "Lien de retour"
+msgstr ""
+
+#: inc/metaboxes/reglementation.php:539
+msgid "Texte du lien"
+msgstr ""
+
+#: inc/metaboxes/reglementation.php:544
+msgid "URL du lien"
+msgstr ""
+
+#: inc/metaboxes/reglementation.php:546
+msgid "Lien affiche au-dessus du titre (ex. \"Retourner a la page d'accueil\", vers l'accueil de la langue de la page). Il n'apparait que si le texte et l'URL sont renseignes. Une adresse du site est enregistree en relatif (ex. /fr/accueil/)."
+msgstr ""
+
+#: inc/metaboxes/resultats.php:116
+msgid "Contenu du gabarit Resultats"
+msgstr ""
+
+#: inc/metaboxes/resultats.php:142
+msgid "Ces champs alimentent le gabarit \"Resultats\". Ils ne sont utilises que lorsque ce modele de page est selectionne. La banniere se regle dans la metabox \"Banniere du gabarit\"."
+msgstr ""
+
+#: inc/metaboxes/resultats.php:166
+msgid "Le contenu d'une section peut inclure des sous-titres : utiliser le format \"Titre 3\" dans l'editeur."
+msgstr ""
+
+#: inc/metaboxes/resultats.php:170
+msgid "Bandeau de mise en avant"
+msgstr ""
+
+#: inc/metaboxes/resultats.php:171
+msgid "Bloc optionnel affiche en bas de page. Laisser tous les champs vides pour ne pas l'afficher."
+msgstr ""
+
+#: inc/metaboxes/resultats.php:174
+msgid "Image de fond du bandeau"
+msgstr ""
+
+#: inc/metaboxes/resultats.php:179
+msgid "Texte du bandeau"
+msgstr ""
+
+#: inc/recherche.php:63
+msgid "Recherche"
+msgstr ""
+
+#: inc/recherche.php:64
+msgid "Afficher la recherche"
+msgstr ""
+
+#: inc/recherche.php:65
+msgid "Fermer la recherche"
+msgstr ""
+
+#: inc/recherche.php:66
+msgid "Rechercher sur le site"
+msgstr ""
+
+#: inc/recherche.php:67
+msgid "Rechercher..."
+msgstr ""
+
+#: inc/reglementation.php:42
+#: inc/reglementation.php:43
+msgid "Pays"
+msgstr ""
+
+#: inc/reglementation.php:45
+msgid "Pays (reglementation)"
+msgstr ""
+
+#: inc/reglementation.php:46
+msgid "Tous les pays"
+msgstr ""
+
+#: inc/reglementation.php:47
+#: inc/reglementation.php:48
+msgid "Ajouter un pays"
+msgstr ""
+
+#: inc/reglementation.php:49
+msgid "Modifier le pays"
+msgstr ""
+
+#: inc/reglementation.php:50
+msgid "Nouveau pays"
+msgstr ""
+
+#: inc/reglementation.php:51
+msgid "Rechercher un pays"
+msgstr ""
+
+#: inc/reglementation.php:52
+msgid "Aucun pays trouve."
+msgstr ""
+
+#: inc/reglementation.php:53
+msgid "Aucun pays dans la corbeille."
+msgstr ""
+
+#: inc/reglementation.php:54
+msgid "Attributs"
+msgstr ""
+
+#: inc/reglementation.php:55
+msgid "Filtrer la liste des pays"
+msgstr ""
+
+#: inc/reglementation.php:56
+msgid "Navigation de la liste des pays"
+msgstr ""
+
+#: inc/reglementation.php:57
+msgid "Liste des pays"
+msgstr ""
+
+#: inc/reglementation.php:58
+#: inc/reglementation.php:477
+msgid "Pays publie."
+msgstr ""
+
+#: inc/reglementation.php:59
+#: inc/reglementation.php:472
+#: inc/reglementation.php:475
+msgid "Pays mis a jour."
+msgstr ""
+
+#: inc/reglementation.php:61
+msgid "Pays presentes en onglets sur la page au gabarit \"Reglementation\"."
+msgstr ""
+
+#: inc/reglementation.php:453
+msgid "Nom du pays (affiche dans l'onglet)"
+msgstr ""
+
+#: inc/reglementation.php:473
+msgid "Champ mis a jour."
+msgstr ""
+
+#: inc/reglementation.php:474
+msgid "Champ supprime."
+msgstr ""
+
+#: inc/reglementation.php:476
+msgid "Version du pays restauree."
+msgstr ""
+
+#: inc/reglementation.php:478
+msgid "Pays enregistre."
+msgstr ""
+
+#: inc/reglementation.php:479
+msgid "Pays envoye pour relecture."
+msgstr ""
+
+#: inc/reglementation.php:480
+msgid "Publication du pays planifiee."
+msgstr ""
+
+#: inc/reglementation.php:481
+msgid "Brouillon du pays mis a jour."
+msgstr ""
+
+#. translators: %s : nombre de pays.
+#: inc/reglementation.php:498
+#, php-format
+msgid "%s pays mis a jour."
+msgid_plural "%s pays mis a jour."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s : nombre de pays.
+#: inc/reglementation.php:500
+#, php-format
+msgid "%s pays non mis a jour, en cours de modification par un autre utilisateur."
+msgid_plural "%s pays non mis a jour, en cours de modification par un autre utilisateur."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s : nombre de pays.
+#: inc/reglementation.php:502
+#, php-format
+msgid "%s pays supprime definitivement."
+msgid_plural "%s pays supprimes definitivement."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s : nombre de pays.
+#: inc/reglementation.php:504
+#, php-format
+msgid "%s pays deplace dans la corbeille."
+msgid_plural "%s pays deplaces dans la corbeille."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s : nombre de pays.
+#: inc/reglementation.php:506
+#, php-format
+msgid "%s pays restaure depuis la corbeille."
+msgid_plural "%s pays restaures depuis la corbeille."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/reglementation.php:532
+msgid "Sections affichees"
+msgstr ""
+
+#: inc/reglementation.php:554
+msgid "Aucun drapeau"
+msgstr ""
+
+#: inc/reglementation.php:574
+msgid "(pays non affiche)"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Gabarit Accueil"
+msgstr ""
+
+#: page-templates/accueil.php:110
+#: page-templates/actualites.php:44
+#: single-ditl_ressource.php:391
+msgid "carrousel"
+msgstr ""
+
+#. translators: 1 : position de la diapositive, 2 : nombre de diapositives.
+#: page-templates/accueil.php:112
+#: page-templates/actualites.php:46
+#, php-format
+msgid "Diapositive %1$d sur %2$d"
+msgstr ""
+
+#: page-templates/accueil.php:113
+msgid "Logo précédent"
+msgstr ""
+
+#: page-templates/accueil.php:114
+msgid "Logo suivant"
+msgstr ""
+
+#: page-templates/accueil.php:115
+#: page-templates/actualites.php:49
+msgid "Mettre en pause le défilement automatique"
+msgstr ""
+
+#: page-templates/accueil.php:116
+#: page-templates/actualites.php:50
+msgid "Reprendre le défilement automatique"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Gabarit Actualites"
+msgstr ""
+
+#: page-templates/actualites.php:43
+msgid "Dernières actualités"
+msgstr ""
+
+#: page-templates/actualites.php:47
+msgctxt "carrousel des actualites"
+msgid "Article précédent"
+msgstr ""
+
+#: page-templates/actualites.php:48
+msgctxt "carrousel des actualites"
+msgid "Article suivant"
+msgstr ""
+
+#. translators: %s : titre de l'article.
+#: page-templates/actualites.php:52
+#, php-format
+msgid "Lire l'article : %s"
+msgstr ""
+
 #. Template Name of the theme
 msgid "Gabarit Boite a outils"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Gabarit Contact"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Gabarit E-learning"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Gabarit Livrable"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Gabarit Partenaires"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Gabarit Projet DiTL"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Gabarit Reglementation"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Gabarit Resultats"
 msgstr ""
 
 #: single-ditl_ressource.php:187
@@ -887,10 +2433,6 @@ msgstr ""
 
 #: single-ditl_ressource.php:386
 msgid "Explorer d'autres outils"
-msgstr ""
-
-#: single-ditl_ressource.php:391
-msgid "carrousel"
 msgstr ""
 
 #. translators: 1: rang de l'outil, 2: nombre d'outils.
@@ -1100,16 +2642,4 @@ msgstr ""
 #: template-parts/erreur-404-illustration.php:21
 msgctxt "illustration 404"
 msgid "Erreur"
-msgstr ""
-
-#. translators: %s : ancien code de la famille.
-#: inc/boite/admin-termes.php:842
-#, php-format
-msgid "Plus de 500 éléments étaient rattachés à la famille « %s » : seuls les 500 premiers ont été mis à jour, vérifiez la famille des autres."
-msgstr ""
-
-#. translators: %s : nom du gabarit de la page.
-#: inc/editeur-pages.php:107
-#, php-format
-msgid "Cette page utilise le gabarit « %s » : son contenu se modifie dans les champs ci-dessous (bannière et sections propres au gabarit), puis avec le bouton « Mettre à jour ». Ce gabarit n'a pas de zone de texte libre."
 msgstr ""

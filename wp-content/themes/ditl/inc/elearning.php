@@ -188,31 +188,17 @@ function ditl_elearning_modules_disponibles() {
 /**
  * Libelle d'interface du gabarit dans la langue de la page.
  *
- * Le theme n'a pas encore de fichiers de traduction (revus en phase 2 avec
- * WPML, voir ditl_page_est_francaise) : les libelles visibles du gabarit
- * sont fournis ici dans les 5 langues du site, l'anglais servant de repli.
+ * Chaines traduisibles du domaine 'ditl' (source francaise, languages/*.po).
  *
  * @param string $cle Cle du libelle.
  * @return string Libelle (a echapper au rendu).
  */
 function ditl_elearning_libelle( $cle ) {
 	$libelles = array(
-		'pleine_page' => array(
-			'fr' => 'Afficher le module en pleine page',
-			'en' => 'Open the module in full-page view',
-			'de' => 'Modul ganzseitig anzeigen',
-			'es' => 'Ver el módulo a página completa',
-			'pt' => 'Ver o módulo em página inteira',
-		),
+		'pleine_page' => __( 'Afficher le module en pleine page', 'ditl' ),
 	);
 
-	if ( ! isset( $libelles[ $cle ] ) ) {
-		return '';
-	}
-
-	$langue = substr( (string) get_locale(), 0, 2 );
-
-	return isset( $libelles[ $cle ][ $langue ] ) ? $libelles[ $cle ][ $langue ] : $libelles[ $cle ]['en'];
+	return isset( $libelles[ $cle ] ) ? $libelles[ $cle ] : '';
 }
 
 /**

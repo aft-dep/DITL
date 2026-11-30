@@ -36,64 +36,21 @@ get_header(); ?>
 
 				$ditl_post_id = get_the_ID();
 
-				// Libelles selon la langue de la page (site multilingue sans
-				// fichiers de traduction pour les gabarits : les 5 langues du
-				// site en dur, l'anglais en repli, comme ditl_elearning_libelle).
-				// Traductions ES/PT/DE a faire relire par un locuteur natif.
-				$ditl_libelles = array(
-					'fr' => array(
-						'region' => 'Dernières actualités',
-						'role'   => 'carrousel',
-						'slide'  => 'Diapositive %1$d sur %2$d',
-						'prev'   => 'Article précédent',
-						'next'   => 'Article suivant',
-						'pause'  => 'Mettre en pause le défilement automatique',
-						'resume' => 'Reprendre le défilement automatique',
-						'read'   => 'Lire l\'article : %s',
-					),
-					'en' => array(
-						'region' => 'Latest news',
-						'role'   => 'carousel',
-						'slide'  => 'Slide %1$d of %2$d',
-						'prev'   => 'Previous post',
-						'next'   => 'Next post',
-						'pause'  => 'Pause automatic sliding',
-						'resume' => 'Resume automatic sliding',
-						'read'   => 'Read the post: %s',
-					),
-					'es' => array(
-						'region' => 'Últimas noticias',
-						'role'   => 'carrusel',
-						'slide'  => 'Diapositiva %1$d de %2$d',
-						'prev'   => 'Artículo anterior',
-						'next'   => 'Artículo siguiente',
-						'pause'  => 'Pausar el desplazamiento automático',
-						'resume' => 'Reanudar el desplazamiento automático',
-						'read'   => 'Leer el artículo: %s',
-					),
-					'pt' => array(
-						'region' => 'Últimas notícias',
-						'role'   => 'carrossel',
-						'slide'  => 'Diapositivo %1$d de %2$d',
-						'prev'   => 'Artigo anterior',
-						'next'   => 'Artigo seguinte',
-						'pause'  => 'Pausar o deslocamento automático',
-						'resume' => 'Retomar o deslocamento automático',
-						'read'   => 'Ler o artigo: %s',
-					),
-					'de' => array(
-						'region' => 'Neueste Nachrichten',
-						'role'   => 'Karussell',
-						'slide'  => 'Folie %1$d von %2$d',
-						'prev'   => 'Vorheriger Artikel',
-						'next'   => 'Nächster Artikel',
-						'pause'  => 'Automatischen Bildlauf anhalten',
-						'resume' => 'Automatischen Bildlauf fortsetzen',
-						'read'   => 'Artikel lesen: %s',
-					),
+				// Libelles du carrousel des actualites (chaines traduisibles,
+				// source francaise ; traductions ES/PT/DE a faire relire par un
+				// locuteur natif).
+				$ditl_labels = array(
+					'region' => __( 'Dernières actualités', 'ditl' ),
+					'role'   => __( 'carrousel', 'ditl' ),
+					/* translators: 1 : position de la diapositive, 2 : nombre de diapositives. */
+					'slide'  => __( 'Diapositive %1$d sur %2$d', 'ditl' ),
+					'prev'   => _x( 'Article précédent', 'carrousel des actualites', 'ditl' ),
+					'next'   => _x( 'Article suivant', 'carrousel des actualites', 'ditl' ),
+					'pause'  => __( 'Mettre en pause le défilement automatique', 'ditl' ),
+					'resume' => __( 'Reprendre le défilement automatique', 'ditl' ),
+					/* translators: %s : titre de l'article. */
+					'read'   => __( 'Lire l\'article : %s', 'ditl' ),
 				);
-				$ditl_langue = strtolower( substr( (string) get_locale(), 0, 2 ) );
-				$ditl_labels = isset( $ditl_libelles[ $ditl_langue ] ) ? $ditl_libelles[ $ditl_langue ] : $ditl_libelles['en'];
 
 				// Les 6 derniers articles publies (requete partagee avec le
 				// gabarit Accueil, voir functions.php).

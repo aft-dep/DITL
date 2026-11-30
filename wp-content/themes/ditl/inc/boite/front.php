@@ -39,8 +39,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Charge les traductions du theme (languages/<locale>.mo).
  *
- * Seules les chaines de la boite a outils sont traduites a ce jour : le
- * reste du theme garde ses libelles en dur (voir ditl_page_est_francaise).
+ * Domaine 'ditl' commun a tout le theme : boite a outils et textes du
+ * front des autres gabarits et modules (inc/a11y.php, inc/recherche.php...).
  * Aucun fichier fr_FR : le francais est la langue source.
  */
 function ditl_boite_front_traductions() {

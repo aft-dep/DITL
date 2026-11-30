@@ -18,7 +18,7 @@
  * Rendu iso-design : la geometrie, les couleurs et l'animation d'Ivory Search
  * sont reproduites a l'identique dans assets/css/recherche.css (mesures CDP
  * du 08/09/2026). Seul texte visible modifie, valide : le texte indicatif du
- * champ, en francais sur les pages francaises.
+ * champ, traduit dans la langue de la page (anglais inchange).
  *
  * Comportement : assets/js/ditl-recherche.js (vanilla, sans jQuery).
  * Compatibilite requise : PHP 7.4 (production actuelle) et PHP 8.x (cible).
@@ -49,35 +49,24 @@ function ditl_recherche_emplacements() {
 }
 
 /**
- * Libelles du composant selon la langue de la page.
+ * Libelles du composant dans la langue de la page.
  *
- * Les pages francaises recoivent des libelles francais, les autres langues
- * l'anglais du site d'origine. Le texte indicatif anglais reprend exactement
- * la chaine servie jusqu'ici par Ivory Search ("Search here...") : le rendu
- * des pages non francaises ne change pas d'un pixel.
+ * Chaines traduisibles du domaine 'ditl' (source francaise). L'anglais
+ * reprend exactement les libelles servis jusqu'ici, dont le texte indicatif
+ * d'Ivory Search ("Search here...") : le rendu des pages anglaises ne
+ * change pas d'un pixel.
  *
  * @return array Libelles indexes par cle.
  */
 function ditl_recherche_textes() {
-	if ( ditl_page_est_francaise() ) {
-		$textes = array(
-			'region'      => 'Recherche',
-			'ouvrir'      => 'Afficher la recherche',
-			'fermer'      => 'Fermer la recherche',
-			'etiquette'   => 'Rechercher sur le site',
-			'indication'  => 'Rechercher...',
-			'soumettre'   => 'Rechercher',
-		);
-	} else {
-		$textes = array(
-			'region'      => 'Search',
-			'ouvrir'      => 'Show the search field',
-			'fermer'      => 'Close the search field',
-			'etiquette'   => 'Search the site',
-			'indication'  => 'Search here...',
-			'soumettre'   => 'Search',
-		);
-	}
+	$textes = array(
+		'region'     => __( 'Recherche', 'ditl' ),
+		'ouvrir'     => __( 'Afficher la recherche', 'ditl' ),
+		'fermer'     => __( 'Fermer la recherche', 'ditl' ),
+		'etiquette'  => __( 'Rechercher sur le site', 'ditl' ),
+		'indication' => __( 'Rechercher...', 'ditl' ),
+		'soumettre'  => __( 'Rechercher', 'ditl' ),
+	);
 
 	/**
 	 * Permet d'ajuster les libelles (autres langues, formulations).

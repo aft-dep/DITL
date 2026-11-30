@@ -35,9 +35,9 @@
  * (ou le filtre du meme nom) et mettre a jour la declaration dans le script
  * cli/creer-page-accessibilite.php, puis le rejouer.
  *
- * La langue est lue dans la locale (meme principe que
- * ditl_page_est_francaise()) : aucune dependance a l'API de Polylang, le
- * code restera valable apres la migration vers WPML.
+ * La langue (choix de la page visee) est lue dans la locale : aucune
+ * dependance a l'API de l'extension multilingue. Le libelle est une chaine
+ * traduisible du theme (languages/*.po).
  *
  * Compatibilite requise : PHP 7.4 (production actuelle) et PHP 8.x (cible).
  *
@@ -63,40 +63,25 @@ function ditl_accessibilite_statut() {
 }
 
 /**
- * Libelles de la mention, par etat de conformite puis par langue.
+ * Libelles de la mention, par etat de conformite, dans la langue de la page.
  *
- * Francais : formulations exactes des consignes Access42, avec espace
- * insecable avant le deux-points. Autres langues : traductions courtes, a
- * faire confirmer par le client.
+ * Chaines traduisibles du domaine 'ditl'. Francais (source) : formulations
+ * exactes des consignes Access42. L'espace avant le deux-points devient ici
+ * une espace insecable (U+00A0), comme dans les consignes : le msgid garde
+ * une espace ordinaire (un caractere invisible n'y serait pas reperable) et
+ * les traductions, sans espace avant le deux-points, ne sont pas touchees.
+ * Autres langues : traductions courtes, a faire confirmer par le client.
  *
- * @return array Tableau etat => ( langue => libelle ).
+ * @return array Tableau etat => libelle.
  */
 function ditl_accessibilite_libelles() {
-	$insecable = "\u{00A0}";
-
-	return array(
-		'non-conforme'           => array(
-			'fr' => 'Accessibilité' . $insecable . ': non conforme',
-			'en' => 'Accessibility: not compliant',
-			'es' => 'Accesibilidad: no conforme',
-			'pt' => 'Acessibilidade: não conforme',
-			'de' => 'Barrierefreiheit: nicht konform',
-		),
-		'partiellement-conforme' => array(
-			'fr' => 'Accessibilité' . $insecable . ': partiellement conforme',
-			'en' => 'Accessibility: partially compliant',
-			'es' => 'Accesibilidad: parcialmente conforme',
-			'pt' => 'Acessibilidade: parcialmente conforme',
-			'de' => 'Barrierefreiheit: teilweise konform',
-		),
-		'totalement-conforme'    => array(
-			'fr' => 'Accessibilité' . $insecable . ': totalement conforme',
-			'en' => 'Accessibility: fully compliant',
-			'es' => 'Accesibilidad: plenamente conforme',
-			'pt' => 'Acessibilidade: plenamente conforme',
-			'de' => 'Barrierefreiheit: vollständig konform',
-		),
+	$libelles = array(
+		'non-conforme'           => __( 'Accessibilité : non conforme', 'ditl' ),
+		'partiellement-conforme' => __( 'Accessibilité : partiellement conforme', 'ditl' ),
+		'totalement-conforme'    => __( 'Accessibilité : totalement conforme', 'ditl' ),
 	);
+
+	return str_replace( ' :', "\u{00A0}:", $libelles );
 }
 
 /**
@@ -167,7 +152,7 @@ function ditl_accessibilite_mention_pied( $items, $args ) {
 	}
 
 	$langue  = ditl_accessibilite_langue();
-	$libelle = isset( $libelles[ $statut ][ $langue ] ) ? $libelles[ $statut ][ $langue ] : $libelles[ $statut ]['en'];
+	$libelle = $libelles[ $statut ];
 	$cible   = ditl_accessibilite_page_cible( $langue );
 	if ( $cible['id'] <= 0 ) {
 		return $items;
