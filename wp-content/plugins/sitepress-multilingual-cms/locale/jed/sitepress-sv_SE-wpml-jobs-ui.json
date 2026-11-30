@@ -1,0 +1,595 @@
+{
+   "domain": "messages",
+   "locale_data": {
+      "messages": {
+         "": {
+            "domain": "messages",
+            "plural_forms": "nplurals=2; plural=(n != 1);",
+            "lang": "sv_SE"
+         },
+         "%1$s and %2$s": [
+            "%1$s och %2$s"
+         ],
+         "Start batch sync": [
+            "Starta batch-synkronisering"
+         ],
+         "Cancel job": [
+            "Avbryt jobb"
+         ],
+         "Continue reviewing": [
+            "Fortsätt granska"
+         ],
+         "Start downloading XLIFF file": [
+            "Börja ladda ner XLIFF-fil"
+         ],
+         "Edit": [
+            "Redigera"
+         ],
+         "Get translation": [
+            "Hämta översättning"
+         ],
+         "Edit Translation": [
+            "Redigera översättning"
+         ],
+         "Continue Translating": [
+            "Fortsätt översätta"
+         ],
+         "Resign": [
+            "Avsäg dig uppdraget"
+         ],
+         "Review": [
+            "Granska"
+         ],
+         "Translate": [
+            "Översätt"
+         ],
+         "Take and Translate": [
+            "Ta och översätt"
+         ],
+         "This job was created by Translate Everything and cannot be cancelled on its own. To stop it, turn off Translate Everything from the Translation Dashboard.": [
+            "Det här jobbet skapades av Översätt allt och kan inte avbrytas separat. För att stoppa det, inaktivera Översätt allt på översättningspanelen."
+         ],
+         "View": [
+            "Visa"
+         ],
+         "Never mind. I want to review these translations.": [
+            "Glöm det. Jag vill granska dessa översättningar."
+         ],
+         "Cancel": [
+            "Avbryt"
+         ],
+         "This will remove the selected jobs from the Translations Queue without publishing them. What would you like to do with the translations?": [
+            "Detta kommer att ta bort de valda jobben från översättningskön utan att publicera dem. Vad vill du göra med översättningarna?"
+         ],
+         "Cancel Translation Review": [
+            "Avbryt översättningsgranskning"
+         ],
+         "Delete Translations": [
+            "Radera översättningar"
+         ],
+         "Keep Translations as Draft": [
+            "Behåll översättningar som utkast"
+         ],
+         "Bulk actions": [
+            "Massåtgärder"
+         ],
+         "Apply": [
+            "Använd"
+         ],
+         "Actions applied to multiple translation jobs can take a few seconds. Please do not leave the page.": [
+            "Åtgärder som tillämpas på flera översättningsjobb kan ta några sekunder. Lämna inte sidan."
+         ],
+         "Actions applied to multiple translation jobs can take a few minutes. Please do not leave the page.": [
+            "Åtgärder som tillämpas på flera översättningsjobb kan ta några minuter. Lämna inte sidan."
+         ],
+         "Select translator": [
+            "Välj översättare"
+         ],
+         "Assign": [
+            "Tilldela"
+         ],
+         "Cancelled": [
+            "Avbrutet"
+         ],
+         "Published — Pending review": [
+            "Publicerad — Väntar på granskning"
+         ],
+         "Needs translation": [
+            "Behöver översättas"
+         ],
+         "Review in progress": [
+            "Granskning pågår"
+         ],
+         "Waiting for your Pay-As-You-Go payment": [
+            "Väntar på din betalning för användningsbaserad debitering"
+         ],
+         "Translation ready to download": [
+            "Översättning klar att laddas ner"
+         ],
+         "Waiting for payment": [
+            "Väntar på betalning"
+         ],
+         "Waiting for words": [
+            "Väntar på ord"
+         ],
+         "Completed": [
+            "Slutfört"
+         ],
+         "Insufficient funds": [
+            "Otillräckliga medel"
+         ],
+         "Sending": [
+            "Skickar"
+         ],
+         "Automatic translation is off, so this job is not retried. Resend it, or switch Translate Everything on.": [
+            "Automatisk översättning är avstängd, så detta jobb försöks inte igen. Skicka det igen eller slå på Översätt allt."
+         ],
+         "Waiting for you": [
+            "Väntar på er"
+         ],
+         "Failed - needs attention": [
+            "Misslyckades – kräver åtgärd"
+         ],
+         "You can also resend the content or open the job in the Translation Queue.": [
+            "Ni kan även skicka innehållet igen eller öppna jobbet i översättningskön."
+         ],
+         "If it keeps failing for about a day, the job is marked as needing your attention.": [
+            "Om det fortsätter att misslyckas i ungefär ett dygn markeras jobbet som att det kräver er uppmärksamhet."
+         ],
+         "In progress": [
+            "Pågår"
+         ],
+         "Automatic translation failed repeatedly and WPML stopped retrying. Resend or discard the job from the Translation Dashboard, or cancel it here.": [
+            "Automatisk översättning misslyckades upprepade gånger och WPML har slutat försöka igen. Skicka om eller släng jobbet från översättningspanelen, eller avbryt det här."
+         ],
+         "Needs update": [
+            "Behöver uppdateras"
+         ],
+         "Scheduled — Pending review": [
+            "Tidsinställd — Väntar på granskning"
+         ],
+         "Private — Pending review": [
+            "Privat — Väntar på granskning"
+         ],
+         "Draft — Pending review": [
+            "Utkast — Väntar på granskning"
+         ],
+         "Published — Review in progress": [
+            "Publicerad — Granskning pågår"
+         ],
+         "Scheduled — Review in progress": [
+            "Tidsinställd — Granskning pågår"
+         ],
+         "Private — Review in progress": [
+            "Privat — Granskning pågår"
+         ],
+         "Draft — Review in progress": [
+            "Utkast — Granskning pågår"
+         ],
+         "WPML could not reach our translation system.": [
+            "WPML kunde inte nå vårt översättningssystem."
+         ],
+         "Our translation system did not accept this job.": [
+            "Vårt översättningssystem accepterade inte detta jobb."
+         ],
+         "WPML could not calculate the word count for this job.": [
+            "WPML kunde inte beräkna ordantalet för detta jobb."
+         ],
+         "WPML could not read the price of automatic translation for this job.": [
+            "WPML kunde inte läsa priset för automatisk översättning för detta jobb."
+         ],
+         "WPML could not prepare this job for automatic translation.": [
+            "WPML kunde inte förbereda detta jobb för automatisk översättning."
+         ],
+         "Sending this job to automatic translation failed.": [
+            "Det gick inte att skicka detta jobb till automatisk översättning."
+         ],
+         "WPML tries again within a minute.": [
+            "WPML försöker igen inom en minut."
+         ],
+         "WPML tries again in about %d minutes.": [
+            "WPML försöker igen om ungefär %d minuter."
+         ],
+         "WPML tries again in about %d hours.": [
+            "WPML försöker igen om ungefär %d timmar."
+         ],
+         "%s terms are published immediately because they don't support draft mode.": [
+            "%s termer publiceras omedelbart eftersom de inte stödjer utkastläge."
+         ],
+         "%s are immediately published because they don't support draft mode.": [
+            "%s publiceras omedelbart eftersom de inte stödjer utkastläge."
+         ],
+         "(no title)": [
+            "(ingen titel)"
+         ],
+         "%1$s (ID %2$d)": [
+            "%1$s (ID %2$d)"
+         ],
+         "View original": [
+            "Visa original"
+         ],
+         "Automatic translation": [
+            "Automatisk översättning"
+         ],
+         "TP ID: %d": [
+            "TP-ID: %d"
+         ],
+         "Reset": [
+            "Återställ"
+         ],
+         "Filter": [
+            "Filtrera"
+         ],
+         "Reference ID (%s)": [
+            "Referens-ID (%s)"
+         ],
+         "Job ID (%s)": [
+            "Jobb-ID (%s)"
+         ],
+         "Title (%s)": [
+            "Titel (%s)"
+         ],
+         "Type (%s)": [
+            "Typ (%s)"
+         ],
+         "Language (%s)": [
+            "Språk (%s)"
+         ],
+         "Batch name (%s)": [
+            "Batchnamn (%s)"
+         ],
+         "Status (%s)": [
+            "Status (%s)"
+         ],
+         "Translated by (%s)": [
+            "Översatt av (%s)"
+         ],
+         "Sent date (%s)": [
+            "Skickat datum (%s)"
+         ],
+         "Deadline (%s)": [
+            "Deadline (%s)"
+         ],
+         "Clear all filters": [
+            "Rensa alla filter"
+         ],
+         "Any Translation Service": [
+            "Vilken översättningstjänst som helst"
+         ],
+         "Any WordPress Translator": [
+            "Vilken WordPress-översättare som helst"
+         ],
+         "From": [
+            "Från"
+         ],
+         "To": [
+            "Till"
+         ],
+         "Anyone": [
+            "Vem som helst"
+         ],
+         "Include jobs from translation services": [
+            "Inkludera jobb från översättningstjänster"
+         ],
+         "All types": [
+            "Alla typer"
+         ],
+         "Select visible columns": [
+            "Välj synliga kolumner"
+         ],
+         "No Data": [
+            "Ingen data"
+         ],
+         "Sort descending": [
+            "Sortera fallande"
+         ],
+         "Sort ascending": [
+            "Sortera stigande"
+         ],
+         "Cancel sorting": [
+            "Avbryt sortering"
+         ],
+         "The bulk action is running...": [
+            "Massåtgärden körs..."
+         ],
+         "Export all jobs to XLIFF 1.0": [
+            "Exportera alla jobb till XLIFF 1.0"
+         ],
+         "Export all filtered jobs to XLIFF 1.0": [
+            "Exportera alla filtrerade jobb till XLIFF 1.0"
+         ],
+         "Export all jobs to XLIFF 1.1": [
+            "Exportera alla jobb till XLIFF 1.1"
+         ],
+         "Export all filtered jobs to XLIFF 1.1": [
+            "Exportera alla filtrerade jobb till XLIFF 1.1"
+         ],
+         "Export all jobs to XLIFF 1.2": [
+            "Exportera alla jobb till XLIFF 1.2"
+         ],
+         "Export all filtered jobs to XLIFF 1.2": [
+            "Exportera alla filtrerade jobb till XLIFF 1.2"
+         ],
+         "Export": [
+            "Exportera"
+         ],
+         "Select File": [
+            "Välj fil"
+         ],
+         ".xliff .zip": [
+            ".xliff .zip"
+         ],
+         "Importing": [
+            "Importerar"
+         ],
+         "Import": [
+            "Importera"
+         ],
+         "Import / Export XLIFF": [
+            "Importera / Exportera XLIFF"
+         ],
+         "Actions": [
+            "Åtgärder"
+         ],
+         "Batch name": [
+            "Batchnamn"
+         ],
+         "Filter by %s": [
+            "Filtrera efter %s"
+         ],
+         "WPML's id for this translation. It stays the same when the job is sent again.": [
+            "WPML:s ID för denna översättning. Det förblir detsamma när jobbet skickas igen."
+         ],
+         "The number in exported XLIFF file names. It changes when the job is sent again.": [
+            "Numret i exporterade XLIFF-filnamn. Det ändras när jobbet skickas igen."
+         ],
+         "Title": [
+            "Titel"
+         ],
+         "Approve translation reviews": [
+            "Godkänn översättningsgranskningar"
+         ],
+         "Cancel jobs": [
+            "Avbryt jobb"
+         ],
+         "Cancel translation reviews": [
+            "Avbryt översättningsgranskning"
+         ],
+         "Export to XLIFF %s": [
+            "Exportera till XLIFF %s"
+         ],
+         "Get translations": [
+            "Hämta översättningar"
+         ],
+         "This action does not apply to any of the selected translation jobs": [
+            "Denna åtgärd gäller inte för något av de valda översättningsjobben"
+         ],
+         "%d translation is still in progress. You will not be charged for it.": [
+            "%d översättning pågår fortfarande. Du kommer inte att debiteras för den.",
+            "%d översättningar pågår fortfarande. Du kommer inte att debiteras för dem."
+         ],
+         "usage ledger": [
+            "användningslogg"
+         ],
+         "Cancelled. %1$d translation was in progress; its %2$s words are back on your account. Details:": [
+            "Avbrutet. %1$d översättning pågick; dess %2$s ord är tillbaka på ditt konto. Detaljer:",
+            "Avbrutet. %1$d översättningar pågick; deras %2$s ord är tillbaka på ditt konto. Detaljer:"
+         ],
+         "Cancelled. We asked to return the words for %d translation in progress; the usage ledger shows it once confirmed.": [
+            "Avbrutet. Vi har begärt att få tillbaka orden för %d översättning som pågår; användningsloggen visar det när det har bekräftats.",
+            "Avbrutet. Vi har begärt att få tillbaka orden för %d översättningar som pågår; användningsloggen visar dem när de har bekräftats."
+         ],
+         "Translations have been downloaded": [
+            "Översättningar har laddats ner"
+         ],
+         "Translation has been downloaded": [
+            "Översättningen har laddats ner"
+         ],
+         "Translations could not be downloaded": [
+            "Översättningar kunde inte laddas ner"
+         ],
+         "Translation could not be downloaded": [
+            "Översättningen kunde inte laddas ner"
+         ],
+         "paused after repeated failures, will be retried automatically — %s": [
+            "pausad efter upprepade misslyckanden, försöker igen automatiskt — %s"
+         ],
+         "%d translation could not be downloaded": [
+            "%d översättning kunde inte laddas ner",
+            "%d översättningar kunde inte laddas ner"
+         ],
+         "%d translation has been downloaded": [
+            "%d översättning har laddats ner",
+            "%d översättningar har laddats ner"
+         ],
+         "No valid jobs selected to approve translations reviews!": [
+            "Inga giltiga jobb valda för att godkänna översättningsgranskningar!"
+         ],
+         "%1$s (%2$s)": [
+            "%1$s (%2$s)"
+         ],
+         "%s was not approved because it is still open for editing.": [
+            "%s godkändes inte eftersom den fortfarande är öppen för redigering.",
+            "%s godkändes inte eftersom de fortfarande är öppna för redigering."
+         ],
+         "Approving it now would publish the translation without the edits.": [
+            "Om du godkänner den nu publiceras översättningen utan ändringarna.",
+            "Om du godkänner dem nu publiceras översättningarna utan ändringarna."
+         ],
+         "Click Continue reviewing, finish the edits and click Complete in the editor.": [
+            "Klicka på Fortsätt granska, slutför ändringarna och klicka på Slutför i redigeraren."
+         ],
+         "Then approve the translation here.": [
+            "Godkänn sedan översättningen här.",
+            "Godkänn sedan översättningarna här."
+         ],
+         "If the editor does not open, send the content to translation again from the Translation Dashboard.": [
+            "Om redigeraren inte öppnas skickar du innehållet för översättning igen från översättningspanelen."
+         ],
+         "Approving translations reviews failed!": [
+            "Godkännande av översättningsgranskningar misslyckades!"
+         ],
+         "Failed approving translations for the following posts: ": [
+            "Misslyckades med att godkänna översättningar för följande inlägg: "
+         ],
+         "Translations reviews approved successfully!": [
+            "Översättningsgranskningar godkändes!"
+         ],
+         "The translator has been assigned to the job": [
+            "Översättaren har tilldelats jobbet"
+         ],
+         "The translator could not be assigned to the job": [
+            "Översättaren kunde inte tilldelas jobbet"
+         ],
+         "The jobs have been cancelled": [
+            "Jobben har avbrutits"
+         ],
+         "The job has been cancelled": [
+            "Jobbet har avbrutits"
+         ],
+         "The jobs could not be cancelled": [
+            "Jobben kunde inte avbrytas"
+         ],
+         "The job could not be cancelled": [
+            "Jobbet kunde inte avbrytas"
+         ],
+         "Translation reviews have been canceled": [
+            "Översättningsgranskningar har avbrutits"
+         ],
+         "Translation review has been canceled": [
+            "Översättningsgranskning har avbrutits"
+         ],
+         "Translation reviews could not be canceled": [
+            "Översättningsgranskningar kunde inte avbrytas"
+         ],
+         "Translation review could not be canceled": [
+            "Översättningsgranskning kunde inte avbrytas"
+         ],
+         "Translated by": [
+            "Översatt av"
+         ],
+         "Sent on": [
+            "Skickat den"
+         ],
+         "Deadline": [
+            "Deadline"
+         ],
+         "Status": [
+            "Status"
+         ],
+         "Pending review": [
+            "Väntar på granskning"
+         ],
+         "Reference ID": [
+            "Referens-ID"
+         ],
+         "Job ID": [
+            "Jobb-ID"
+         ],
+         "Type": [
+            "Typ"
+         ],
+         "Languages": [
+            "Språk"
+         ],
+         "Download XLIFF file couldn't be finished": [
+            "Nedladdning av XLIFF-fil kunde inte slutföras"
+         ],
+         "Could not load jobs for export": [
+            "Kunde inte ladda jobb för export"
+         ],
+         "The export to XLIFF failed": [
+            "Exporten till XLIFF misslyckades"
+         ],
+         "Imported %d jobs": [
+            "Importerade %d jobb"
+         ],
+         "Imported one job": [
+            "Importerade ett jobb"
+         ],
+         "Could not import any job": [
+            "Kunde inte importera något jobb"
+         ],
+         "Import failed!": [
+            "Importen misslyckades!"
+         ],
+         "Loading translations queue": [
+            "Laddar översättningskö"
+         ],
+         "Loading translation jobs": [
+            "Laddar översättningsjobb"
+         ],
+         "Jobs could not be loaded": [
+            "Jobb kunde inte laddas"
+         ],
+         "This translator cannot translate this language pair.": [
+            "Denna översättare kan inte översätta detta språkpar."
+         ],
+         "This translator is no longer available. Reload the page and choose a translator again.": [
+            "Denna översättare är inte längre tillgänglig. Ladda om sidan och välj en översättare igen."
+         ],
+         "Specify some jobs to resign": [
+            "Ange några jobb att avsäga dig"
+         ],
+         "We could not resign jobs: %s": [
+            "Vi kunde inte avsäga oss jobben: %s"
+         ],
+         "Resigned from jobs": [
+            "Avsagt dig jobben"
+         ],
+         "Resigned from job": [
+            "Avsagt dig jobbet"
+         ],
+         "Failed to resign from jobs": [
+            "Misslyckades med att avsäga sig jobben"
+         ],
+         "Synchronization with the Professional Translation service has failed": [
+            "Synkronisering med den professionella översättningstjänsten har misslyckats"
+         ],
+         "%d batches are still being processed by the translation service. Check again in a few minutes.": [
+            "%d batcher bearbetas fortfarande av översättningstjänsten. Kontrollera igen om några minuter."
+         ],
+         "Batch sync finished successfully!": [
+            "Batch-synkronisering slutförd!"
+         ],
+         "Batch sync couldn't be finished": [
+            "Batch-synkronisering kunde inte slutföras"
+         ],
+         "More details": [
+            "Mer information"
+         ],
+         "%s job was left out of the export.": [
+            "%s jobb utelämnades från exporten.",
+            "%s jobb utelämnades från exporten."
+         ],
+         "%s job could not be exported. No file was downloaded.": [
+            "%s jobb kunde inte exporteras. Ingen fil laddades ner.",
+            "%s jobb kunde inte exporteras. Ingen fil laddades ner."
+         ],
+         "This job was saved while this server had the PHP zlib extension, so its text is stored compressed. PHP on this server has no zlib now, so WPML cannot read it. Ask your hosting provider to enable the PHP zlib extension, then export it again.": [
+            "Detta jobb sparades medan den här servern hade PHP zlib-tillägget, så dess text lagras komprimerad. PHP på denna server saknar zlib nu, så WPML kan inte läsa det. Be ditt webbhotell att aktivera PHP zlib-tillägget och exportera det sedan igen.",
+            "Dessa jobb sparades medan den här servern hade PHP zlib-tillägget, så deras text lagras komprimerad. PHP på denna server saknar zlib nu, så WPML kan inte läsa dem. Be ditt webbhotell att aktivera PHP zlib-tillägget och exportera dem sedan igen."
+         ],
+         "This job could not be exported.": [
+            "Detta jobb kunde inte exporteras.",
+            "Dessa jobb kunde inte exporteras."
+         ],
+         "%1$s (job %2$s)": [
+            "%1$s (jobb %2$s)"
+         ],
+         "Job %s": [
+            "Jobb %s"
+         ],
+         "and %s more job": [
+            "och ytterligare %s jobb",
+            "och ytterligare %s jobb"
+         ],
+         "Our translation system did not accept this request (it answered %d). Wait a minute and try again, and contact WPML support if it keeps happening.": [
+            "Vårt översättningssystem accepterade inte den här begäran (det svarade %d). Vänta en minut och försök igen, och kontakta WPML-supporten om det fortsätter att hända."
+         ],
+         "The site stopped answering before this translation was confirmed. If it was not saved, the next download takes it again.": [
+            "Webbplatsen slutade svara innan denna översättning bekräftades. Om den inte sparades hämtas den igen vid nästa nedladdning."
+         ]
+      }
+   }
+}

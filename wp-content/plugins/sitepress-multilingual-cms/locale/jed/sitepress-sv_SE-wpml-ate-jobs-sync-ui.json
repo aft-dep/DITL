@@ -1,0 +1,205 @@
+{
+   "domain": "messages",
+   "locale_data": {
+      "messages": {
+         "": {
+            "domain": "messages",
+            "plural_forms": "nplurals=2; plural=(n != 1);",
+            "lang": "sv_SE"
+         },
+         "Sending for translation": [
+            "Skickar för översättning"
+         ],
+         "The translation could not be started because the server did not answer.": [
+            "Översättningen kunde inte påbörjas eftersom servern inte svarade."
+         ],
+         "Your session has expired. Refresh this page and try again.": [
+            "Din session har löpt ut. Ladda om sidan och försök igen."
+         ],
+         "PTC is translating. The editor opens when it is ready.": [
+            "PTC översätter. Redigeraren öppnas när den är klar."
+         ],
+         "This translation cannot be opened right now.": [
+            "Den här översättningen kan inte öppnas just nu."
+         ],
+         "Refresh this page": [
+            "Uppdatera den här sidan"
+         ],
+         "Not enough prepaid words to translate this automatically. Add more words, then try again.": [
+            "Inte tillräckligt med förbetalda ord för att översätta detta automatiskt. Lägg till fler ord och försök sedan igen."
+         ],
+         "Get more words": [
+            "Skaffa fler ord"
+         ],
+         "Close": [
+            "Stäng"
+         ],
+         "This content is being automatically translated. If you want to do something different with it cancel translation jobs first.": [
+            "Det här innehållet översätts automatiskt. Om du vill göra något annat med det måste du avbryta översättningsjobben först."
+         ],
+         "You don't have the rights to review this language": [
+            "Du har inte behörighet att granska det här språket"
+         ],
+         "%1$s and %2$s": [
+            "%1$s och %2$s"
+         ],
+         "Translating your content": [
+            "Översätter ditt innehåll"
+         ],
+         "Translate Everything is active": [
+            "Översätt allt är aktivt"
+         ],
+         "%d translation notice": [
+            "%d översättningsmeddelande",
+            "%d översättningsmeddelanden"
+         ],
+         "%d min remaining": [
+            "%d min återstår"
+         ],
+         "less than 1 min remaining": [
+            "mindre än 1 min återstår"
+         ],
+         "<b>Translate Everything Automatically</b> is temporarily paused": [
+            "<b>Translate Everything Automatically</b> är tillfälligt pausat"
+         ],
+         "Automatic translation is temporarily paused": [
+            "Automatisk översättning är tillfälligt pausad"
+         ],
+         "We noticed something unexpected in your recent translation activity and paused automatic translation on your account. Contact support and we’ll review it with you.": [
+            "Vi upptäckte något oväntat i din senaste översättningsaktivitet och pausade automatisk översättning på ditt konto. Kontakta supporten så granskar vi det tillsammans med dig."
+         ],
+         "<b>Translate Everything Automatically</b> is paused: monthly spending cap reached": [
+            "<b>Translate Everything Automatically</b> är pausat: månatligt utgiftstak har nåtts"
+         ],
+         "Automatic translation is paused: monthly spending cap reached": [
+            "Automatisk översättning är pausad: månatlig utgiftsgräns har nåtts"
+         ],
+         "This website reached the monthly spending cap set for it. Translation continues when the cap is raised, or when the cap resets. You can raise it on the AI Translation: billing and usage page.": [
+            "Denna webbplats har nått sitt månatliga utgiftstak. Översättningen fortsätter när taket höjs eller återställs. Du kan höja det på sidan AI-översättning: fakturering och användning."
+         ],
+         "Preparing content for translation": [
+            "Förbereder innehåll för översättning"
+         ],
+         "Preparing more content for translation": [
+            "Förbereder mer innehåll för översättning"
+         ],
+         "Your default language, %s, must be mapped to a supported language in order to use automatic translation.": [
+            "Ditt standardspråk, %s, måste kopplas till ett språk som stöds för att du ska kunna använda automatisk översättning."
+         ],
+         "Your language, %s, must be mapped to a supported language in order to use automatic translation.": [
+            "Ditt språk, %s, måste kopplas till ett språk som stöds för att du ska kunna använda automatisk översättning.",
+            "Följande språk på din webbplats måste kopplas till ett språk som stöds för att du ska kunna använda automatisk översättning: %s"
+         ],
+         "Automatic translation isn't available between %1$s and %2$s because they're recognized as the same language. Choose \"Duplicate\" instead to copy the content across.": [
+            "Automatisk översättning är inte tillgänglig mellan %1$s och %2$s eftersom de identifieras som samma språk. Välj “Duplicera” istället för att kopiera över innehållet.",
+            "Automatisk översättning är inte tillgänglig mellan %1$s och dessa språk eftersom de identifieras som samma språk: %2$s. Välj “Duplicera” istället för att kopiera över innehållet."
+         ],
+         "%d translation waiting for review": [
+            "%d översättning väntar på granskning",
+            "%d översättningar väntar på granskning"
+         ],
+         "<b>Translate Everything Automatically</b> has unresolved jobs": [
+            "<b>Translate Everything Automatically</b> har olösta jobb"
+         ],
+         "Automatic translation has unresolved jobs": [
+            "Automatisk översättning har olösta jobb"
+         ],
+         "%d job couldn't be completed. Go to <b>Translation Dashboard</b> to review and resolve.": [
+            "%d jobb kunde inte slutföras. Gå till <b>översättningspanelen</b> för att granska och åtgärda.",
+            "%d jobb kunde inte slutföras. Gå till <b>översättningspanelen</b> för att granska och åtgärda."
+         ],
+         "%1$s custom field became translatable (%2$s). Decide what happens to the translations that already exist.": [
+            "%1$s anpassat fält blev översättningsbart (%2$s). Bestäm vad som ska hända med de översättningar som redan finns.",
+            "%1$s anpassade fält blev översättningsbara (%2$s). Bestäm vad som ska hända med de översättningar som redan finns."
+         ],
+         "Review": [
+            "Granska"
+         ],
+         "Automatic translation status": [
+            "Status för automatisk översättning"
+         ],
+         "No translations in the queue": [
+            "Inga översättningar i kön"
+         ],
+         "Translate Everything Automatically": [
+            "Översätt allt automatiskt"
+         ],
+         "<b>Translate Everything Automatically</b> is active": [
+            "<b>Translate Everything Automatically</b> är aktivt"
+         ],
+         "<b>Translate Everything Automatically</b> is paused — payment required": [
+            "<b>Translate Everything Automatically</b> är pausat – betalning krävs"
+         ],
+         "Automatic translation is paused — payment required": [
+            "Automatisk översättning är pausad – betalning krävs"
+         ],
+         "We couldn’t process your payment. Click “Pay now” to complete the transaction and resume automatic translation.": [
+            "Vi kunde inte behandla din betalning. Klicka på ”Pay now” för att slutföra transaktionen och återuppta automatisk översättning."
+         ],
+         "<b>Translate Everything Automatically</b> is paused — unpaid balance on a linked account": [
+            "<b>Översätt allt automatiskt</b> har pausats – obetalt saldo på ett kopplat konto"
+         ],
+         "Automatic translation is paused — unpaid balance on a linked account": [
+            "Automatisk översättning har pausats – obetalt saldo på ett kopplat konto"
+         ],
+         "There is an unpaid balance on another account linked to this card. Settle it or contact support.": [
+            "Det finns ett obetalt saldo på ett annat konto kopplat till detta kort. Betala det eller kontakta support."
+         ],
+         "There is an unpaid balance on another account linked to this billing e-mail. Settle it or contact support.": [
+            "Det finns ett obetalt saldo på ett annat konto kopplat till denna faktura-e-post. Betala det eller kontakta support."
+         ],
+         "<b>Translate Everything</b> automatically is paused - not enough words": [
+            "<b>Översätt allt</b> automatiskt är pausat – inte tillräckligt med ord"
+         ],
+         "Automatic translation is paused — not enough words": [
+            "Automatisk översättning är pausad – inte tillräckligt med ord"
+         ],
+         "Translation will resume automatically once you assign more words.": [
+            "Översättningen återupptas automatiskt när du tilldelar fler ord."
+         ],
+         "You have %s prepaid translation words in your WPML account. Assign these words to this site to resume automatic translation": [
+            "Du har %s förbetalda översättningsord på ditt WPML-konto. Tilldela dessa ord till den här webbplatsen för att återuppta automatisk översättning",
+            "Du har %s förbetalda översättningsord på ditt WPML-konto. Tilldela dessa ord till den här webbplatsen för att återuppta automatisk översättning"
+         ],
+         "Your site doesn't meet WPML's minimum requirements": [
+            "Din webbplats uppfyller inte minimikraven för WPML"
+         ],
+         "Fix it": [
+            "Åtgärda det"
+         ],
+         "Stop": [
+            "Stoppa"
+         ],
+         "Pay now": [
+            "Betala nu"
+         ],
+         "Assign words": [
+            "Tilldela ord"
+         ],
+         "Go to Translation Jobs": [
+            "Gå till översättningsjobb"
+         ],
+         "Raise the cap": [
+            "Höj taket"
+         ],
+         "Contact support": [
+            "Kontakta support"
+         ],
+         "Go to billing": [
+            "Gå till fakturering"
+         ],
+         "Resume": [
+            "Återuppta"
+         ],
+         "Refreshing translation status. Please wait.": [
+            "Uppdaterar översättningsstatus. Vänta."
+         ],
+         "This translation couldn't be completed due to an unexpected error. Please try resending it.": [
+            "Den här översättningen kunde inte slutföras på grund av ett oväntat fel. Försök att skicka den igen."
+         ],
+         "Our translation system did not accept this request (it answered %d). Wait a minute and try again, and contact WPML support if it keeps happening.": [
+            "Vårt översättningssystem accepterade inte den här begäran (det svarade %d). Vänta en minut och försök igen, och kontakta WPML-supporten om det fortsätter att hända."
+         ]
+      }
+   }
+}

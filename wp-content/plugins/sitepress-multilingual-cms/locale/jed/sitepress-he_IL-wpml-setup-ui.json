@@ -1,0 +1,1078 @@
+{
+   "domain": "messages",
+   "locale_data": {
+      "messages": {
+         "": {
+            "domain": "messages",
+            "plural_forms": "nplurals=2; plural=(n != 1);",
+            "lang": "he_IL"
+         },
+         "Connecting this subsite to the main site's account…": [
+            "מחבר את אתר המשנה לחשבון של האתר הראשי…"
+         ],
+         "Retry now": [
+            "נסה שוב כעת"
+         ],
+         "Use a separate account for this subsite": [
+            "השתמש בחשבון נפרד עבור אתר משנה זה"
+         ],
+         "Select %s": [
+            "בחר %s"
+         ],
+         "From:": [
+            "מאת:"
+         ],
+         "--Choose language--": [
+            "--בחר שפה--"
+         ],
+         "to:": [
+            "אל:"
+         ],
+         "Set language pair(s) for Translator %s:": [
+            "הגדר צמדי שפות עבור המתרגם %s:"
+         ],
+         "+ Add more language pairs for this translator": [
+            "+ הוסף עוד צמדי שפות עבור מתרגם זה"
+         ],
+         "First Name": [
+            "שם פרטי"
+         ],
+         "Last Name": [
+            "שם משפחה"
+         ],
+         "Role": [
+            "תפקיד"
+         ],
+         "(required)": [
+            "(חובה)"
+         ],
+         "Select a role for the user": [
+            "בחר תפקיד עבור המשתמש"
+         ],
+         "Make sure that you have provided a correct email address e.g. name@domain.com": [
+            "ודא שסיפקת כתובת אימייל נכונה, לדוגמה name@domain.com"
+         ],
+         "This field is required": [
+            "שדה זה הוא חובה"
+         ],
+         "A translator can be any WordPress role.": [
+            "מתרגם יכול להיות בכל תפקיד של WordPress."
+         ],
+         "Username": [
+            "שם משתמש"
+         ],
+         "Email": [
+            "אימייל"
+         ],
+         "Search by name, username or email": [
+            "חיפוש לפי שם, שם משתמש או אימייל"
+         ],
+         "Your site has a large number of users, please enter the exact username or email address.": [
+            "באתר שלך יש מספר גדול של משתמשים, אנא הזן את שם המשתמש או את כתובת האימייל המדויקים."
+         ],
+         "Cancel": [
+            "בטל"
+         ],
+         "Add Translation Manager": [
+            "הוסף מנהל תרגום"
+         ],
+         "user": [
+            "משתמש"
+         ],
+         "Editor": [
+            "עורך"
+         ],
+         "Select an existing user and set them as Translation Manager": [
+            "בחר משתמש קיים והגדר אותו כמנהל תרגום"
+         ],
+         "Create a new user and set them as Translation Manager": [
+            "צור משתמש חדש והגדר אותו כמנהל תרגום"
+         ],
+         "Add a Translation Manager": [
+            "הוסף מנהל תרגום"
+         ],
+         "Select an existing user and set as Translator": [
+            "בחר משתמש קיים והגדר אותו כמתרגם"
+         ],
+         "Create a new user and set as Translator": [
+            "צור משתמש חדש והגדר אותו כמתרגם"
+         ],
+         "Set language pair(s)": [
+            "הגדר צמדי שפות"
+         ],
+         "Previous": [
+            "הקודם"
+         ],
+         "Save": [
+            "שמירה"
+         ],
+         "Add a Translator": [
+            "הוסף מתרגם"
+         ],
+         "Edit language pair(s) for translator": [
+            "עריכת צמדי שפות עבור מתרגם"
+         ],
+         "Name": [
+            "שם"
+         ],
+         "Language Pairs": [
+            "צמדי שפות"
+         ],
+         "You can translate to and from all languages": [
+            "אתה יכול לתרגם אל ומכל השפות"
+         ],
+         "Edit language pair(s)": [
+            "עריכת צמדי שפות"
+         ],
+         "Delete language pair(s)": [
+            "מחיקת צמדי שפות"
+         ],
+         "Can translate to and from all languages": [
+            "יכול לתרגם מכל השפות ולכולן"
+         ],
+         "An error occurred. Please try again.": [
+            "אירעה שגיאה. אנא נסה שוב."
+         ],
+         "WPML setup isn't working properly": [
+            "הגדרת WPML אינה פועלת כראוי"
+         ],
+         "Something interrupted the setup process.": [
+            "משהו קטע את תהליך ההגדרה."
+         ],
+         "You can safely reset the wizard and try again.": [
+            "ניתן לאפס בבטחה את אשף ההגדרה ולנסות שוב."
+         ],
+         "Resetting…": [
+            "מאתחל..."
+         ],
+         "Reset setup": [
+            "אפס הגדרה"
+         ],
+         "Need help?": [
+            "זקוק לעזרה?"
+         ],
+         "Contact support": [
+            "צור קשר עם התמיכה"
+         ],
+         "Back to Step %1$s: %2$s": [
+            "חזרה לשלב %1$s: %2$s"
+         ],
+         "Available": [
+            "זמין"
+         ],
+         "Not available": [
+            "לא זמין"
+         ],
+         "Understands your site's topic, audience and tone": [
+            "מבין את נושא האתר, קהל היעד והטון שלו"
+         ],
+         "Publish-ready quality, backed by our guarantee": [
+            "איכות מוכנה לפרסום, בגיבוי האחריות שלנו"
+         ],
+         "Review before publishing": [
+            "סקירה לפני פרסום"
+         ],
+         "Pay once per page – only added words are charged": [
+            "שלם פעם אחת לכל עמוד – רק מילים שנוספו יחויבו"
+         ],
+         "Per word, changes included": [
+            "לפי מילה, כולל שינויים"
+         ],
+         "A legacy engine": [
+            "מנוע מדור קודם"
+         ],
+         "<button>Switch to a different engine</button> if you prefer — no quality guarantee and no free translation edits with other engines.": [
+            "באפשרותך <button>לעבור למנוע אחר</button> אם תעדיף — ללא הבטחת איכות וללא עריכות תרגום בחינם במנועים אחרים."
+         ],
+         "Your content will be translated by <strong>Private Translation Cloud (PTC)</strong>, WPML's own AI engine. PTC lets you translate the entire site automatically, in one click, offering free translation edits.": [
+            "התוכן שלך יתורגם באמצעות <strong>Private Translation Cloud (PTC)</strong>, מנוע ה-AI של WPML. ‏PTC מאפשר לך לתרגם את האתר כולו באופן אוטומטי, בלחיצה אחת, ומציע עריכות תרגום בחינם."
+         ],
+         "Couldn't save — try again": [
+            "השמירה נכשלה — נסה שוב"
+         ],
+         "Your content will be translated by <strong>%s</strong>, a machine translation engine. You pay per word, including changes to content that's already translated.": [
+            "התוכן שלך יתורגם באמצעות <strong>%s</strong>, מנוע תרגום מכונה. התשלום הוא לפי מילה, כולל שינויים בתוכן שכבר תורגם."
+         ],
+         "Switch to PTC": [
+            "מעבר ל-PTC"
+         ],
+         "Switch away from PTC?": [
+            "לעזוב את PTC?"
+         ],
+         "DeepL, Google Translate or Microsoft Translator": [
+            "DeepL, Google Translate או Microsoft Translator"
+         ],
+         "Your engine now": [
+            "המנוע שלך כעת"
+         ],
+         "Switch away from PTC": [
+            "עזוב את PTC"
+         ],
+         "Stay with PTC": [
+            "הישאר עם PTC"
+         ],
+         "Technical Details (for WPML Support)": [
+            "פרטים טכניים (עבור תמיכת WPML)"
+         ],
+         "Copied!": [
+            "הועתק!"
+         ],
+         "Copy": [
+            "העתקה"
+         ],
+         "Failed to enable AI Translation Step": [
+            "הפעלת שלב תרגום ה-AI נכשלה"
+         ],
+         "AI Translation Activation Failed": [
+            "הפעלת תרגום AI נכשלה"
+         ],
+         "We could not load the AI translation setup. Try again, or skip this step for now.": [
+            "לא הצלחנו לטעון את הגדרת תרגום ה-AI. נסה שוב, או דלג על שלב זה לעת עתה."
+         ],
+         "Try again": [
+            "נסה שוב"
+         ],
+         "If it keeps failing, contact ": [
+            "אם התקלה נמשכת, צור קשר עם "
+         ],
+         "Please contact ": [
+            "אנא צור קשר עם "
+         ],
+         "WPML Support": [
+            "תמיכת WPML"
+         ],
+         " and provide the technical details below (use the Copy button to copy them).": [
+            " וספק את הפרטים הטכניים להלן (השתמש בכפתור ההעתקה כדי להעתיק אותם)."
+         ],
+         "Publish without review": [
+            "פרסם ללא סקירה"
+         ],
+         "Translations go live immediately in the target language.": [
+            "התרגומים מתפרסמים מיד בשפת היעד."
+         ],
+         "Wait for review before publishing": [
+            "המתן לסקירה לפני הפרסום"
+         ],
+         "Translations stay as drafts until a translation manager approves them.": [
+            "התרגומים נשארים כטיוטות עד שמנהל תרגום מאשר אותם."
+         ],
+         "Recommended": [
+            "מומלץ"
+         ],
+         "For DeepL, Google, and Microsoft we recommend a human review to confirm they are correct. PTC provides Better Than Human Translations that understand context, so you can confidently skip the review process.": [
+            "עבור DeepL, Google ו-Microsoft אנו ממליצים על סקירה אנושית כדי לוודא שהם נכונים. PTC מספק תרגומים טובים יותר מתרגום אנושי (Better Than Human Translations) שמבינים את ההקשר, כך שתוכל לדלג בביטחון על תהליך הסקירה."
+         ],
+         "Publish and mark for review": [
+            "פרסם וסמן לסקירה"
+         ],
+         "Translations go live but appear in a \"needs review\" queue.": [
+            "התרגומים מתפרסמים אך מופיעים בתור ”נדרשת סקירה“."
+         ],
+         "After auto-translation": [
+            "לאחר תרגום אוטומטי"
+         ],
+         "What happens to content once %s has translated it.": [
+            "מה קורה לתוכן לאחר ש-%s תרגם אותו."
+         ],
+         "Wait for review": [
+            "המתן לסקירה"
+         ],
+         "%1$s (<strong>%2$s</strong>)": [
+            "%1$s (<strong>%2$s</strong>)"
+         ],
+         "What would you like to do when WPML finishes translating your content automatically?": [
+            "מה תרצה לעשות כש-WPML יסיים לתרגם את התוכן שלך אוטומטית?"
+         ],
+         "Loading AI Translation...": [
+            "טוען תרגום AI..."
+         ],
+         "We couldn't save your AI translation context": [
+            "לא הצלחנו לשמור את הקשר תרגום ה-AI שלך"
+         ],
+         "Please edit a field to try again, or skip the AI translation setup.": [
+            "אנא ערוך שדה כדי לנסות שוב, או דלג על הגדרת תרגום ה-AI."
+         ],
+         "Are you sure?": [
+            "האם אתה בטוח?"
+         ],
+         "Skipping this step means that you will not be able to automatically translate the entire site.": [
+            "דילוג על שלב זה אומר שלא תוכל לתרגם אוטומטית את האתר כולו."
+         ],
+         "Yes, skip": [
+            "כן, דלג"
+         ],
+         "No, enter the details": [
+            "לא, הזן את הפרטים"
+         ],
+         "%s file upload failed.": [
+            "העלאת הקובץ %s נכשלה."
+         ],
+         "Flag": [
+            "דגל"
+         ],
+         "Flag file": [
+            "קובץ דגל"
+         ],
+         "You just added %s language. Next, select it as the site's default language or a translation language.": [
+            "זה עתה הוספת את השפה %s. לאחר מכן, בחר אותה כשפת ברירת המחדל של האתר או כשפת תרגום."
+         ],
+         "Language added": [
+            "השפה נוספה"
+         ],
+         "The value \"%s\" already exists": [
+            "הערך ”%s“ כבר קיים"
+         ],
+         "Add a new language": [
+            "הוסף שפה חדשה"
+         ],
+         "Create a country-specific language by choosing the general language from the list below. Then, choose the country it should be localized for.": [
+            "צור שפה ספציפית למדינה על ידי בחירת השפה הכללית מהרשימה למטה. לאחר מכן, בחר את המדינה עבורה היא צריכה לעבור לוקליזציה."
+         ],
+         "By choosing a combination that already exists in the database, WPML can help fill out the necessary fields. Read more about <AddingACustomLanguageLink />.": [
+            "על ידי בחירת שילוב שכבר קיים במסד הנתונים, WPML יכול לעזור למלא את השדות הדרושים. קרא עוד על <AddingACustomLanguageLink />."
+         ],
+         "Cannot find?": [
+            "לא מוצא?"
+         ],
+         "Click here": [
+            "לחץ כאן"
+         ],
+         "The wrong format. It may contain only small letters and \"-\". E.g: \"fr\" , \"pt-br\", \"zh-hans\"": [
+            "פורמט שגוי. הוא יכול להכיל רק אותיות קטנות ו-”-“. לדוגמה: ”fr“, ”pt-br“, ”zh-hans“"
+         ],
+         "Language": [
+            "שפה"
+         ],
+         "Location": [
+            "מיקום"
+         ],
+         "Code": [
+            "קוד"
+         ],
+         "Flags must be:": [
+            "דגלים חייבים להיות:"
+         ],
+         "Automatic Translation will use the default behavior for this language": [
+            "תרגום אוטומטי ישתמש בהתנהגות ברירת המחדל עבור שפה זו"
+         ],
+         "Language mapping": [
+            "מיפוי שפות"
+         ],
+         "Use Automatic Translation default behavior": [
+            "השתמש בהתנהגות ברירת המחדל של תרגום אוטומטי"
+         ],
+         "PNG, SVG, or JPG files": [
+            "קובצי PNG, SVG או JPG"
+         ],
+         "Default locale": [
+            "לוקאל ברירת מחדל"
+         ],
+         "The wrong format. It may contain only small letters and \"_\". E.g: \"de\" , \"de_DE\", \"zh_Hant_TW\"": [
+            "פורמט שגוי. הוא יכול להכיל רק אותיות קטנות ו- ”_“. לדוגמה: ”de“, ”de_DE“, ”zh_Hant_TW“"
+         ],
+         "hreflang": [
+            "hreflang"
+         ],
+         "18 x 12 pixels": [
+            "18 x 12 פיקסלים"
+         ],
+         "Encode url?": [
+            "לקודד כתובת URL?"
+         ],
+         "NO": [
+            "לא"
+         ],
+         "YES": [
+            "כן"
+         ],
+         " (required)": [
+            " (חובה)"
+         ],
+         "The name of your language as it will appear on your site's language switcher.": [
+            "שם השפה שלך כפי שיופיע בבורר השפות של האתר שלך."
+         ],
+         "Please fill in the field": [
+            "אנא מלא את השדה"
+         ],
+         "A unique value that identifies the language in the database and URL. Once saved, the language code cannot be changed.": [
+            "ערך ייחודי המזהה את השפה במסד הנתונים ובכתובת ה-URL. לאחר השמירה, לא ניתן לשנות את קוד השפה."
+         ],
+         "Save language": [
+            "שמור שפה"
+         ],
+         "If your custom language is similar to an existing language, you can use the existing language's spellcheck and automatic translation. For example, if your custom language is Swiss-German, you can map to German as the language to use for spellcheck and automatic translation. If you don't map your custom language to an existing language, spellcheck and automatic translation features will be unavailable in that language.": [
+            "אם השפה המותאמת אישית שלך דומה לשפה קיימת, תוכל להשתמש בבדיקת האיות ובתרגום האוטומטי של השפה הקיימת. לדוגמה, אם השפה המותאמת אישית שלך היא גרמנית-שוויצרית, תוכל למפות אותה לגרמנית כשפה לשימוש בבדיקת איות ובתרגום אוטומטי. אם לא תמפה את השפה המותאמת אישית שלך לשפה קיימת, תכונות בדיקת האיות והתרגום האוטומטי לא יהיו זמינות בשפה זו."
+         ],
+         "The value WPML checks when loading translations from MO and PO files. The default locale is included in the filenames in your /wp-content/languages/ folder in your WordPress setup.": [
+            "הערך ש-WPML בודק בעת טעינת תרגומים מקובצי MO ו-PO. לוקאל ברירת המחדל כלול בשמות הקבצים בתיקיית /wp-content/languages/ בהתקנת ה-WordPress שלך."
+         ],
+         "Google uses the hreflang attribute to direct users to sites in their relevant language and location. Examples:": [
+            "Google משתמשת בתכונת hreflang כדי להפנות משתמשים לאתרים בשפה ובמיקום הרלוונטיים להם. דוגמאות:"
+         ],
+         "All English-speaking users: en": [
+            "כל המשתמשים דוברי האנגלית: en"
+         ],
+         "English for UK users: en-gb": [
+            "אנגלית למשתמשים בבריטניה: en-gb"
+         ],
+         "English for US users: en-us": [
+            "אנגלית למשתמשים בארה\"ב: en-us"
+         ],
+         "Determines if URLs in this language are encoded or use ASCII characters (if unsure, leave it as \"No\").": [
+            "קובע אם כתובות URL בשפה זו מקודדות או משתמשות בתווי ASCII (אם אינך בטוח, השאר זאת כ-”לא“)."
+         ],
+         "adding a custom language": [
+            "הוספת שפה מותאמת אישית"
+         ],
+         "I will fix my server settings to display languages in directories later.": [
+            "אתקן את הגדרות השרת שלי להצגת שפות בספריות מאוחר יותר."
+         ],
+         "We could not verify your server's URL-rewrite support.": [
+            "לא הצלחנו לאמת את התמיכה של השרת שלך בשכתוב כתובות URL (URL-rewrite)."
+         ],
+         "Learn more about required server settings to display languages in directories": [
+            "למד עוד על הגדרות שרת נדרשות להצגת שפות בספריות"
+         ],
+         "I will change the permalink structure later.": [
+            "אשנה את מבנה הקישורים הישירים מאוחר יותר."
+         ],
+         "Languages in directories do not work with Plain permalinks.": [
+            "שפות בספריות אינן פועלות עם מבנה קישורים ישירים רגיל (Plain)."
+         ],
+         "Choose a different structure in Settings > Permalinks.": [
+            "בחר מבנה שונה תחת הגדרות > מבנה קישורים."
+         ],
+         "A different domain per language": [
+            "דומיין שונה לכל שפה"
+         ],
+         "This option is not yet available for Multisite installs": [
+            "אפשרות זו עדיין אינה זמינה עבור התקנות מולטיסייט"
+         ],
+         "Learn more about required server settings to use a different domain per language": [
+            "למד עוד על הגדרות שרת נדרשות לשימוש בדומיין שונה לכל שפה"
+         ],
+         "Language name added as a parameter": [
+            "שם השפה נוסף כפרמטר"
+         ],
+         "Learn more about Language URL Options": [
+            "למד עוד על אפשרויות כתובת URL של שפה"
+         ],
+         "My domains work. Continue without WPML's check.": [
+            "הדומיינים שלי פועלים. המשך ללא הבדיקה של WPML."
+         ],
+         "I will set up the domains for my secondary languages later.": [
+            "אגדיר את הדומיינים עבור השפות המשניות שלי מאוחר יותר."
+         ],
+         "Your server cannot convert international domain names. Enter the xn-- form of %s.": [
+            "השרת שלך אינו יכול להמיר שמות דומיין בינלאומיים. הזן את תצורת ה-xn--‎ של %s."
+         ],
+         "This domain loads, but a firewall or CDN blocked WPML's check.": [
+            "דומיין זה נטען, אך חומת אש או רשת CDN חסמו את הבדיקה של WPML."
+         ],
+         "This domain does not show this site.": [
+            "דומיין זה אינו מציג אתר זה."
+         ],
+         "This address belongs to another site on this network.": [
+            "כתובת זו שייכת לאתר אחר ברשת זו."
+         ],
+         "WPML could not reach this domain.": [
+            "ל-WPML לא הייתה אפשרות לגשת לדומיין זה."
+         ],
+         "If you choose this, these URLs will open a sub-site: %s.": [
+            "אם תבחר באפשרות זו, כתובות ה-URL הבאות יפתחו אתר משנה: %s.",
+            "אם תבחר באפשרות זו, כתובות ה-URL הבאות יפתחו אתר משנה: %s."
+         ],
+         "The domain you have entered is invalid.": [
+            "הדומיין שהזנת אינו חוקי."
+         ],
+         "The domain you have entered must be unique.": [
+            "הדומיין שהזנת חייב להיות ייחודי."
+         ],
+         "Please Note: Your site won't work in your secondary languages until this is successfully set up or you switch to a different URL option.": [
+            "שים לב: האתר שלך לא יעבוד בשפות המשניות שלך עד שזה יוגדר בהצלחה או שתעבור לאפשרות URL אחרת."
+         ],
+         "How would you like to structure your site's URLs?": [
+            "כיצד תרצה לבנות את כתובות ה-URL של האתר שלך?"
+         ],
+         "Different languages in directories": [
+            "שפות שונות בספריות"
+         ],
+         "The URL rewrite is not configured in your server.": [
+            "שכתוב ה-URL אינו מוגדר בשרת שלך."
+         ],
+         "your pages": [
+            "העמודים שלך"
+         ],
+         "your posts": [
+            "הפוסטים שלך"
+         ],
+         "the Language Switcher settings": [
+            "הגדרות בורר השפות"
+         ],
+         "Need help? <a>Using WPML's Plus Icons to Translate Content</a>": [
+            "זקוק לעזרה? <a>שימוש באייקוני הפלוס של WPML לתרגום תוכן</a>"
+         ],
+         "To start translating, look for the \"plus\" icons that WPML introduces next to content lists and editors. Click the \"plus\" icon under each language to translate.": [
+            "כדי להתחיל לתרגם, חפש את אייקוני ה”פלוס“ ש-WPML מציג לצד רשימות תוכן ועורכים. לחץ על אייקון ה”פלוס“ תחת כל שפה כדי לתרגם."
+         ],
+         "Apply settings while proceeding to:": [
+            "החל הגדרות תוך כדי מעבר אל:"
+         ],
+         "Translate your pages": [
+            "תרגם את העמודים שלך"
+         ],
+         "Translate your posts": [
+            "תרגם את הפוסטים שלך"
+         ],
+         "%s will translate your whole site and keep new content translated from now on. You're charged per word, including later changes.": [
+            "%s יתרגם את כל האתר שלך וימשיך לתרגם תוכן חדש מעתה והלאה. החיוב הוא לפי מילה, כולל שינויים מאוחרים יותר."
+         ],
+         "Private Translation Cloud (PTC) will translate your whole site and keep new content translated from now on. You pay once for what's translated — editing it afterward is free.": [
+            "Private Translation Cloud (PTC) יתרגם את כל האתר שלך וישמור על תוכן חדש מתורגם מעתה והלאה. אתה משלם פעם אחת על מה שתורגם — עריכתו לאחר מכן היא בחינם."
+         ],
+         "Automatic translation will translate your whole site and keep new content translated from now on.": [
+            "תרגום אוטומטי יתרגם את כל האתר שלך וימשיך לתרגם תוכן חדש מעתה והלאה."
+         ],
+         "the Translation Dashboard": [
+            "לוח בקרת התרגום"
+         ],
+         "Apply settings and start site's translation": [
+            "החל הגדרות והתחל בתרגום האתר"
+         ],
+         "Start translating your site by visiting the <b>Translation Dashboard</b>.": [
+            "התחל לתרגם את האתר שלך על ידי ביקור ב-<b>לוח בקרת תרגום</b>."
+         ],
+         "Apply settings and go to <b>Translation Dashboard</b>": [
+            "החל הגדרות ועבור אל <b>לוח בקרת תרגום</b>"
+         ],
+         "the WooCommerce Multilingual setup": [
+            "הגדרת WooCommerce Multilingual"
+         ],
+         "%s will start translating your site now and keep new content translated from now on. Next, you'll set up your multilingual store. Your products start translating once you finish the WooCommerce Multilingual setup.": [
+            "%s יתחיל לתרגם את האתר שלך כעת וימשיך לתרגם תוכן חדש מעתה והלאה. בשלב הבא תגדיר את החנות הרב-לשונית שלך. תרגום המוצרים יתחיל לאחר שתסיים את הגדרת WooCommerce Multilingual."
+         ],
+         "Private Translation Cloud (PTC) will start translating your site now and keep new content translated from now on. Next, you'll set up your multilingual store. Your products start translating once you finish the WooCommerce Multilingual setup. You pay once for what's translated. Editing it afterward is free.": [
+            "Private Translation Cloud (PTC) יתחיל לתרגם את האתר שלך כעת וישמור על תוכן חדש מתורגם מעתה והלאה. לאחר מכן, תגדיר את החנות הרב-לשונית שלך. המוצרים שלך יתחילו להיתרגם ברגע שתסיים את הגדרת WooCommerce Multilingual. אתה משלם פעם אחת על מה שתורגם. עריכתו לאחר מכן היא בחינם."
+         ],
+         "Automatic translation will start translating your site now and keep new content translated from now on. Next, you'll set up your multilingual store. Your products start translating once you finish the WooCommerce Multilingual setup.": [
+            "תרגום אוטומטי יתחיל לתרגם את האתר שלך כעת וימשיך לתרגם תוכן חדש מעתה והלאה. בשלב הבא תגדיר את החנות הרב-לשונית שלך. תרגום המוצרים יתחיל לאחר שתסיים את הגדרת WooCommerce Multilingual."
+         ],
+         "Continue to WooCommerce Multilingual Setup while translation begins": [
+            "המשך להגדרת WooCommerce Multilingual בזמן שהתרגום מתחיל"
+         ],
+         "Next, you need to set up your multilingual store.": [
+            "בשלב הבא, עליך להגדיר את החנות הרב-לשונית שלך."
+         ],
+         "Apply settings and continue to WooCommerce Multilingual Setup": [
+            "החל הגדרות והמשך להגדרת WooCommerce Multilingual"
+         ],
+         "support forum": [
+            "פורום תמיכה"
+         ],
+         "There was a critical error setting up WPML. Please contact our <LinkToSupportForum /> to resolve it.": [
+            "אירעה שגיאה קריטית בהגדרת WPML. אנא צור קשר עם ה-<LinkToSupportForum /> שלנו כדי לפתור אותה."
+         ],
+         "Hide error message": [
+            "הסתר הודעת שגיאה"
+         ],
+         "Show error message": [
+            "הצג הודעת שגיאה"
+         ],
+         "Go back": [
+            "חזור"
+         ],
+         "Congratulations, your WPML setup is ready!": [
+            "ברכות, הגדרת WPML שלך מוכנה!"
+         ],
+         "Apply your settings to make your site multilingual.": [
+            "החל את ההגדרות שלך כדי להפוך את האתר שלך לרב-לשוני."
+         ],
+         "For language switcher customization and more language options, navigate to <a>Settings → Language Switchers</a>.": [
+            "להתאמה אישית של בורר השפות ואפשרויות שפה נוספות, עבור אל <a>הגדרות ← בוררי שפות</a>."
+         ],
+         "When you're done with the setup, we recommend visiting <s>Settings → Language Switchers</s> for language switcher customization and more language options.": [
+            "לאחר שתסיים את ההגדרה, אנו ממליצים לבקר ב-<s>הגדרות ← בוררי שפות</s> לצורך התאמה אישית של בורר השפות ואפשרויות שפה נוספות."
+         ],
+         "Your site's translation has started": [
+            "תרגום האתר שלך התחיל"
+         ],
+         "Applying your setup choices": [
+            "מחיל את בחירות ההגדרה שלך"
+         ],
+         "%s is translating your content. There's nothing else you need to do here.": [
+            "%s מתרגם את התוכן שלך. אין צורך לבצע שום פעולה נוספת כאן."
+         ],
+         "PTC is translating your content. There's nothing else you need to do here.": [
+            "PTC מתרגם את התוכן שלך. אין שום דבר נוסף שעליך לעשות כאן."
+         ],
+         "Your content is being translated. There's nothing else you need to do here.": [
+            "התוכן שלך מתורגם כעת. אין צורך לבצע שום פעולה נוספת כאן."
+         ],
+         "We're applying all your setup choices and preparing WPML. This is a one-time process.": [
+            "אנחנו מחילים את כל בחירות ההגדרה שלך ומכינים את WPML. זהו תהליך חד-פעמי."
+         ],
+         "Taking you to %s…": [
+            "מעביר אותך אל %s..."
+         ],
+         "What are the languages of your site?": [
+            "מהן השפות של האתר שלך?"
+         ],
+         "Default language": [
+            "שפת ברירת מחדל"
+         ],
+         "What is the current language of your website?": [
+            "מהי השפה הנוכחית של האתר שלך?"
+         ],
+         "Translation languages": [
+            "שפות תרגום"
+         ],
+         "Which languages do you want to translate your site into?": [
+            "לאילו שפות תרצה לתרגם את האתר שלך?"
+         ],
+         "If you cannot find languages that you need in the list,": [
+            "אם אינך מוצא את השפות הדרושות לך ברשימה,"
+         ],
+         "create a custom language": [
+            "צור שפה מותאמת אישית"
+         ],
+         "Already purchased WPML?": [
+            "כבר רכשת את WPML?"
+         ],
+         "Enter your site key from your WPML account to receive automatic updates.": [
+            "הזן את מפתח האתר מחשבון ה-WPML שלך כדי לקבל עדכונים אוטומטיים."
+         ],
+         "Site key": [
+            "מפתח אתר"
+         ],
+         "Get a key for this site": [
+            "קבל מפתח לאתר זה"
+         ],
+         "If you don't have a WPML.org account or a valid subscription, %1$spurchase one%2$s to get automatic updates, full support, and a 30-day money-back guarantee.": [
+            "אם אין לך חשבון WPML.org או מנוי בתוקף, %1$sרכוש אחד%2$s כדי לקבל עדכונים אוטומטיים, תמיכה מלאה והתחייבות להחזר כספי למשך 30 יום."
+         ],
+         "This site key is too short. A site key has 10 letters and numbers. Copy it again from your WPML account.": [
+            "מפתח אתר זה קצר מדי. מפתח אתר מורכב מ-10 אותיות ומספרים. העתק אותו שוב מחשבון ה-WPML שלך."
+         ],
+         "This site key is too long. A site key has 10 letters and numbers. Copy it again from your WPML account.": [
+            "מפתח אתר זה ארוך מדי. מפתח אתר מורכב מ-10 אותיות ומספרים. העתק אותו שוב מחשבון ה-WPML שלך."
+         ],
+         "Error in activating plugin.": [
+            "שגיאה בהפעלת התוסף."
+         ],
+         "Error in installing plugin.": [
+            "שגיאה בהתקנת התוסף."
+         ],
+         "Some of your site will stay in one language": [
+            "חלק מהאתר שלך יישאר בשפה אחת"
+         ],
+         "You are leaving out these components. Here is what you will not be able to translate:": [
+            "אתה משאיר בחוץ את הרכיבים האלה. הנה מה שלא תוכל לתרגם:"
+         ],
+         "Go back and select them": [
+            "חזור ובחר אותם"
+         ],
+         "Your site needs these WPML components": [
+            "האתר שלך זקוק לרכיבי WPML אלו"
+         ],
+         "Based on the theme and plugins running on your site, these WPML components are essential for making your site fully multilingual. Without them, many parts of your site will not translate correctly. They are all included with your WPML purchase.": [
+            "בהתבסס על ערכת העיצוב והתוספים הפועלים באתר שלך, רכיבי WPML אלו חיוניים להפיכת האתר שלך לרב-לשוני באופן מלא. בלעדיהם, חלקים רבים באתר שלך לא יתורגמו כראוי. כולם כלולים ברכישת ה-WPML שלך."
+         ],
+         "Skip anyway": [
+            "דלג בכל זאת"
+         ],
+         "Install without them": [
+            "התקן בלעדיהם"
+         ],
+         "Also send content statistics and your list of plugins and themes, to improve WPML and get maintenance alerts.": [
+            "שלח גם נתוני סטטיסטיקה על תוכן ואת רשימת התוספים וערכות העיצוב שלך, כדי לשפר את WPML ולקבל התראות תחזוקה."
+         ],
+         "Content statistics are counts: how many posts and pages you have, how much text, and how much of it is translated into each language. The content itself is never sent. The list of plugins and themes lets us warn you about known compatibility problems.": [
+            "נתוני סטטיסטיקה על תוכן הם ספירות: כמה פוסטים ועמודים יש לך, כמה טקסט וכמה מתוכו מתורגם לכל שפה. התוכן עצמו לעולם אינו נשלח. רשימת התוספים וערכות העיצוב מאפשרת לנו להזהיר אותך לגבי בעיות תאימות ידועות."
+         ],
+         "What WPML shares with wpml.org": [
+            "מה WPML משתף עם wpml.org"
+         ],
+         "WPML sends wpml.org your site's WPML version, setup and translation settings, so that your account, updates and support work.": [
+            "WPML שולח ל-wpml.org את גרסת ה-WPML של האתר שלך ואת הגדרות ההתקנה והתרגום, כדי שהחשבון, העדכונים והתמיכה יפעלו כראוי."
+         ],
+         "Privacy and data usage policy": [
+            "מדיניות פרטיות ושימוש בנתונים"
+         ],
+         "Full details of the info we’re proposing to share": [
+            "פרטים מלאים על המידע שאנו מציעים לשתף"
+         ],
+         "How it works": [
+            "איך זה עובד"
+         ],
+         "You select and submit what to translate.": [
+            "אתה בוחר ושולח מה לתרגם."
+         ],
+         "Costs": [
+            "עלויות"
+         ],
+         "Pay per translation job submitted.<br/>Each update or new content batch is a separate charge.": [
+            "שלם עבור כל משימת תרגום שנשלחה.<br/>כל עדכון או מקבץ תוכן חדש כרוכים בחיוב נפרד."
+         ],
+         "Ideal for": [
+            "אידיאלי עבור"
+         ],
+         "PTC (Private Translation Cloud) is WPML's own AI translation engine. It translates your entire site into every language you selected, in the background. You can edit any translation and exclude post types.": [
+            "PTC (Private Translation Cloud) הוא מנוע תרגום ה-AI של WPML. הוא מתרגם את כל האתר שלך לכל שפה שבחרת, ברקע. תוכל לערוך כל תרגום ולהחריג סוגי פוסטים."
+         ],
+         "Pay once for total content translated.<br/><strong>Revisions are free</strong> — only extending content is charged.": [
+            "שלם פעם אחת על סך התוכן שתורגם.<br/><strong>הגהות הן בחינם</strong> — רק הרחבת תוכן כרוכה בתשלום."
+         ],
+         "Included with PTC": [
+            "כלול ב-PTC"
+         ],
+         "Only with PTC — not with %s": [
+            "רק ב-PTC — לא ב-%s"
+         ],
+         "your current engine": [
+            "המנוע הנוכחי שלך"
+         ],
+         "%s translates your entire site into every language you selected, in the background. You can edit any translation and exclude post types.": [
+            "%s מתרגם ברקע את כל האתר שלך לכל שפה שבחרת. תוכל לערוך כל תרגום ולהחריג סוגי פוסטים."
+         ],
+         "Charged per word, including changes to content that's already translated.": [
+            "חיוב לפי מילה, כולל שינויים בתוכן שכבר תורגם."
+         ],
+         "You choose what to translate, from the Translation Dashboard or with \"+\" next to each page. PTC translates it.": [
+            "אתם בוחרים מה לתרגם, מלוח בקרת תרגום או באמצעות ”+“ לצד כל עמוד. PTC מתרגם את התוכן."
+         ],
+         "Partial site translation": [
+            "תרגום חלקי של האתר"
+         ],
+         "Maximum control": [
+            "שליטה מקסימלית"
+         ],
+         "Quality without the work": [
+            "איכות ללא המאמץ"
+         ],
+         "You choose what to translate. You or your translators write each translation in the Advanced Translation Editor.": [
+            "אתם בוחרים מה לתרגם. אתם או המתרגמים שלכם כותבים כל תרגום בעורך התרגום המתקדם."
+         ],
+         "No words used, unless you start from a machine translation in the editor.": [
+            "אין שימוש במילים, אלא אם תתחיל מתרגום מכונה בעורך."
+         ],
+         "Your own translators": [
+            "מתרגמים משלך"
+         ],
+         "Texts that need a human touch": [
+            "טקסטים שזקוקים למגע אנושי"
+         ],
+         "PTC": [
+            "PTC"
+         ],
+         "PTC translates what you send. You review.": [
+            "PTC מתרגם את מה שאתם שולחים. אתם סוקרים."
+         ],
+         "I translate": [
+            "אתרגם בעצמי"
+         ],
+         "You or your translators write it.": [
+            "אתם או המתרגמים שלכם כותבים אותו."
+         ],
+         "When you start a translation, who translates?": [
+            "כשאתם מתחילים תרגום, מי מתרגם?"
+         ],
+         "Who translates": [
+            "מי מתרגם"
+         ],
+         "Contact our support team for help": [
+            "צור קשר עם צוות התמיכה שלנו לקבלת עזרה"
+         ],
+         "<LinkToTheDifferentWaysYouCanTranslateYourSite/> with choosing the best mode for your site.": [
+            "<LinkToTheDifferentWaysYouCanTranslateYourSite/> עם בחירת המצב הטוב ביותר עבור האתר שלך."
+         ],
+         "How would you like to translate your content?": [
+            "כיצד תרצה לתרגם את התוכן שלך?"
+         ],
+         "Translate Everything Automatically": [
+            "תרגם הכל אוטומטית"
+         ],
+         "Translations always in sync": [
+            "תרגומים תמיד מסונכרנים"
+         ],
+         "Full-site automatic translation needs AI translation set up.": [
+            "תרגום אוטומטי של כל האתר דורש הגדרת תרגום AI."
+         ],
+         "New and updated content translated automatically": [
+            "תוכן חדש ומעודכן מתורגם באופן אוטומטי"
+         ],
+         "Set up AI translation": [
+            "הגדר תרגום AI"
+         ],
+         "Sites that publish often": [
+            "אתרים שמפרסמים לעיתים קרובות"
+         ],
+         "All your languages at once": [
+            "כל השפות שלך בו-זמנית"
+         ],
+         "Translate Some: You Choose What to Translate": [
+            "תרגם חלק מהתוכן: אתה בוחר מה לתרגם"
+         ],
+         "Select this option": [
+            "בחר באפשרות זו"
+         ],
+         "WPML uses the Advanced Translation Editor. You can change the editor later in WPML > Settings > Translation editor and method.": [
+            "WPML משתמש בעורך התרגום המתקדם. תוכלו לשנות את העורך מאוחר יותר ב־WPML > הגדרות > עורך ושיטת תרגום."
+         ],
+         "Quality guarantee, bad translations refunded": [
+            "הבטחת איכות, החזר כספי על תרגומים גרועים"
+         ],
+         "Can't decide?": [
+            "לא מצליח להחליט?"
+         ],
+         "Pay once — revisions are free": [
+            "משלמים פעם אחת — תיקונים הם בחינם"
+         ],
+         "Known upfront costs": [
+            "עלויות ידועות מראש"
+         ],
+         "Publish-ready results, no review needed": [
+            "תוצאות מוכנות לפרסום, ללא צורך בסקירה"
+         ],
+         "Marketing optimization based on your site and audience": [
+            "אופטימיזציה שיווקית המבוססת על האתר וקהל היעד שלך"
+         ],
+         "Calculate Translation Costs": [
+            "חשב עלויות תרגום"
+         ],
+         "Review your site content and estimate the translation cost based on what you choose to translate.": [
+            "סקור את תוכן האתר שלך והערך את עלות התרגום בהתבסס על מה שתבחר לתרגם."
+         ],
+         "Connecting to Automatic Translation…": [
+            "מתחבר לתרגום אוטומטי…"
+         ],
+         "Before translating everything": [
+            "לפני שמתרגמים הכל"
+         ],
+         "You can continue without them. Nothing here stops the setup.": [
+            "תוכל להמשיך בלעדיהם. שום דבר כאן אינו עוצר את ההגדרה."
+         ],
+         "Translation Contributors": [
+            "תורמים לתרגום"
+         ],
+         "Users of this site": [
+            "משתמשים באתר זה"
+         ],
+         "You will choose or create new users of this WordPress site as the translators. You can also choose yourself. This allows you to set up a team of translators working in different language pairs.": [
+            "אתה תבחר או תיצור משתמשים חדשים באתר WordPress זה כמתרגמים. תוכל גם לבחור בעצמך. זה מאפשר לך להקים צוות מתרגמים שעובדים בצמדי שפות שונים."
+         ],
+         "A professional translation service": [
+            "שירות תרגום מקצועי"
+         ],
+         "You have preselected %s to translate your content. Finish setting it up by entering the API token they provided to you.": [
+            "בחרת מראש ב-%s לתרגום התוכן שלך. סיים את ההגדרה על ידי הזנת טוקן ה-API שהם סיפקו לך."
+         ],
+         "WPML offers tight integration with over 70 translation services. You will choose the translation service that you prefer and enjoy a streamlined process for sending jobs and receiving completed translations.": [
+            "WPML מציע אינטגרציה הדוקה עם למעלה מ-70 שירותי תרגום. תוכל לבחור את שירות התרגום המועדף עליך וליהנות מתהליך יעיל לשליחת עבודות וקבלת תרגומים מושלמים."
+         ],
+         "Human Translation": [
+            "תרגום אנושי"
+         ],
+         "Besides the AI translation, you can translate yourself, add your own team of translators and use professional translation services.": [
+            "מלבד תרגום ה-AI, תוכל לתרגם בעצמך, להוסיף צוות מתרגמים משלך ולהשתמש בשירותי תרגום מקצועיים."
+         ],
+         "I'd like to set up human translation by:": [
+            "ברצוני להגדיר תרגום אנושי על ידי:"
+         ],
+         "Only myself": [
+            "רק אני"
+         ],
+         "You will be the sole translator for this site.": [
+            "אתה תהיה המתרגם היחיד באתר זה."
+         ],
+         "A Translation Manager who will setup the translators for my site": [
+            "מנהל תרגום שיגדיר את המתרגמים עבור האתר שלי"
+         ],
+         "You will choose a user of this site and delegate the setup of translators to him/her. Choose this option when you are building a website for a client, who will set up translator users or choose a translation service.": [
+            "אתה תבחר משתמש באתר זה ותאציל לו את הגדרת המתרגמים. בחר באפשרות זו כאשר אתה בונה אתר עבור לקוח, והוא זה שיגדיר את המתרגמים או יבחר בשירות תרגום."
+         ],
+         "Error: %s": [
+            "שגיאה: %s"
+         ],
+         "Authenticate": [
+            "אמת"
+         ],
+         "To send content and receive translations from <service_name />, enter the credentials you received from them.": [
+            "כדי לשלוח תוכן ולקבל תרגומים מ-<service_name />, הזן את פרטי הגישה שקיבלת מהם."
+         ],
+         "Need credentials? Contact <link_to_service />": [
+            "צריך פרטי גישה? צור קשר עם <link_to_service />"
+         ],
+         "Success! You can start sending content to %s for translation after you finish the setup wizard.": [
+            "הצלחה! תוכל להתחיל לשלוח תוכן ל-%s לתרגום לאחר שתסיים את אשף ההגדרה."
+         ],
+         "Choose a different one": [
+            "בחר שירות אחר"
+         ],
+         "The credentials are invalid. Please, try again.": [
+            "פרטי הגישה אינם תקפים. אנא נסה שוב."
+         ],
+         "Choose a Translation Service": [
+            "בחר שירות תרגום"
+         ],
+         "Loading": [
+            "טוען"
+         ],
+         "A new language could not be added correctly": [
+            "לא ניתן היה להוסיף שפה חדשה בצורה נכונה"
+         ],
+         "The language could not be added.": [
+            "לא ניתן היה להוסיף את השפה."
+         ],
+         "WPML no longer offers this language. You can still add it as a custom language with the same code: use “create a custom language” under the language lists.": [
+            "WPML אינו מציע עוד שפה זו. עדיין תוכל להוסיף אותה כשפה מותאמת אישית עם אותו קוד: השתמש ב”יצירת שפה מותאמת אישית“ מתחת לרשימות השפות."
+         ],
+         "%1$s (%2$s)": [
+            "%1$s (%2$s)"
+         ],
+         "This site has content from before in this language. Add the language from WPML → Languages, which asks whether to bring that content back or start fresh.": [
+            "באתר זה קיים תוכן קודם בשפה זו. הוסף את השפה דרך WPML ← שפות, שם תוכל לבחור אם לשחזר את התוכן הקודם או להתחיל מחדש."
+         ],
+         "Enter a language code.": [
+            "הזן קוד שפה."
+         ],
+         "The language code can only contain letters, numbers, hyphens and underscores.": [
+            "קוד השפה יכול להכיל אותיות, מספרים, מקפים וקווים תחתונים בלבד."
+         ],
+         "The language code is too long.": [
+            "קוד השפה ארוך מדי."
+         ],
+         "The locale is not in a valid format, for example en_US.": [
+            "ה-locale אינו בפורמט תקין, לדוגמה en_US."
+         ],
+         "Choose a language from the list.": [
+            "בחר שפה מהרשימה."
+         ],
+         "This language needs a country. Choose one and try again.": [
+            "שפה זו דורשת מדינה. בחר מדינה ונסה שוב."
+         ],
+         "This language is not offered for that country. Choose another country.": [
+            "שפה זו אינה מוצעת עבור מדינה זו. בחר מדינה אחרת."
+         ],
+         "This language is no longer offered for that country. Choose another country.": [
+            "שפה זו אינה מוצעת עוד עבור מדינה זו. בחר מדינה אחרת."
+         ],
+         "This language is already on the site.": [
+            "שפה זו כבר קיימת באתר."
+         ],
+         "Another language already uses this language code. Choose a different code.": [
+            "שפה אחרת כבר משתמשת בקוד שפה זה. בחר קוד שונה."
+         ],
+         "Another language on the site already has this language and country. Choose a different country.": [
+            "שפה אחרת באתר כבר משתמשת בשפה ובמדינה אלו. בחר מדינה אחרת."
+         ],
+         "A custom language on this site already uses this code. Add it again as a custom language with the same code.": [
+            "שפה מותאמת אישית באתר זה כבר משתמשת בקוד זה. הוסף אותה שוב כשפה מותאמת אישית עם אותו הקוד."
+         ],
+         "The language could not be saved. Please try again.": [
+            "לא ניתן היה לשמור את השפה. אנא נסה שוב."
+         ],
+         "Your products, product categories and checkout pages stay in one language, and you cannot sell in other currencies.": [
+            "המוצרים, קטגוריות המוצרים ועמודי התשלום שלך יישארו בשפה אחת, ולא תוכל למכור במטבעות אחרים."
+         ],
+         "The content you enter in custom fields stays in one language.": [
+            "התוכן שתזין בשדות מותאמים אישית יישאר בשפה אחת."
+         ],
+         "Texts that are not in posts or pages stay in one language. This includes your menus, widgets, and the texts that come from your theme and plugins.": [
+            "טקסטים שאינם בפוסטים או בעמודים יישארו בשפה אחת. זה כולל את התפריטים, הווידג'טים והטקסטים שמגיעים מערכת העיצוב ומהתוספים שלך."
+         ],
+         "You cannot use different images and other media in each language.": [
+            "לא ניתן להשתמש בתמונות שונות ובמדיה אחרת בכל שפה."
+         ],
+         "Your site cannot run in more than one language. WPML needs this component.": [
+            "האתר שלך לא יכול לפעול ביותר משפה אחת. WPML זקוק לרכיב זה."
+         ],
+         "Some of your site content stays in one language without this component.": [
+            "חלק מתוכן האתר שלך יישאר בשפה אחת ללא רכיב זה."
+         ],
+         "Languages": [
+            "שפות"
+         ],
+         "URL Format": [
+            "פורמט URL"
+         ],
+         "Register WPML": [
+            "רישום WPML"
+         ],
+         "AI Translation": [
+            "תרגום AI"
+         ],
+         "Skip the AI translation setup": [
+            "דלג על הגדרת תרגום AI"
+         ],
+         "Translation Mode": [
+            "מצב תרגום"
+         ],
+         "Back to Translation Mode": [
+            "חזרה למצב תרגום"
+         ],
+         "Support": [
+            "תמיכה"
+         ],
+         "Plugins": [
+            "תוספים"
+         ],
+         "Finished": [
+            "סיום"
+         ],
+         "Back": [
+            "חזור"
+         ],
+         "Continue": [
+            "המשך"
+         ],
+         "Skip": [
+            "דלג"
+         ],
+         "Install and activate": [
+            "התקן והפעל"
+         ],
+         "Finish": [
+            "סיים"
+         ],
+         "WPML could not save your progress because the wizard state on the server is out of sync. Please reload this page and repeat the last step.": [
+            "WPML לא הצליח לשמור את ההתקדמות שלך מכיוון שמצב האשף בשרת אינו מסונכרן. אנא רענן עמוד זה וחזור על השלב האחרון."
+         ],
+         "Search translation services": [
+            "חפש שירותי תרגום"
+         ],
+         "Search": [
+            "חיפוש"
+         ],
+         "Settings": [
+            "הגדרות"
+         ],
+         "It’s not currently possible to connect a translation service when WPML is set to translate your site’s content automatically. To use a translation service, please change your translation mode on the <LinkToSettingsPage /> page.": [
+            "כרגע לא ניתן להתחבר לשירות תרגום כאשר WPML מוגדר לתרגם את תוכן האתר שלך אוטומטית. כדי להשתמש בשירות תרגום, אנא שנה את מצב התרגום שלך בעמוד ה-<LinkToSettingsPage />."
+         ],
+         "Sort descending": [
+            "מיון בסדר יורד"
+         ],
+         "Sort ascending": [
+            "מיון בסדר עולה"
+         ],
+         "Cancel sorting": [
+            "בטל מיון"
+         ],
+         "Documentation": [
+            "תיעוד"
+         ],
+         "Activate": [
+            "הפעלה"
+         ],
+         "Description": [
+            "תיאור"
+         ],
+         "Ranking": [
+            "דירוג"
+         ],
+         "language URL directory and language name\u0004%1$s (%2$s)": [
+            "%1$s (%2$s)"
+         ]
+      }
+   }
+}

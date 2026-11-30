@@ -1,0 +1,39 @@
+{
+   "domain": "messages",
+   "locale_data": {
+      "messages": {
+         "": {
+            "domain": "messages",
+            "plural_forms": "nplurals=2; plural=(n != 1);",
+            "lang": "pt_BR"
+         },
+         "Any changes you make here will be lost if you later open this translation in the WPML Translation Editor.": [
+            "Todas as alterações feitas aqui serão perdidas se você abrir esta tradução posteriormente no Editor de tradução do WPML."
+         ],
+         "Any changes you make will be lost the next time you send this page for translation.": [
+            "Todas as alterações feitas serão perdidas na próxima vez que você enviar esta página para tradução."
+         ],
+         "Edit in <b>WPML Translation Editor</b>": [
+            "Editar no <b>Editor de tradução do WPML</b>"
+         ],
+         "Edit in <b>Advanced Translation Editor</b>": [
+            "Editar no <b>Editor de tradução avançado</b>"
+         ],
+         "Warning:": [
+            "Aviso:"
+         ],
+         "Edits you're about to make will be lost": [
+            "As edições que você está prestes a fazer serão perdidas"
+         ],
+         "You are about to edit this translation using %s.": [
+            "Você está prestes a editar esta tradução usando %s."
+         ],
+         "Go back": [
+            "Voltar"
+         ],
+         "Edit anyway (Not recommended)": [
+            "Editar mesmo assim (Não recomendado)"
+         ]
+      }
+   }
+}

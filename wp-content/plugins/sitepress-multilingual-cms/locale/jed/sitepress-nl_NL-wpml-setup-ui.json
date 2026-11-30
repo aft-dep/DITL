@@ -1,0 +1,1078 @@
+{
+   "domain": "messages",
+   "locale_data": {
+      "messages": {
+         "": {
+            "domain": "messages",
+            "plural_forms": "nplurals=2; plural=(n != 1);",
+            "lang": "nl_NL"
+         },
+         "Connecting this subsite to the main site's account…": [
+            "Deze subsite verbinden met het account van de hoofdsite…"
+         ],
+         "Retry now": [
+            "Nu opnieuw proberen"
+         ],
+         "Use a separate account for this subsite": [
+            "Gebruik een apart account voor deze subsite"
+         ],
+         "Select %s": [
+            "Selecteer %s"
+         ],
+         "From:": [
+            "Van:"
+         ],
+         "--Choose language--": [
+            "--Kies taal--"
+         ],
+         "to:": [
+            "naar:"
+         ],
+         "Set language pair(s) for Translator %s:": [
+            "Taalkoppel(s) instellen voor vertaler %s:"
+         ],
+         "+ Add more language pairs for this translator": [
+            "+ Meer taalkoppels toevoegen voor deze vertaler"
+         ],
+         "First Name": [
+            "Voornaam"
+         ],
+         "Last Name": [
+            "Achternaam"
+         ],
+         "Role": [
+            "Rol"
+         ],
+         "(required)": [
+            "(vereist)"
+         ],
+         "Select a role for the user": [
+            "Selecteer een rol voor de gebruiker"
+         ],
+         "Make sure that you have provided a correct email address e.g. name@domain.com": [
+            "Zorg ervoor dat u een correct e-mailadres heeft opgegeven, bijv. name@domain.com"
+         ],
+         "This field is required": [
+            "Dit veld is verplicht"
+         ],
+         "A translator can be any WordPress role.": [
+            "Een vertaler kan elke WordPress-rol hebben."
+         ],
+         "Username": [
+            "Gebruikersnaam"
+         ],
+         "Email": [
+            "E-mail"
+         ],
+         "Search by name, username or email": [
+            "Zoeken op naam, gebruikersnaam of e-mail"
+         ],
+         "Your site has a large number of users, please enter the exact username or email address.": [
+            "Uw site heeft een groot aantal gebruikers, voer de exacte gebruikersnaam of het e-mailadres in."
+         ],
+         "Cancel": [
+            "Annuleren"
+         ],
+         "Add Translation Manager": [
+            "Vertaalbeheerder toevoegen"
+         ],
+         "user": [
+            "gebruiker"
+         ],
+         "Editor": [
+            "Redacteur"
+         ],
+         "Select an existing user and set them as Translation Manager": [
+            "Selecteer een bestaande gebruiker en stel deze in als vertaalbeheerder"
+         ],
+         "Create a new user and set them as Translation Manager": [
+            "Maak een nieuwe gebruiker aan en stel deze in als vertaalbeheerder"
+         ],
+         "Add a Translation Manager": [
+            "Een vertaalbeheerder toevoegen"
+         ],
+         "Select an existing user and set as Translator": [
+            "Selecteer een bestaande gebruiker en stel deze in als vertaler"
+         ],
+         "Create a new user and set as Translator": [
+            "Maak een nieuwe gebruiker aan en stel deze in als vertaler"
+         ],
+         "Set language pair(s)": [
+            "Taalkoppel(s) instellen"
+         ],
+         "Previous": [
+            "Vorige"
+         ],
+         "Save": [
+            "Opslaan"
+         ],
+         "Add a Translator": [
+            "Een vertaler toevoegen"
+         ],
+         "Edit language pair(s) for translator": [
+            "Taalkoppel(s) voor vertaler bewerken"
+         ],
+         "Name": [
+            "Naam"
+         ],
+         "Language Pairs": [
+            "Taalkoppels"
+         ],
+         "You can translate to and from all languages": [
+            "U kunt van en naar alle talen vertalen"
+         ],
+         "Edit language pair(s)": [
+            "Taalkoppel(s) bewerken"
+         ],
+         "Delete language pair(s)": [
+            "Taalkoppel(s) verwijderen"
+         ],
+         "Can translate to and from all languages": [
+            "Kan naar en vanuit alle talen vertalen"
+         ],
+         "An error occurred. Please try again.": [
+            "Er is een fout opgetreden. Probeer het opnieuw."
+         ],
+         "WPML setup isn't working properly": [
+            "WPML-installatie werkt niet naar behoren"
+         ],
+         "Something interrupted the setup process.": [
+            "Iets heeft het installatieproces onderbroken."
+         ],
+         "You can safely reset the wizard and try again.": [
+            "U kunt de wizard veilig resetten en het opnieuw proberen."
+         ],
+         "Resetting…": [
+            "Resetten…"
+         ],
+         "Reset setup": [
+            "Installatie resetten"
+         ],
+         "Need help?": [
+            "Hulp nodig?"
+         ],
+         "Contact support": [
+            "Contact opnemen met support"
+         ],
+         "Back to Step %1$s: %2$s": [
+            "Terug naar stap %1$s: %2$s"
+         ],
+         "Available": [
+            "Beschikbaar"
+         ],
+         "Not available": [
+            "Niet beschikbaar"
+         ],
+         "Understands your site's topic, audience and tone": [
+            "Begrijpt het onderwerp, het publiek en de toon van uw site"
+         ],
+         "Publish-ready quality, backed by our guarantee": [
+            "Kwaliteit die klaar is voor publicatie, ondersteund door onze garantie"
+         ],
+         "Review before publishing": [
+            "Controleren voor publicatie"
+         ],
+         "Pay once per page – only added words are charged": [
+            "Betaal eenmalig per pagina – alleen toegevoegde woorden worden in rekening gebracht"
+         ],
+         "Per word, changes included": [
+            "Per woord, inclusief wijzigingen"
+         ],
+         "A legacy engine": [
+            "Een legacy engine"
+         ],
+         "<button>Switch to a different engine</button> if you prefer — no quality guarantee and no free translation edits with other engines.": [
+            "<button>Schakel over naar een andere engine</button> als u dat wilt — geen kwaliteitsgarantie en geen gratis vertaalbewerkingen bij andere engines."
+         ],
+         "Your content will be translated by <strong>Private Translation Cloud (PTC)</strong>, WPML's own AI engine. PTC lets you translate the entire site automatically, in one click, offering free translation edits.": [
+            "Uw inhoud wordt vertaald door <strong>Private Translation Cloud (PTC)</strong>, de eigen AI-engine van WPML. Met PTC kunt u de hele site automatisch met één klik vertalen, inclusief gratis vertaalbewerkingen."
+         ],
+         "Couldn't save — try again": [
+            "Kon niet opslaan — probeer het opnieuw"
+         ],
+         "Your content will be translated by <strong>%s</strong>, a machine translation engine. You pay per word, including changes to content that's already translated.": [
+            "Uw inhoud wordt vertaald door <strong>%s</strong>, een machinevertalingsengine. U betaalt per woord, inclusief wijzigingen aan reeds vertaalde inhoud."
+         ],
+         "Switch to PTC": [
+            "Overschakelen naar PTC"
+         ],
+         "Switch away from PTC?": [
+            "Afstappen van PTC?"
+         ],
+         "DeepL, Google Translate or Microsoft Translator": [
+            "DeepL, Google Translate of Microsoft Translator"
+         ],
+         "Your engine now": [
+            "Uw huidige engine"
+         ],
+         "Switch away from PTC": [
+            "Stap af van PTC"
+         ],
+         "Stay with PTC": [
+            "Blijf bij PTC"
+         ],
+         "Technical Details (for WPML Support)": [
+            "Technische details (voor WPML-support)"
+         ],
+         "Copied!": [
+            "Gekopieerd!"
+         ],
+         "Copy": [
+            "Kopiëren"
+         ],
+         "Failed to enable AI Translation Step": [
+            "Inschakelen van stap AI-vertaling mislukt"
+         ],
+         "AI Translation Activation Failed": [
+            "Activering van AI-vertaling mislukt"
+         ],
+         "We could not load the AI translation setup. Try again, or skip this step for now.": [
+            "We konden de configuratie voor AI-vertaling niet laden. Probeer het opnieuw of sla deze stap voor nu over."
+         ],
+         "Try again": [
+            "Opnieuw proberen"
+         ],
+         "If it keeps failing, contact ": [
+            "Als het blijft mislukken, neem dan contact op met "
+         ],
+         "Please contact ": [
+            "Neem contact op met "
+         ],
+         "WPML Support": [
+            "WPML-support"
+         ],
+         " and provide the technical details below (use the Copy button to copy them).": [
+            " en vermeld de onderstaande technische details (gebruik de knop Kopiëren om ze te kopiëren)."
+         ],
+         "Publish without review": [
+            "Publiceren zonder beoordeling"
+         ],
+         "Translations go live immediately in the target language.": [
+            "Vertalingen gaan onmiddellijk live in de doeltaal."
+         ],
+         "Wait for review before publishing": [
+            "Wachten op beoordeling voor publicatie"
+         ],
+         "Translations stay as drafts until a translation manager approves them.": [
+            "Vertalingen blijven concepten totdat een vertaalbeheerder ze goedkeurt."
+         ],
+         "Recommended": [
+            "Aanbevolen"
+         ],
+         "For DeepL, Google, and Microsoft we recommend a human review to confirm they are correct. PTC provides Better Than Human Translations that understand context, so you can confidently skip the review process.": [
+            "Voor DeepL, Google en Microsoft raden we een menselijke beoordeling aan om te bevestigen dat ze correct zijn. PTC biedt vertalingen die beter zijn dan menselijke vertalingen en die context begrijpen, zodat u het beoordelingsproces met een gerust hart kunt overslaan."
+         ],
+         "Publish and mark for review": [
+            "Publiceren en markeren voor beoordeling"
+         ],
+         "Translations go live but appear in a \"needs review\" queue.": [
+            "Vertalingen gaan live, maar verschijnen in een wachtrij voor beoordeling."
+         ],
+         "After auto-translation": [
+            "Na automatische vertaling"
+         ],
+         "What happens to content once %s has translated it.": [
+            "Wat er met inhoud gebeurt zodra %s deze heeft vertaald."
+         ],
+         "Wait for review": [
+            "Wachten op review"
+         ],
+         "%1$s (<strong>%2$s</strong>)": [
+            "%1$s (<strong>%2$s</strong>)"
+         ],
+         "What would you like to do when WPML finishes translating your content automatically?": [
+            "Wat wilt u doen wanneer WPML klaar is met het automatisch vertalen van uw content?"
+         ],
+         "Loading AI Translation...": [
+            "AI-vertaling laden..."
+         ],
+         "We couldn't save your AI translation context": [
+            "We konden uw context voor AI-vertaling niet opslaan"
+         ],
+         "Please edit a field to try again, or skip the AI translation setup.": [
+            "Bewerk een veld om het opnieuw te proberen, of sla de configuratie van AI-vertaling over."
+         ],
+         "Are you sure?": [
+            "Weet u het zeker?"
+         ],
+         "Skipping this step means that you will not be able to automatically translate the entire site.": [
+            "Het overslaan van deze stap betekent dat u de hele site niet automatisch kunt vertalen."
+         ],
+         "Yes, skip": [
+            "Ja, overslaan"
+         ],
+         "No, enter the details": [
+            "Nee, voer de details in"
+         ],
+         "%s file upload failed.": [
+            "Uploaden van bestand %s mislukt."
+         ],
+         "Flag": [
+            "Vlag"
+         ],
+         "Flag file": [
+            "Vlagbestand"
+         ],
+         "You just added %s language. Next, select it as the site's default language or a translation language.": [
+            "U heeft zojuist de taal %s toegevoegd. Selecteer deze vervolgens als de standaardtaal van de site of als een vertaaltaal."
+         ],
+         "Language added": [
+            "Taal toegevoegd"
+         ],
+         "The value \"%s\" already exists": [
+            "De waarde “%s” bestaat al"
+         ],
+         "Add a new language": [
+            "Een nieuwe taal toevoegen"
+         ],
+         "Create a country-specific language by choosing the general language from the list below. Then, choose the country it should be localized for.": [
+            "Maak een landspecifieke taal door de algemene taal uit de onderstaande lijst te kiezen. Kies vervolgens het land waarvoor deze gelokaliseerd moet worden."
+         ],
+         "By choosing a combination that already exists in the database, WPML can help fill out the necessary fields. Read more about <AddingACustomLanguageLink />.": [
+            "Door een combinatie te kiezen die al in de database bestaat, kan WPML helpen bij het invullen van de benodigde velden. Lees meer over <AddingACustomLanguageLink />."
+         ],
+         "Cannot find?": [
+            "Kunt u het niet vinden?"
+         ],
+         "Click here": [
+            "Klik hier"
+         ],
+         "The wrong format. It may contain only small letters and \"-\". E.g: \"fr\" , \"pt-br\", \"zh-hans\"": [
+            "Het verkeerde formaat. Het mag alleen kleine letters en “-” bevatten. Bijv: “fr”, “pt-br”, “zh-hans”"
+         ],
+         "Language": [
+            "Taal"
+         ],
+         "Location": [
+            "Locatie"
+         ],
+         "Code": [
+            "Code"
+         ],
+         "Flags must be:": [
+            "Vlaggen moeten zijn:"
+         ],
+         "Automatic Translation will use the default behavior for this language": [
+            "Automatisch vertalen zal het standaardgedrag voor deze taal gebruiken"
+         ],
+         "Language mapping": [
+            "Taalkoppeling"
+         ],
+         "Use Automatic Translation default behavior": [
+            "Standaardgedrag voor automatisch vertalen gebruiken"
+         ],
+         "PNG, SVG, or JPG files": [
+            "PNG-, SVG- of JPG-bestanden"
+         ],
+         "Default locale": [
+            "Standaard locale"
+         ],
+         "The wrong format. It may contain only small letters and \"_\". E.g: \"de\" , \"de_DE\", \"zh_Hant_TW\"": [
+            "Het verkeerde formaat. Het mag alleen kleine letters en “_” bevatten. Bijv: “de”, “de_DE”, “zh_Hant_TW”"
+         ],
+         "hreflang": [
+            "hreflang"
+         ],
+         "18 x 12 pixels": [
+            "18 x 12 pixels"
+         ],
+         "Encode url?": [
+            "URL coderen?"
+         ],
+         "NO": [
+            "NEE"
+         ],
+         "YES": [
+            "JA"
+         ],
+         " (required)": [
+            " (vereist)"
+         ],
+         "The name of your language as it will appear on your site's language switcher.": [
+            "De naam van uw taal zoals deze zal verschijnen in de taalschakelaar van uw site."
+         ],
+         "Please fill in the field": [
+            "Vul het veld in"
+         ],
+         "A unique value that identifies the language in the database and URL. Once saved, the language code cannot be changed.": [
+            "Een unieke waarde die de taal identificeert in de database en URL. Eenmaal opgeslagen, kan de taalcode niet meer worden gewijzigd."
+         ],
+         "Save language": [
+            "Taal opslaan"
+         ],
+         "If your custom language is similar to an existing language, you can use the existing language's spellcheck and automatic translation. For example, if your custom language is Swiss-German, you can map to German as the language to use for spellcheck and automatic translation. If you don't map your custom language to an existing language, spellcheck and automatic translation features will be unavailable in that language.": [
+            "Als uw aangepaste taal lijkt op een bestaande taal, kunt u de spellingcontrole en automatische vertaling van de bestaande taal gebruiken. Als uw aangepaste taal bijvoorbeeld Zwitserduits is, kunt u deze koppelen aan het Duits als de taal die moet worden gebruikt voor spellingcontrole en automatische vertaling. Als u uw aangepaste taal niet koppelt aan een bestaande taal, zijn de functies voor spellingcontrole en automatische vertaling niet beschikbaar in die taal."
+         ],
+         "The value WPML checks when loading translations from MO and PO files. The default locale is included in the filenames in your /wp-content/languages/ folder in your WordPress setup.": [
+            "De waarde die WPML controleert bij het laden van vertalingen uit MO- en PO-bestanden. De standaard locale is opgenomen in de bestandsnamen in uw map /wp-content/languages/ in uw WordPress-installatie."
+         ],
+         "Google uses the hreflang attribute to direct users to sites in their relevant language and location. Examples:": [
+            "Google gebruikt het hreflang-attribuut om gebruikers naar sites in hun relevante taal en locatie te leiden. Voorbeelden:"
+         ],
+         "All English-speaking users: en": [
+            "Alle Engelssprekende gebruikers: en"
+         ],
+         "English for UK users: en-gb": [
+            "Engels voor gebruikers in het VK: en-gb"
+         ],
+         "English for US users: en-us": [
+            "Engels voor gebruikers in de VS: en-us"
+         ],
+         "Determines if URLs in this language are encoded or use ASCII characters (if unsure, leave it as \"No\").": [
+            "Bepaalt of URL's in deze taal worden gecodeerd of ASCII-tekens gebruiken (laat het bij twijfel op “Nee” staan)."
+         ],
+         "adding a custom language": [
+            "een aangepaste taal toevoegen"
+         ],
+         "I will fix my server settings to display languages in directories later.": [
+            "Ik zal mijn serverinstellingen om talen in mappen weer te geven later herstellen."
+         ],
+         "We could not verify your server's URL-rewrite support.": [
+            "We konden de ondersteuning voor URL-rewrite van uw server niet verifiëren."
+         ],
+         "Learn more about required server settings to display languages in directories": [
+            "Meer informatie over de vereiste serverinstellingen om talen in mappen weer te geven"
+         ],
+         "I will change the permalink structure later.": [
+            "Ik zal de permalinkstructuur later wijzigen."
+         ],
+         "Languages in directories do not work with Plain permalinks.": [
+            "Talen in mappen werken niet met standaard permalinks."
+         ],
+         "Choose a different structure in Settings > Permalinks.": [
+            "Kies een andere structuur in Instellingen > Permalinks."
+         ],
+         "A different domain per language": [
+            "Een ander domein per taal"
+         ],
+         "This option is not yet available for Multisite installs": [
+            "Deze optie is nog niet beschikbaar voor Multisite-installaties"
+         ],
+         "Learn more about required server settings to use a different domain per language": [
+            "Meer informatie over de vereiste serverinstellingen om een ander domein per taal te gebruiken"
+         ],
+         "Language name added as a parameter": [
+            "Taalnaam toegevoegd als parameter"
+         ],
+         "Learn more about Language URL Options": [
+            "Meer informatie over taal-URL-opties"
+         ],
+         "My domains work. Continue without WPML's check.": [
+            "Mijn domeinen werken. Doorgaan zonder de controle van WPML."
+         ],
+         "I will set up the domains for my secondary languages later.": [
+            "Ik zal de domeinen voor mijn secundaire talen later instellen."
+         ],
+         "Your server cannot convert international domain names. Enter the xn-- form of %s.": [
+            "Uw server kan geen internationale domeinnamen converteren. Voer de xn---vorm van %s in."
+         ],
+         "This domain loads, but a firewall or CDN blocked WPML's check.": [
+            "Dit domein laadt, maar een firewall of CDN blokkeerde de controle van WPML."
+         ],
+         "This domain does not show this site.": [
+            "Dit domein toont deze site niet."
+         ],
+         "This address belongs to another site on this network.": [
+            "Dit adres behoort toe aan een andere site in dit netwerk."
+         ],
+         "WPML could not reach this domain.": [
+            "WPML kon dit domein niet bereiken."
+         ],
+         "If you choose this, these URLs will open a sub-site: %s.": [
+            "Als u dit kiest, openen deze URL's een subsite: %s.",
+            "Als u dit kiest, openen deze URL's een subsite: %s."
+         ],
+         "The domain you have entered is invalid.": [
+            "Het domein dat u heeft ingevoerd is ongeldig."
+         ],
+         "The domain you have entered must be unique.": [
+            "Het domein dat u heeft ingevoerd moet uniek zijn."
+         ],
+         "Please Note: Your site won't work in your secondary languages until this is successfully set up or you switch to a different URL option.": [
+            "Let op: uw site werkt niet in uw secundaire talen totdat dit succesvol is ingesteld of u overschakelt naar een andere URL-optie."
+         ],
+         "How would you like to structure your site's URLs?": [
+            "Hoe wilt u de URL's van uw site structureren?"
+         ],
+         "Different languages in directories": [
+            "Verschillende talen in mappen"
+         ],
+         "The URL rewrite is not configured in your server.": [
+            "De URL-rewrite is niet geconfigureerd op uw server."
+         ],
+         "your pages": [
+            "uw pagina's"
+         ],
+         "your posts": [
+            "uw berichten"
+         ],
+         "the Language Switcher settings": [
+            "de instellingen van de taalschakelaar"
+         ],
+         "Need help? <a>Using WPML's Plus Icons to Translate Content</a>": [
+            "Hulp nodig? <a>De plus-iconen van WPML gebruiken om inhoud te vertalen</a>"
+         ],
+         "To start translating, look for the \"plus\" icons that WPML introduces next to content lists and editors. Click the \"plus\" icon under each language to translate.": [
+            "Om te beginnen met vertalen, zoekt u naar de “plus”-iconen die WPML introduceert naast inhoudslijsten en editors. Klik op het “plus”-icoon onder elke taal om te vertalen."
+         ],
+         "Apply settings while proceeding to:": [
+            "Instellingen toepassen en doorgaan naar:"
+         ],
+         "Translate your pages": [
+            "Uw pagina's vertalen"
+         ],
+         "Translate your posts": [
+            "Uw berichten vertalen"
+         ],
+         "%s will translate your whole site and keep new content translated from now on. You're charged per word, including later changes.": [
+            "%s vertaalt uw hele site en zorgt dat nieuwe inhoud vanaf nu vertaald blijft. U betaalt per woord, inclusief latere wijzigingen."
+         ],
+         "Private Translation Cloud (PTC) will translate your whole site and keep new content translated from now on. You pay once for what's translated — editing it afterward is free.": [
+            "Private Translation Cloud (PTC) vertaalt uw hele site en houdt nieuwe inhoud vanaf nu vertaald. U betaalt eenmalig voor wat vertaald is — het achteraf bewerken is gratis."
+         ],
+         "Automatic translation will translate your whole site and keep new content translated from now on.": [
+            "Automatische vertaling vertaalt uw hele site en zorgt dat nieuwe inhoud vanaf nu vertaald blijft."
+         ],
+         "the Translation Dashboard": [
+            "het vertaaldashboard"
+         ],
+         "Apply settings and start site's translation": [
+            "Instellingen toepassen en vertaling van de site starten"
+         ],
+         "Start translating your site by visiting the <b>Translation Dashboard</b>.": [
+            "Begin met het vertalen van uw site door naar het <b>Vertaaldashboard</b> te gaan."
+         ],
+         "Apply settings and go to <b>Translation Dashboard</b>": [
+            "Instellingen toepassen en naar het <b>Vertaaldashboard</b> gaan"
+         ],
+         "the WooCommerce Multilingual setup": [
+            "de WooCommerce Multilingual-installatie"
+         ],
+         "%s will start translating your site now and keep new content translated from now on. Next, you'll set up your multilingual store. Your products start translating once you finish the WooCommerce Multilingual setup.": [
+            "%s begint nu met het vertalen van uw site en zorgt dat nieuwe inhoud vanaf nu vertaald blijft. Vervolgens configureert u uw meertalige winkel. Uw producten worden vertaald zodra u de configuratie van WooCommerce Multilingual afrondt."
+         ],
+         "Private Translation Cloud (PTC) will start translating your site now and keep new content translated from now on. Next, you'll set up your multilingual store. Your products start translating once you finish the WooCommerce Multilingual setup. You pay once for what's translated. Editing it afterward is free.": [
+            "Private Translation Cloud (PTC) begint nu met het vertalen van uw site en houdt nieuwe inhoud vanaf nu vertaald. Vervolgens stelt u uw meertalige winkel in. Uw producten worden vertaald zodra u de WooCommerce Multilingual-installatie heeft voltooid. U betaalt eenmalig voor wat vertaald is. Het achteraf bewerken is gratis."
+         ],
+         "Automatic translation will start translating your site now and keep new content translated from now on. Next, you'll set up your multilingual store. Your products start translating once you finish the WooCommerce Multilingual setup.": [
+            "Automatische vertaling begint nu met het vertalen van uw site en zorgt dat nieuwe inhoud vanaf nu vertaald blijft. Vervolgens configureert u uw meertalige winkel. Uw producten worden vertaald zodra u de configuratie van WooCommerce Multilingual afrondt."
+         ],
+         "Continue to WooCommerce Multilingual Setup while translation begins": [
+            "Doorgaan naar WooCommerce Multilingual-installatie terwijl de vertaling begint"
+         ],
+         "Next, you need to set up your multilingual store.": [
+            "Vervolgens moet u uw meertalige winkel instellen."
+         ],
+         "Apply settings and continue to WooCommerce Multilingual Setup": [
+            "Instellingen toepassen en doorgaan naar WooCommerce Multilingual-installatie"
+         ],
+         "support forum": [
+            "supportforum"
+         ],
+         "There was a critical error setting up WPML. Please contact our <LinkToSupportForum /> to resolve it.": [
+            "Er is een kritieke fout opgetreden bij het instellen van WPML. Neem contact op met ons <LinkToSupportForum /> om dit op te lossen."
+         ],
+         "Hide error message": [
+            "Foutmelding verbergen"
+         ],
+         "Show error message": [
+            "Foutmelding weergeven"
+         ],
+         "Go back": [
+            "Ga terug"
+         ],
+         "Congratulations, your WPML setup is ready!": [
+            "Gefeliciteerd, uw WPML-installatie is gereed!"
+         ],
+         "Apply your settings to make your site multilingual.": [
+            "Pas uw instellingen toe om uw site meertalig te maken."
+         ],
+         "For language switcher customization and more language options, navigate to <a>Settings → Language Switchers</a>.": [
+            "Voor het aanpassen van de taalschakelaar en meer taalopties navigeert u naar <a>Instellingen → Taalschakelaars</a>."
+         ],
+         "When you're done with the setup, we recommend visiting <s>Settings → Language Switchers</s> for language switcher customization and more language options.": [
+            "Wanneer u klaar bent met de installatie, raden we u aan om naar <s>Instellingen → Taalwisselaars</s> te gaan voor het aanpassen van de taalwisselaar en meer taalopties."
+         ],
+         "Your site's translation has started": [
+            "De vertaling van uw site is gestart"
+         ],
+         "Applying your setup choices": [
+            "Uw installatiekeuzes toepassen"
+         ],
+         "%s is translating your content. There's nothing else you need to do here.": [
+            "%s vertaalt uw inhoud. U hoeft hier verder niets te doen."
+         ],
+         "PTC is translating your content. There's nothing else you need to do here.": [
+            "PTC vertaalt uw inhoud. U hoeft hier verder niets te doen."
+         ],
+         "Your content is being translated. There's nothing else you need to do here.": [
+            "Uw inhoud wordt vertaald. U hoeft hier verder niets te doen."
+         ],
+         "We're applying all your setup choices and preparing WPML. This is a one-time process.": [
+            "We passen al uw installatiekeuzes toe en bereiden WPML voor. Dit is een eenmalig proces."
+         ],
+         "Taking you to %s…": [
+            "We brengen u naar %s…"
+         ],
+         "What are the languages of your site?": [
+            "Wat zijn de talen van uw site?"
+         ],
+         "Default language": [
+            "Standaardtaal"
+         ],
+         "What is the current language of your website?": [
+            "Wat is de huidige taal van uw website?"
+         ],
+         "Translation languages": [
+            "Vertaaltalen"
+         ],
+         "Which languages do you want to translate your site into?": [
+            "In welke talen wilt u uw site vertalen?"
+         ],
+         "If you cannot find languages that you need in the list,": [
+            "Als u de talen die u nodig heeft niet in de lijst kunt vinden,"
+         ],
+         "create a custom language": [
+            "maak dan een aangepaste taal aan"
+         ],
+         "Already purchased WPML?": [
+            "Heeft u WPML al gekocht?"
+         ],
+         "Enter your site key from your WPML account to receive automatic updates.": [
+            "Voer uw sitesleutel van uw WPML-account in om automatische updates te ontvangen."
+         ],
+         "Site key": [
+            "Sitesleutel"
+         ],
+         "Get a key for this site": [
+            "Vraag een sleutel aan voor deze site"
+         ],
+         "If you don't have a WPML.org account or a valid subscription, %1$spurchase one%2$s to get automatic updates, full support, and a 30-day money-back guarantee.": [
+            "Als u geen WPML.org-account of een geldig abonnement heeft, %1$skoop er dan een%2$s om automatische updates, volledige ondersteuning en een 30-dagen-niet-goed-geld-terug-garantie te krijgen."
+         ],
+         "This site key is too short. A site key has 10 letters and numbers. Copy it again from your WPML account.": [
+            "Deze sitecode is te kort. Een sitecode bestaat uit 10 letters en cijfers. Kopieer deze opnieuw uit uw WPML-account."
+         ],
+         "This site key is too long. A site key has 10 letters and numbers. Copy it again from your WPML account.": [
+            "Deze sitecode is te lang. Een sitecode bestaat uit 10 letters en cijfers. Kopieer deze opnieuw uit uw WPML-account."
+         ],
+         "Error in activating plugin.": [
+            "Fout bij het activeren van de plugin."
+         ],
+         "Error in installing plugin.": [
+            "Fout bij het installeren van de plugin."
+         ],
+         "Some of your site will stay in one language": [
+            "Sommige delen van uw site blijven in één taal"
+         ],
+         "You are leaving out these components. Here is what you will not be able to translate:": [
+            "U laat deze componenten weg. Dit is wat u niet zult kunnen vertalen:"
+         ],
+         "Go back and select them": [
+            "Ga terug en selecteer ze"
+         ],
+         "Your site needs these WPML components": [
+            "Uw site heeft deze WPML-componenten nodig"
+         ],
+         "Based on the theme and plugins running on your site, these WPML components are essential for making your site fully multilingual. Without them, many parts of your site will not translate correctly. They are all included with your WPML purchase.": [
+            "Op basis van het thema en de plugins die op uw site draaien, zijn deze WPML-componenten essentieel om uw site volledig meertalig te maken. Zonder deze componenten zullen veel delen van uw site niet correct worden vertaald. Ze zijn allemaal inbegrepen bij uw WPML-aankoop."
+         ],
+         "Skip anyway": [
+            "Toch overslaan"
+         ],
+         "Install without them": [
+            "Installeren zonder deze componenten"
+         ],
+         "Also send content statistics and your list of plugins and themes, to improve WPML and get maintenance alerts.": [
+            "Verstuur ook inhoudsstatistieken en uw lijst met plugins en thema's om WPML te verbeteren en onderhoudsmeldingen te ontvangen."
+         ],
+         "Content statistics are counts: how many posts and pages you have, how much text, and how much of it is translated into each language. The content itself is never sent. The list of plugins and themes lets us warn you about known compatibility problems.": [
+            "Inhoudsstatistieken zijn tellingen: hoeveel berichten en pagina's u heeft, hoeveel tekst en hoeveel daarvan in elke taal vertaald is. De inhoud zelf wordt nooit verzonden. Met de lijst van plugins en thema's kunnen we u waarschuwen voor bekende compatibiliteitsproblemen."
+         ],
+         "What WPML shares with wpml.org": [
+            "Wat WPML deelt met wpml.org"
+         ],
+         "WPML sends wpml.org your site's WPML version, setup and translation settings, so that your account, updates and support work.": [
+            "WPML stuurt de WPML-versie, installatie- en vertaalinstellingen van uw site naar wpml.org, zodat uw account, updates en ondersteuning goed werken."
+         ],
+         "Privacy and data usage policy": [
+            "Beleid voor privacy en datagebruik"
+         ],
+         "Full details of the info we’re proposing to share": [
+            "Volledige details van de informatie die we voorstellen te delen"
+         ],
+         "How it works": [
+            "Hoe het werkt"
+         ],
+         "You select and submit what to translate.": [
+            "U selecteert en verzendt wat er vertaald moet worden."
+         ],
+         "Costs": [
+            "Kosten"
+         ],
+         "Pay per translation job submitted.<br/>Each update or new content batch is a separate charge.": [
+            "Betaal per ingediende vertaalopdracht.<br/>Elke update of nieuwe inhoudsbatch is een aparte kost."
+         ],
+         "Ideal for": [
+            "Ideaal voor"
+         ],
+         "PTC (Private Translation Cloud) is WPML's own AI translation engine. It translates your entire site into every language you selected, in the background. You can edit any translation and exclude post types.": [
+            "PTC (Private Translation Cloud) is de eigen AI-vertaalmachine van WPML. Het vertaalt uw hele site op de achtergrond in elke taal die u heeft geselecteerd. U kunt elke vertaling bewerken en berichttypen uitsluiten."
+         ],
+         "Pay once for total content translated.<br/><strong>Revisions are free</strong> — only extending content is charged.": [
+            "Betaal eenmalig voor de totale vertaalde inhoud.<br/><strong>Revisies zijn gratis</strong> — alleen voor het uitbreiden van inhoud worden kosten in rekening gebracht."
+         ],
+         "Included with PTC": [
+            "Inbegrepen bij PTC"
+         ],
+         "Only with PTC — not with %s": [
+            "Alleen bij PTC — niet bij %s"
+         ],
+         "your current engine": [
+            "uw huidige engine"
+         ],
+         "%s translates your entire site into every language you selected, in the background. You can edit any translation and exclude post types.": [
+            "%s vertaalt uw hele site op de achtergrond naar elke door u geselecteerde taal. U kunt elke vertaling bewerken en berichttypen uitsluiten."
+         ],
+         "Charged per word, including changes to content that's already translated.": [
+            "Kosten per woord, inclusief wijzigingen aan reeds vertaalde inhoud."
+         ],
+         "You choose what to translate, from the Translation Dashboard or with \"+\" next to each page. PTC translates it.": [
+            "U kiest wat u wilt vertalen, vanuit het Translation Dashboard of met “+” naast elke pagina. PTC vertaalt het."
+         ],
+         "Partial site translation": [
+            "Gedeeltelijke sitevertaling"
+         ],
+         "Maximum control": [
+            "Maximale controle"
+         ],
+         "Quality without the work": [
+            "Kwaliteit zonder het werk"
+         ],
+         "You choose what to translate. You or your translators write each translation in the Advanced Translation Editor.": [
+            "U kiest wat u wilt vertalen. U of uw vertalers schrijven elke vertaling in de Advanced Translation Editor."
+         ],
+         "No words used, unless you start from a machine translation in the editor.": [
+            "Geen woorden gebruikt, tenzij u in de editor start vanuit een machinevertaling."
+         ],
+         "Your own translators": [
+            "Uw eigen vertalers"
+         ],
+         "Texts that need a human touch": [
+            "Teksten die een menselijke touch nodig hebben"
+         ],
+         "PTC": [
+            "PTC"
+         ],
+         "PTC translates what you send. You review.": [
+            "PTC vertaalt wat u verzendt. U controleert."
+         ],
+         "I translate": [
+            "Ik vertaal"
+         ],
+         "You or your translators write it.": [
+            "U of uw vertalers schrijven het."
+         ],
+         "When you start a translation, who translates?": [
+            "Wie vertaalt er wanneer u een vertaling start?"
+         ],
+         "Who translates": [
+            "Wie vertaalt er"
+         ],
+         "Contact our support team for help": [
+            "Neem contact op met ons supportteam voor hulp"
+         ],
+         "<LinkToTheDifferentWaysYouCanTranslateYourSite/> with choosing the best mode for your site.": [
+            "<LinkToTheDifferentWaysYouCanTranslateYourSite/> bij het kiezen van de beste modus voor uw site."
+         ],
+         "How would you like to translate your content?": [
+            "Hoe wilt u uw inhoud vertalen?"
+         ],
+         "Translate Everything Automatically": [
+            "Alles automatisch vertalen"
+         ],
+         "Translations always in sync": [
+            "Vertalingen altijd gesynchroniseerd"
+         ],
+         "Full-site automatic translation needs AI translation set up.": [
+            "Voor automatische vertaling van de volledige site moet AI-vertaling zijn ingesteld."
+         ],
+         "New and updated content translated automatically": [
+            "Nieuwe en bijgewerkte inhoud automatisch vertaald"
+         ],
+         "Set up AI translation": [
+            "AI-vertaling instellen"
+         ],
+         "Sites that publish often": [
+            "Sites die vaak publiceren"
+         ],
+         "All your languages at once": [
+            "Al uw talen tegelijk"
+         ],
+         "Translate Some: You Choose What to Translate": [
+            "Gedeeltelijk vertalen: u kiest wat u wilt vertalen"
+         ],
+         "Select this option": [
+            "Selecteer deze optie"
+         ],
+         "WPML uses the Advanced Translation Editor. You can change the editor later in WPML > Settings > Translation editor and method.": [
+            "WPML gebruikt de Advanced Translation Editor. U kunt de editor later wijzigen via WPML > Instellingen > Vertaaleditor en -methode."
+         ],
+         "Quality guarantee, bad translations refunded": [
+            "Kwaliteitsgarantie, slechte vertalingen terugbetaald"
+         ],
+         "Can't decide?": [
+            "Kunt u niet beslissen?"
+         ],
+         "Pay once — revisions are free": [
+            "Betaal eenmalig — herzieningen zijn gratis"
+         ],
+         "Known upfront costs": [
+            "Bekende kosten vooraf"
+         ],
+         "Publish-ready results, no review needed": [
+            "Resultaten klaar voor publicatie, geen controle nodig"
+         ],
+         "Marketing optimization based on your site and audience": [
+            "Marketingoptimalisatie op basis van uw site en doelgroep"
+         ],
+         "Calculate Translation Costs": [
+            "Vertaalkosten berekenen"
+         ],
+         "Review your site content and estimate the translation cost based on what you choose to translate.": [
+            "Bekijk uw sitecontent en schat de vertaalkosten in op basis van wat u kiest om te vertalen."
+         ],
+         "Connecting to Automatic Translation…": [
+            "Verbinding maken met automatische vertaling…"
+         ],
+         "Before translating everything": [
+            "Voordat u alles vertaalt"
+         ],
+         "You can continue without them. Nothing here stops the setup.": [
+            "U kunt doorgaan zonder deze onderdelen. Niets houdt hier de configuratie tegen."
+         ],
+         "Translation Contributors": [
+            "Vertaalmedewerkers"
+         ],
+         "Users of this site": [
+            "Gebruikers van deze site"
+         ],
+         "You will choose or create new users of this WordPress site as the translators. You can also choose yourself. This allows you to set up a team of translators working in different language pairs.": [
+            "U kiest of maakt nieuwe gebruikers van deze WordPress-site aan als vertalers. U kunt ook uzelf kiezen. Hiermee kunt u een team van vertalers samenstellen die in verschillende taalparen werken."
+         ],
+         "A professional translation service": [
+            "Een professionele vertaalservice"
+         ],
+         "You have preselected %s to translate your content. Finish setting it up by entering the API token they provided to you.": [
+            "U heeft %s geselecteerd om uw content te vertalen. Voltooi de configuratie door de API-token in te voeren die zij aan u hebben verstrekt."
+         ],
+         "WPML offers tight integration with over 70 translation services. You will choose the translation service that you prefer and enjoy a streamlined process for sending jobs and receiving completed translations.": [
+            "WPML biedt een nauwe integratie met meer dan 70 vertaalservices. U kiest de vertaalservice van uw voorkeur en profiteert van een gestroomlijnd proces voor het verzenden van opdrachten en het ontvangen van voltooide vertalingen."
+         ],
+         "Human Translation": [
+            "Menselijke vertaling"
+         ],
+         "Besides the AI translation, you can translate yourself, add your own team of translators and use professional translation services.": [
+            "Naast de AI-vertaling kunt u zelf vertalen, uw eigen team van vertalers toevoegen en professionele vertaalservices gebruiken."
+         ],
+         "I'd like to set up human translation by:": [
+            "Ik wil menselijke vertaling instellen via:"
+         ],
+         "Only myself": [
+            "Alleen ikzelf"
+         ],
+         "You will be the sole translator for this site.": [
+            "U bent de enige vertaler voor deze site."
+         ],
+         "A Translation Manager who will setup the translators for my site": [
+            "Een vertaalbeheerder die de vertalers voor mijn site zal instellen"
+         ],
+         "You will choose a user of this site and delegate the setup of translators to him/her. Choose this option when you are building a website for a client, who will set up translator users or choose a translation service.": [
+            "U kiest een gebruiker van deze site en delegeert de configuratie van vertalers aan hem/haar. Kies deze optie wanneer u een website bouwt voor een klant, die zelf vertaalgebruikers zal instellen of een vertaalservice zal kiezen."
+         ],
+         "Error: %s": [
+            "Fout: %s"
+         ],
+         "Authenticate": [
+            "Authenticeren"
+         ],
+         "To send content and receive translations from <service_name />, enter the credentials you received from them.": [
+            "Voer de inloggegevens in die u van <service_name /> heeft ontvangen om content te verzenden en vertalingen te ontvangen."
+         ],
+         "Need credentials? Contact <link_to_service />": [
+            "Inloggegevens nodig? Neem contact op met <link_to_service />"
+         ],
+         "Success! You can start sending content to %s for translation after you finish the setup wizard.": [
+            "Succes! U kunt beginnen met het verzenden van content naar %s voor vertaling nadat u de Setup Wizard heeft voltooid."
+         ],
+         "Choose a different one": [
+            "Kies een andere"
+         ],
+         "The credentials are invalid. Please, try again.": [
+            "De inloggegevens zijn ongeldig. Probeer het opnieuw."
+         ],
+         "Choose a Translation Service": [
+            "Kies een vertaalservice"
+         ],
+         "Loading": [
+            "Laden"
+         ],
+         "A new language could not be added correctly": [
+            "Een nieuwe taal kon niet correct worden toegevoegd"
+         ],
+         "The language could not be added.": [
+            "De taal kon niet worden toegevoegd."
+         ],
+         "WPML no longer offers this language. You can still add it as a custom language with the same code: use “create a custom language” under the language lists.": [
+            "WPML biedt deze taal niet meer aan. U kunt deze nog steeds toevoegen als een aangepaste taal met dezelfde code: gebruik “een aangepaste taal aanmaken” onder de talenlijsten."
+         ],
+         "%1$s (%2$s)": [
+            "%1$s (%2$s)"
+         ],
+         "This site has content from before in this language. Add the language from WPML → Languages, which asks whether to bring that content back or start fresh.": [
+            "Deze site heeft al eerdere inhoud in deze taal. Voeg de taal toe via WPML → Talen, waar gevraagd wordt of u die inhoud wilt herstellen of met een schone lei wilt beginnen."
+         ],
+         "Enter a language code.": [
+            "Voer een taalcode in."
+         ],
+         "The language code can only contain letters, numbers, hyphens and underscores.": [
+            "De taalcode mag alleen letters, cijfers, koppeltekens en liggende streepjes bevatten."
+         ],
+         "The language code is too long.": [
+            "De taalcode is te lang."
+         ],
+         "The locale is not in a valid format, for example en_US.": [
+            "De locale heeft geen geldige indeling, bijvoorbeeld en_US."
+         ],
+         "Choose a language from the list.": [
+            "Kies een taal uit de lijst."
+         ],
+         "This language needs a country. Choose one and try again.": [
+            "Deze taal heeft een land nodig. Kies er een en probeer het opnieuw."
+         ],
+         "This language is not offered for that country. Choose another country.": [
+            "Deze taal wordt niet aangeboden voor dat land. Kies een ander land."
+         ],
+         "This language is no longer offered for that country. Choose another country.": [
+            "Deze taal wordt niet meer aangeboden voor dat land. Kies een ander land."
+         ],
+         "This language is already on the site.": [
+            "Deze taal bevindt zich al op de site."
+         ],
+         "Another language already uses this language code. Choose a different code.": [
+            "Een andere taal gebruikt deze taalcode al. Kies een andere code."
+         ],
+         "Another language on the site already has this language and country. Choose a different country.": [
+            "Een andere taal op de site heeft deze taal en dit land al. Kies een ander land."
+         ],
+         "A custom language on this site already uses this code. Add it again as a custom language with the same code.": [
+            "Een aangepaste taal op deze site gebruikt deze code al. Voeg deze opnieuw toe als een aangepaste taal met dezelfde code."
+         ],
+         "The language could not be saved. Please try again.": [
+            "De taal kon niet worden opgeslagen. Probeer het opnieuw."
+         ],
+         "Your products, product categories and checkout pages stay in one language, and you cannot sell in other currencies.": [
+            "Uw producten, productcategorieën en afrekenpagina's blijven in één taal en u kunt niet in andere valuta verkopen."
+         ],
+         "The content you enter in custom fields stays in one language.": [
+            "De content die u invoert in aangepaste velden blijft in één taal."
+         ],
+         "Texts that are not in posts or pages stay in one language. This includes your menus, widgets, and the texts that come from your theme and plugins.": [
+            "Teksten die niet in berichten of pagina's staan, blijven in één taal. Dit omvat uw menu's, widgets en de teksten die afkomstig zijn van uw thema en plugins."
+         ],
+         "You cannot use different images and other media in each language.": [
+            "U kunt niet voor elke taal verschillende afbeeldingen en andere media gebruiken."
+         ],
+         "Your site cannot run in more than one language. WPML needs this component.": [
+            "Uw site kan niet in meer dan één taal draaien. WPML heeft deze component nodig."
+         ],
+         "Some of your site content stays in one language without this component.": [
+            "Sommige content van uw site blijft zonder deze component in één taal."
+         ],
+         "Languages": [
+            "Talen"
+         ],
+         "URL Format": [
+            "URL-indeling"
+         ],
+         "Register WPML": [
+            "WPML registreren"
+         ],
+         "AI Translation": [
+            "AI-vertaling"
+         ],
+         "Skip the AI translation setup": [
+            "De configuratie van AI-vertaling overslaan"
+         ],
+         "Translation Mode": [
+            "Vertaalmodus"
+         ],
+         "Back to Translation Mode": [
+            "Terug naar vertaalmodus"
+         ],
+         "Support": [
+            "Support"
+         ],
+         "Plugins": [
+            "Plugins"
+         ],
+         "Finished": [
+            "Voltooid"
+         ],
+         "Back": [
+            "Terug"
+         ],
+         "Continue": [
+            "Doorgaan"
+         ],
+         "Skip": [
+            "Overslaan"
+         ],
+         "Install and activate": [
+            "Installeren en activeren"
+         ],
+         "Finish": [
+            "Voltooien"
+         ],
+         "WPML could not save your progress because the wizard state on the server is out of sync. Please reload this page and repeat the last step.": [
+            "WPML kon uw voortgang niet opslaan omdat de status van de wizard op de server niet synchroon loopt. Laad deze pagina opnieuw en herhaal de laatste stap."
+         ],
+         "Search translation services": [
+            "Vertaalservices zoeken"
+         ],
+         "Search": [
+            "Zoeken"
+         ],
+         "Settings": [
+            "Instellingen"
+         ],
+         "It’s not currently possible to connect a translation service when WPML is set to translate your site’s content automatically. To use a translation service, please change your translation mode on the <LinkToSettingsPage /> page.": [
+            "Het is momenteel niet mogelijk om een vertaalservice te koppelen wanneer WPML is ingesteld om de content van uw site automatisch te vertalen. Om een vertaalservice te gebruiken, wijzigt u uw vertaalmodus op de pagina <LinkToSettingsPage />."
+         ],
+         "Sort descending": [
+            "Aflopend sorteren"
+         ],
+         "Sort ascending": [
+            "Oplopend sorteren"
+         ],
+         "Cancel sorting": [
+            "Sorteren annuleren"
+         ],
+         "Documentation": [
+            "Documentatie"
+         ],
+         "Activate": [
+            "Activeren"
+         ],
+         "Description": [
+            "Beschrijving"
+         ],
+         "Ranking": [
+            "Ranking"
+         ],
+         "language URL directory and language name\u0004%1$s (%2$s)": [
+            "%1$s (%2$s)"
+         ]
+      }
+   }
+}

@@ -1,0 +1,33 @@
+<?php
+
+namespace WPML\StringTranslation\Infrastructure\StringCore\Query;
+
+use WPML\StringTranslation\Application\StringCore\Query\Criteria\SearchCriteria;
+use WPML\StringTranslation\Application\StringCore\Query\Criteria\SearchSelectCriteria;
+use WPML\StringTranslation\Application\StringCore\Query\FindCountBySearchCriteriaQueryInterface;
+
+class FindCountBySearchCriteriaQuery implements FindCountBySearchCriteriaQueryInterface {
+
+	private $queryBuilder;
+
+	public function __construct(
+		FindCountBySearchCriteriaQueryBuilder $queryBuilder
+	) {
+		$this->queryBuilder = $queryBuilder;
+	}
+
+	public function execute( SearchCriteria $criteria ): int {
+		global $wpdb;
+
+		$query = $this->queryBuilder->build( $criteria );
+		$res = $wpdb->get_var( $query );
+
+		if ( null === $res ) {
+			FailedStatement::throwIfFailed( $wpdb, 'count the strings of the search' );
+
+			return 0;
+		}
+
+		return (int) $res;
+	}
+}

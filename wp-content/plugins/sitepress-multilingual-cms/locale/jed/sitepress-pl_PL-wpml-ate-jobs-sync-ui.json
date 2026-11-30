@@ -1,0 +1,212 @@
+{
+   "domain": "messages",
+   "locale_data": {
+      "messages": {
+         "": {
+            "domain": "messages",
+            "plural_forms": "nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);",
+            "lang": "pl_PL"
+         },
+         "Sending for translation": [
+            "Wysyłanie do tłumaczenia"
+         ],
+         "The translation could not be started because the server did not answer.": [
+            "Nie można było rozpocząć tłumaczenia, ponieważ serwer nie odpowiedział."
+         ],
+         "Your session has expired. Refresh this page and try again.": [
+            "Twoja sesja wygasła. Odśwież tę stronę i spróbuj ponownie."
+         ],
+         "PTC is translating. The editor opens when it is ready.": [
+            "PTC tłumaczy. Edytor otworzy się, gdy tłumaczenie będzie gotowe."
+         ],
+         "This translation cannot be opened right now.": [
+            "Tego tłumaczenia nie można teraz otworzyć."
+         ],
+         "Refresh this page": [
+            "Odśwież tę stronę"
+         ],
+         "Not enough prepaid words to translate this automatically. Add more words, then try again.": [
+            "Za mało opłaconych słów, aby przetłumaczyć to automatycznie. Dodaj więcej słów, a następnie spróbuj ponownie."
+         ],
+         "Get more words": [
+            "Pobierz więcej słów"
+         ],
+         "Close": [
+            "Zamknij"
+         ],
+         "This content is being automatically translated. If you want to do something different with it cancel translation jobs first.": [
+            "Ta treść jest tłumaczona automatycznie. Jeśli chcesz wykonać inną czynność, najpierw anuluj zadania tłumaczeniowe."
+         ],
+         "You don't have the rights to review this language": [
+            "Nie masz uprawnień do recenzowania tego języka"
+         ],
+         "%1$s and %2$s": [
+            "%1$s i %2$s"
+         ],
+         "Translating your content": [
+            "Tłumaczenie Twojej treści"
+         ],
+         "Translate Everything is active": [
+            "Opcja „Tłumacz wszystko” jest aktywna"
+         ],
+         "%d translation notice": [
+            "%d powiadomienie o tłumaczeniu",
+            "%d powiadomienia o tłumaczeniu",
+            "%d powiadomień o tłumaczeniu"
+         ],
+         "%d min remaining": [
+            "Pozostało %d min"
+         ],
+         "less than 1 min remaining": [
+            "pozostała mniej niż 1 min"
+         ],
+         "<b>Translate Everything Automatically</b> is temporarily paused": [
+            "<b>Tłumacz wszystko automatycznie</b> jest tymczasowo wstrzymane"
+         ],
+         "Automatic translation is temporarily paused": [
+            "Tłumaczenie automatyczne jest tymczasowo wstrzymane"
+         ],
+         "We noticed something unexpected in your recent translation activity and paused automatic translation on your account. Contact support and we’ll review it with you.": [
+            "Zauważyliśmy coś nieoczekiwanego w Twojej ostatniej aktywności związanej z tłumaczeniem i wstrzymaliśmy automatyczne tłumaczenie na Twoim koncie. Skontaktuj się z pomocą techniczną, a my to sprawdzimy."
+         ],
+         "<b>Translate Everything Automatically</b> is paused: monthly spending cap reached": [
+            "<b>Tłumacz wszystko automatycznie</b> jest wstrzymane: osiągnięto miesięczny limit wydatków"
+         ],
+         "Automatic translation is paused: monthly spending cap reached": [
+            "Tłumaczenie automatyczne jest wstrzymane: osiągnięto miesięczny limit wydatków"
+         ],
+         "This website reached the monthly spending cap set for it. Translation continues when the cap is raised, or when the cap resets. You can raise it on the AI Translation: billing and usage page.": [
+            "Ta witryna osiągnęła ustawiony dla niej miesięczny limit wydatków. Tłumaczenie zostanie wznowione po podniesieniu limitu lub po jego zresetowaniu. Możesz go zwiększyć na stronie „Tłumaczenie SI: rozliczenia i użycie”."
+         ],
+         "Preparing content for translation": [
+            "Przygotowywanie treści do tłumaczenia"
+         ],
+         "Preparing more content for translation": [
+            "Przygotowywanie większej ilości treści do tłumaczenia"
+         ],
+         "Your default language, %s, must be mapped to a supported language in order to use automatic translation.": [
+            "Twój język domyślny, %s, musi zostać przypisany do obsługiwanego języka, aby można było korzystać z automatycznego tłumaczenia."
+         ],
+         "Your language, %s, must be mapped to a supported language in order to use automatic translation.": [
+            "Twój język, %s, musi zostać przypisany do obsługiwanego języka, aby można było korzystać z automatycznego tłumaczenia.",
+            "Następujące języki w Twojej witrynie muszą zostać przypisane do obsługiwanego języka, aby można było korzystać z automatycznego tłumaczenia: %s",
+            "Następujące języki w Twojej witrynie muszą zostać przypisane do obsługiwanego języka, aby można było korzystać z automatycznego tłumaczenia: %s"
+         ],
+         "Automatic translation isn't available between %1$s and %2$s because they're recognized as the same language. Choose \"Duplicate\" instead to copy the content across.": [
+            "Tłumaczenie automatyczne nie jest dostępne między językiem domyślnym (%1$s) a językiem %2$s, ponieważ są one rozpoznawane jako ten sam język. Zamiast tego wybierz opcję „Powiel”, aby skopiować treść.",
+            "Tłumaczenie automatyczne nie jest dostępne między językiem domyślnym a tymi językami (%1$s), ponieważ są one rozpoznawane jako ten sam język: %2$s. Zamiast tego wybierz opcję „Powiel”, aby skopiować treść.",
+            "Tłumaczenie automatyczne nie jest dostępne między językiem domyślnym a tymi językami (%1$s), ponieważ są one rozpoznawane jako ten sam język: %2$s. Zamiast tego wybierz opcję „Powiel”, aby skopiować treść."
+         ],
+         "%d translation waiting for review": [
+            "%d tłumaczenie oczekuje na recenzję",
+            "%d tłumaczenia oczekują na recenzję",
+            "%d tłumaczeń oczekuje na recenzję"
+         ],
+         "<b>Translate Everything Automatically</b> has unresolved jobs": [
+            "<b>Tłumacz wszystko automatycznie</b> ma nierozwiązane zadania"
+         ],
+         "Automatic translation has unresolved jobs": [
+            "Tłumaczenie automatyczne ma nierozwiązane zadania"
+         ],
+         "%d job couldn't be completed. Go to <b>Translation Dashboard</b> to review and resolve.": [
+            "%d zadanie nie mogło zostać ukończone. Przejdź do: <b>Kokpit tłumaczeń</b>, aby je sprawdzić i rozwiązać.",
+            "%d zadania nie mogły zostać ukończone. Proszę przejść do <b>Kokpitu tłumaczeń</b>, aby je przejrzeć i rozwiązać problem.",
+            "%d zadań nie mogło zostać ukończonych. Proszę przejść do <b>Kokpitu tłumaczeń</b>, aby je przejrzeć i rozwiązać problem."
+         ],
+         "%1$s custom field became translatable (%2$s). Decide what happens to the translations that already exist.": [
+            "%1$s pole niestandardowe stało się możliwe do tłumaczenia ((%2$s)). Zdecyduj, co zrobić z istniejącymi już tłumaczeniami.",
+            "%1$s pola niestandardowe stały się możliwe do tłumaczenia ((%2$s)). Zdecyduj, co zrobić z istniejącymi już tłumaczeniami.",
+            "%1$s pól niestandardowych stało się możliwych do tłumaczenia ((%2$s)). Zdecyduj, co zrobić z istniejącymi już tłumaczeniami."
+         ],
+         "Review": [
+            "Przejrzyj"
+         ],
+         "Automatic translation status": [
+            "Status automatycznego tłumaczenia"
+         ],
+         "No translations in the queue": [
+            "Brak tłumaczeń w kolejce"
+         ],
+         "Translate Everything Automatically": [
+            "Tłumacz wszystko automatycznie"
+         ],
+         "<b>Translate Everything Automatically</b> is active": [
+            "<b>Tłumacz wszystko automatycznie</b> jest aktywne"
+         ],
+         "<b>Translate Everything Automatically</b> is paused — payment required": [
+            "<b>Tłumacz wszystko automatycznie</b> jest wstrzymane – wymagana płatność"
+         ],
+         "Automatic translation is paused — payment required": [
+            "Tłumaczenie automatyczne jest wstrzymane – wymagana płatność"
+         ],
+         "We couldn’t process your payment. Click “Pay now” to complete the transaction and resume automatic translation.": [
+            "Nie mogliśmy przetworzyć Twojej płatności. Kliknij „Zapłać teraz”, aby sfinalizować transakcję i wznowić automatyczne tłumaczenie."
+         ],
+         "<b>Translate Everything Automatically</b> is paused — unpaid balance on a linked account": [
+            "Funkcja <b>Tłumacz wszystko automatycznie</b> została wstrzymana — nieopłacone saldo na powiązanym koncie"
+         ],
+         "Automatic translation is paused — unpaid balance on a linked account": [
+            "Tłumaczenie automatyczne zostało wstrzymane — nieopłacone saldo na powiązanym koncie"
+         ],
+         "There is an unpaid balance on another account linked to this card. Settle it or contact support.": [
+            "Na innym koncie powiązanym z tą kartą występuje nieopłacone saldo. Ureguluj je lub skontaktuj się z pomocą techniczną."
+         ],
+         "There is an unpaid balance on another account linked to this billing e-mail. Settle it or contact support.": [
+            "Na innym koncie powiązanym z tym adresem e-mail do rozliczeń występuje nieopłacone saldo. Ureguluj je lub skontaktuj się z pomocą techniczną."
+         ],
+         "<b>Translate Everything</b> automatically is paused - not enough words": [
+            "<b>Tłumacz wszystko automatycznie</b> jest wstrzymane – niewystarczająca liczba słów"
+         ],
+         "Automatic translation is paused — not enough words": [
+            "Tłumaczenie automatyczne jest wstrzymane – za mało słów"
+         ],
+         "Translation will resume automatically once you assign more words.": [
+            "Tłumaczenie zostanie wznowione automatycznie po przypisaniu większej liczby słów."
+         ],
+         "You have %s prepaid translation words in your WPML account. Assign these words to this site to resume automatic translation": [
+            "Masz %s przedpłacone słowo na tłumaczenie na swoim koncie WPML. Przypisz to słowo do tej witryny, aby wznowić tłumaczenie automatyczne",
+            "Masz %s przedpłacone słowa na tłumaczenie na swoim koncie WPML. Przypisz te słowa do tej witryny, aby wznowić tłumaczenie automatyczne",
+            "Masz %s przedpłaconych słów na tłumaczenie na swoim koncie WPML. Przypisz te słowa do tej witryny, aby wznowić tłumaczenie automatyczne"
+         ],
+         "Your site doesn't meet WPML's minimum requirements": [
+            "Twoja witryna nie spełnia minimalnych wymagań WPML"
+         ],
+         "Fix it": [
+            "Napraw to"
+         ],
+         "Stop": [
+            "Zatrzymaj"
+         ],
+         "Pay now": [
+            "Zapłać teraz"
+         ],
+         "Assign words": [
+            "Przypisz słowa"
+         ],
+         "Go to Translation Jobs": [
+            "Przejdź do zadań tłumaczeniowych"
+         ],
+         "Raise the cap": [
+            "Podnieś limit"
+         ],
+         "Contact support": [
+            "Skontaktuj się z pomocą techniczną"
+         ],
+         "Go to billing": [
+            "Przejdź do rozliczeń"
+         ],
+         "Resume": [
+            "Wznów"
+         ],
+         "Refreshing translation status. Please wait.": [
+            "Odświeżanie statusu tłumaczenia. Proszę czekać."
+         ],
+         "This translation couldn't be completed due to an unexpected error. Please try resending it.": [
+            "Tego tłumaczenia nie można było ukończyć z powodu nieoczekiwanego błędu. Spróbuj wysłać je ponownie."
+         ],
+         "Our translation system did not accept this request (it answered %d). Wait a minute and try again, and contact WPML support if it keeps happening.": [
+            "Nasz system tłumaczeń nie zaakceptował tego żądania (odpowiedź: %d). Odczekaj chwilę i spróbuj ponownie, a jeśli problem będzie się powtarzał, skontaktuj się ze wsparciem WPML."
+         ]
+      }
+   }
+}

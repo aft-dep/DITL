@@ -1,0 +1,1079 @@
+{
+   "domain": "messages",
+   "locale_data": {
+      "messages": {
+         "": {
+            "domain": "messages",
+            "plural_forms": "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);",
+            "lang": "ru_RU"
+         },
+         "Connecting this subsite to the main site's account…": [
+            "Подключение этого подсайта к учетной записи основного сайта…"
+         ],
+         "Retry now": [
+            "Повторить сейчас"
+         ],
+         "Use a separate account for this subsite": [
+            "Использовать отдельную учетную запись для этого подсайта"
+         ],
+         "Select %s": [
+            "Выбрать %s"
+         ],
+         "From:": [
+            "С:"
+         ],
+         "--Choose language--": [
+            "--Выберите язык--"
+         ],
+         "to:": [
+            "на:"
+         ],
+         "Set language pair(s) for Translator %s:": [
+            "Установите языковые пары для переводчика %s:"
+         ],
+         "+ Add more language pairs for this translator": [
+            "+ Добавить другие языковые пары для этого переводчика"
+         ],
+         "First Name": [
+            "Имя"
+         ],
+         "Last Name": [
+            "Фамилия"
+         ],
+         "Role": [
+            "Роль"
+         ],
+         "(required)": [
+            "(обязательно)"
+         ],
+         "Select a role for the user": [
+            "Выберите роль для пользователя"
+         ],
+         "Make sure that you have provided a correct email address e.g. name@domain.com": [
+            "Убедитесь, что вы указали правильный адрес электронной почты, например name@domain.com"
+         ],
+         "This field is required": [
+            "Это поле обязательно для заполнения"
+         ],
+         "A translator can be any WordPress role.": [
+            "Переводчиком может быть любая роль WordPress."
+         ],
+         "Username": [
+            "Имя пользователя"
+         ],
+         "Email": [
+            "Email"
+         ],
+         "Search by name, username or email": [
+            "Поиск по имени, имени пользователя или email"
+         ],
+         "Your site has a large number of users, please enter the exact username or email address.": [
+            "На вашем сайте большое количество пользователей, введите точное имя пользователя или адрес электронной почты."
+         ],
+         "Cancel": [
+            "Отмена"
+         ],
+         "Add Translation Manager": [
+            "Добавить менеджера переводов"
+         ],
+         "user": [
+            "пользователь"
+         ],
+         "Editor": [
+            "Редактор"
+         ],
+         "Select an existing user and set them as Translation Manager": [
+            "Выберите существующего пользователя и назначьте его менеджером переводов"
+         ],
+         "Create a new user and set them as Translation Manager": [
+            "Создайте нового пользователя и назначьте его менеджером переводов"
+         ],
+         "Add a Translation Manager": [
+            "Добавить менеджера переводов"
+         ],
+         "Select an existing user and set as Translator": [
+            "Выберите существующего пользователя и назначьте его переводчиком"
+         ],
+         "Create a new user and set as Translator": [
+            "Создайте нового пользователя и назначьте его переводчиком"
+         ],
+         "Set language pair(s)": [
+            "Установить языковые пары"
+         ],
+         "Previous": [
+            "Назад"
+         ],
+         "Save": [
+            "Сохранить"
+         ],
+         "Add a Translator": [
+            "Добавить переводчика"
+         ],
+         "Edit language pair(s) for translator": [
+            "Редактировать языковые пары для переводчика"
+         ],
+         "Name": [
+            "Имя"
+         ],
+         "Language Pairs": [
+            "Языковые пары"
+         ],
+         "You can translate to and from all languages": [
+            "Вы можете переводить на все языки и со всех языков"
+         ],
+         "Edit language pair(s)": [
+            "Редактировать языковые пары"
+         ],
+         "Delete language pair(s)": [
+            "Удалить языковые пары"
+         ],
+         "Can translate to and from all languages": [
+            "Может переводить со всех и на все языки"
+         ],
+         "An error occurred. Please try again.": [
+            "Произошла ошибка. Пожалуйста, попробуйте еще раз."
+         ],
+         "WPML setup isn't working properly": [
+            "Настройка WPML работает неправильно"
+         ],
+         "Something interrupted the setup process.": [
+            "Что-то прервало процесс настройки."
+         ],
+         "You can safely reset the wizard and try again.": [
+            "Вы можете безопасно сбросить мастер настройки и попробовать еще раз."
+         ],
+         "Resetting…": [
+            "Сброс…"
+         ],
+         "Reset setup": [
+            "Сбросить настройку"
+         ],
+         "Need help?": [
+            "Нужна помощь?"
+         ],
+         "Contact support": [
+            "Связаться с поддержкой"
+         ],
+         "Back to Step %1$s: %2$s": [
+            "Назад к шагу %1$s: %2$s"
+         ],
+         "Available": [
+            "Доступно"
+         ],
+         "Not available": [
+            "Недоступно"
+         ],
+         "Understands your site's topic, audience and tone": [
+            "Учитывает тематику, аудиторию и тон вашего сайта"
+         ],
+         "Publish-ready quality, backed by our guarantee": [
+            "Качество, готовое к публикации, с нашей гарантией"
+         ],
+         "Review before publishing": [
+            "Проверка перед публикацией"
+         ],
+         "Pay once per page – only added words are charged": [
+            "Платите один раз за страницу — оплачиваются только добавленные слова"
+         ],
+         "Per word, changes included": [
+            "За слово, включая изменения"
+         ],
+         "A legacy engine": [
+            "Устаревшая система"
+         ],
+         "<button>Switch to a different engine</button> if you prefer — no quality guarantee and no free translation edits with other engines.": [
+            "<button>Переключиться на другую систему</button>, если хотите — без гарантии качества и бесплатных правок перевода в других системах."
+         ],
+         "Your content will be translated by <strong>Private Translation Cloud (PTC)</strong>, WPML's own AI engine. PTC lets you translate the entire site automatically, in one click, offering free translation edits.": [
+            "Ваш контент будет переведен с помощью <strong>Private Translation Cloud (PTC)</strong>, собственной системы ИИ от WPML. PTC позволяет перевести весь сайт автоматически в один клик и предлагает бесплатные правки перевода."
+         ],
+         "Couldn't save — try again": [
+            "Не удалось сохранить — попробуйте еще раз"
+         ],
+         "Your content will be translated by <strong>%s</strong>, a machine translation engine. You pay per word, including changes to content that's already translated.": [
+            "Ваш контент будет переведен с помощью <strong>%s</strong> — это система машинного перевода. Вы платите за каждое слово, включая изменения в уже переведенном контенте."
+         ],
+         "Switch to PTC": [
+            "Перейти на PTC"
+         ],
+         "Switch away from PTC?": [
+            "Отказаться от PTC?"
+         ],
+         "DeepL, Google Translate or Microsoft Translator": [
+            "DeepL, Google Translate или Microsoft Translator"
+         ],
+         "Your engine now": [
+            "Ваша текущая система"
+         ],
+         "Switch away from PTC": [
+            "Отказаться от PTC"
+         ],
+         "Stay with PTC": [
+            "Остаться с PTC"
+         ],
+         "Technical Details (for WPML Support)": [
+            "Технические подробности (для поддержки WPML)"
+         ],
+         "Copied!": [
+            "Скопировано!"
+         ],
+         "Copy": [
+            "Копировать"
+         ],
+         "Failed to enable AI Translation Step": [
+            "Не удалось включить шаг перевода ИИ"
+         ],
+         "AI Translation Activation Failed": [
+            "Ошибка активации перевода ИИ"
+         ],
+         "We could not load the AI translation setup. Try again, or skip this step for now.": [
+            "Нам не удалось загрузить настройки перевода ИИ. Попробуйте еще раз или пропустите этот шаг."
+         ],
+         "Try again": [
+            "Попробовать еще раз"
+         ],
+         "If it keeps failing, contact ": [
+            "Если ошибка повторится, обратитесь в "
+         ],
+         "Please contact ": [
+            "Пожалуйста, свяжитесь с "
+         ],
+         "WPML Support": [
+            "поддержкой WPML"
+         ],
+         " and provide the technical details below (use the Copy button to copy them).": [
+            " и предоставьте технические подробности ниже (используйте кнопку «Копировать», чтобы скопировать их)."
+         ],
+         "Publish without review": [
+            "Публиковать без проверки"
+         ],
+         "Translations go live immediately in the target language.": [
+            "Переводы немедленно публикуются на целевом языке."
+         ],
+         "Wait for review before publishing": [
+            "Ожидать проверки перед публикацией"
+         ],
+         "Translations stay as drafts until a translation manager approves them.": [
+            "Переводы остаются черновиками, пока менеджер переводов не одобрит их."
+         ],
+         "Recommended": [
+            "Рекомендуется"
+         ],
+         "For DeepL, Google, and Microsoft we recommend a human review to confirm they are correct. PTC provides Better Than Human Translations that understand context, so you can confidently skip the review process.": [
+            "Для DeepL, Google и Microsoft мы рекомендуем проверку человеком, чтобы подтвердить их правильность. PTC обеспечивает переводы лучше человеческих, которые понимают контекст, поэтому вы можете уверенно пропустить процесс проверки."
+         ],
+         "Publish and mark for review": [
+            "Опубликовать и пометить для проверки"
+         ],
+         "Translations go live but appear in a \"needs review\" queue.": [
+            "Переводы публикуются, но появляются в очереди «нуждается в проверке»."
+         ],
+         "After auto-translation": [
+            "После автоперевода"
+         ],
+         "What happens to content once %s has translated it.": [
+            "Что происходит с контентом после того, как %s переведет его."
+         ],
+         "Wait for review": [
+            "Ждать проверки"
+         ],
+         "%1$s (<strong>%2$s</strong>)": [
+            "%1$s (<strong>%2$s</strong>)"
+         ],
+         "What would you like to do when WPML finishes translating your content automatically?": [
+            "Что вы хотите сделать, когда WPML завершит автоматический перевод вашего контента?"
+         ],
+         "Loading AI Translation...": [
+            "Загрузка перевода ИИ..."
+         ],
+         "We couldn't save your AI translation context": [
+            "Нам не удалось сохранить ваш контекст перевода ИИ"
+         ],
+         "Please edit a field to try again, or skip the AI translation setup.": [
+            "Пожалуйста, измените поле, чтобы попробовать еще раз, или пропустите настройку перевода ИИ."
+         ],
+         "Are you sure?": [
+            "Вы уверены?"
+         ],
+         "Skipping this step means that you will not be able to automatically translate the entire site.": [
+            "Пропуск этого шага означает, что вы не сможете автоматически перевести весь сайт."
+         ],
+         "Yes, skip": [
+            "Да, пропустить"
+         ],
+         "No, enter the details": [
+            "Нет, ввести данные"
+         ],
+         "%s file upload failed.": [
+            "Ошибка загрузки файла %s."
+         ],
+         "Flag": [
+            "Флаг"
+         ],
+         "Flag file": [
+            "Файл флага"
+         ],
+         "You just added %s language. Next, select it as the site's default language or a translation language.": [
+            "Вы только что добавили язык %s. Затем выберите его в качестве языка сайта по умолчанию или языка перевода."
+         ],
+         "Language added": [
+            "Язык добавлен"
+         ],
+         "The value \"%s\" already exists": [
+            "Значение «%s» уже существует"
+         ],
+         "Add a new language": [
+            "Добавить новый язык"
+         ],
+         "Create a country-specific language by choosing the general language from the list below. Then, choose the country it should be localized for.": [
+            "Создайте язык для конкретной страны, выбрав общий язык из списка ниже. Затем выберите страну, для которой он должен быть локализован."
+         ],
+         "By choosing a combination that already exists in the database, WPML can help fill out the necessary fields. Read more about <AddingACustomLanguageLink />.": [
+            "Выбирая комбинацию, которая уже существует в базе данных, WPML может помочь заполнить необходимые поля. Узнайте больше о <AddingACustomLanguageLink />."
+         ],
+         "Cannot find?": [
+            "Не можете найти?"
+         ],
+         "Click here": [
+            "Нажмите здесь"
+         ],
+         "The wrong format. It may contain only small letters and \"-\". E.g: \"fr\" , \"pt-br\", \"zh-hans\"": [
+            "Неверный формат. Код языка может содержать только строчные буквы и дефис («-»). Например: «fr», «pt-br», «zh-hans»"
+         ],
+         "Language": [
+            "Язык"
+         ],
+         "Location": [
+            "Расположение"
+         ],
+         "Code": [
+            "Код"
+         ],
+         "Flags must be:": [
+            "Флаги должны быть:"
+         ],
+         "Automatic Translation will use the default behavior for this language": [
+            "Автоматический перевод будет использовать стандартное поведение для этого языка"
+         ],
+         "Language mapping": [
+            "Языковое сопоставление"
+         ],
+         "Use Automatic Translation default behavior": [
+            "Использовать стандартное поведение автоматического перевода"
+         ],
+         "PNG, SVG, or JPG files": [
+            "Файлы PNG, SVG или JPG"
+         ],
+         "Default locale": [
+            "Локаль по умолчанию"
+         ],
+         "The wrong format. It may contain only small letters and \"_\". E.g: \"de\" , \"de_DE\", \"zh_Hant_TW\"": [
+            "Неверный формат. Он может содержать только строчные буквы и «_». Например: «de», «de_DE», «zh_Hant_TW»"
+         ],
+         "hreflang": [
+            "hreflang"
+         ],
+         "18 x 12 pixels": [
+            "18 x 12 пикселей"
+         ],
+         "Encode url?": [
+            "Кодировать URL?"
+         ],
+         "NO": [
+            "НЕТ"
+         ],
+         "YES": [
+            "ДА"
+         ],
+         " (required)": [
+            " (обязательно)"
+         ],
+         "The name of your language as it will appear on your site's language switcher.": [
+            "Название вашего языка в том виде, в котором оно будет отображаться в переключателе языков вашего сайта."
+         ],
+         "Please fill in the field": [
+            "Пожалуйста, заполните поле"
+         ],
+         "A unique value that identifies the language in the database and URL. Once saved, the language code cannot be changed.": [
+            "Уникальное значение, идентифицирующее язык в базе данных и URL. После сохранения код языка изменить нельзя."
+         ],
+         "Save language": [
+            "Сохранить язык"
+         ],
+         "If your custom language is similar to an existing language, you can use the existing language's spellcheck and automatic translation. For example, if your custom language is Swiss-German, you can map to German as the language to use for spellcheck and automatic translation. If you don't map your custom language to an existing language, spellcheck and automatic translation features will be unavailable in that language.": [
+            "Если ваш пользовательский язык похож на существующий, вы можете использовать проверку орфографии и автоматический перевод существующего языка. Например, если ваш пользовательский язык — швейцарский немецкий, вы можете сопоставить его с немецким как языком для проверки орфографии и автоматического перевода. Если вы не сопоставите свой пользовательский язык с существующим, функции проверки орфографии и автоматического перевода будут недоступны на этом языке."
+         ],
+         "The value WPML checks when loading translations from MO and PO files. The default locale is included in the filenames in your /wp-content/languages/ folder in your WordPress setup.": [
+            "Значение, которое WPML проверяет при загрузке переводов из файлов MO и PO. Локаль по умолчанию включена в имена файлов в папке /wp-content/languages/ вашей установки WordPress."
+         ],
+         "Google uses the hreflang attribute to direct users to sites in their relevant language and location. Examples:": [
+            "Google использует атрибут hreflang, чтобы направлять пользователей на сайты на соответствующем им языке и в соответствующем регионе. Примеры:"
+         ],
+         "All English-speaking users: en": [
+            "Все англоязычные пользователи: en"
+         ],
+         "English for UK users: en-gb": [
+            "Английский для пользователей из Великобритании: en-gb"
+         ],
+         "English for US users: en-us": [
+            "Английский для пользователей из США: en-us"
+         ],
+         "Determines if URLs in this language are encoded or use ASCII characters (if unsure, leave it as \"No\").": [
+            "Определяет, кодируются ли URL-адреса на этом языке или используют символы ASCII (если не уверены, оставьте «Нет»)."
+         ],
+         "adding a custom language": [
+            "добавлении пользовательского языка"
+         ],
+         "I will fix my server settings to display languages in directories later.": [
+            "Я исправлю настройки сервера для отображения языков в каталогах позже."
+         ],
+         "We could not verify your server's URL-rewrite support.": [
+            "Нам не удалось проверить поддержку перезаписи URL вашим сервером."
+         ],
+         "Learn more about required server settings to display languages in directories": [
+            "Узнайте больше о необходимых настройках сервера для отображения языков в каталогах"
+         ],
+         "I will change the permalink structure later.": [
+            "Я изменю структуру постоянных ссылок позже."
+         ],
+         "Languages in directories do not work with Plain permalinks.": [
+            "Разные языки в каталогах не работают с простыми постоянными ссылками."
+         ],
+         "Choose a different structure in Settings > Permalinks.": [
+            "Выберите другую структуру в меню «Настройки > Постоянные ссылки»."
+         ],
+         "A different domain per language": [
+            "Свой домен для каждого языка"
+         ],
+         "This option is not yet available for Multisite installs": [
+            "Этот параметр пока недоступен для установок мультисайта"
+         ],
+         "Learn more about required server settings to use a different domain per language": [
+            "Узнайте больше о необходимых настройках сервера для использования своего домена для каждого языка"
+         ],
+         "Language name added as a parameter": [
+            "Название языка добавлено в качестве параметра"
+         ],
+         "Learn more about Language URL Options": [
+            "Узнайте больше о параметрах URL языка"
+         ],
+         "My domains work. Continue without WPML's check.": [
+            "Мои домены работают. Продолжить без проверки WPML."
+         ],
+         "I will set up the domains for my secondary languages later.": [
+            "Я настрою домены для своих дополнительных языков позже."
+         ],
+         "Your server cannot convert international domain names. Enter the xn-- form of %s.": [
+            "Ваш сервер не может преобразовывать международные доменные имена. Введите форму xn-- для %s."
+         ],
+         "This domain loads, but a firewall or CDN blocked WPML's check.": [
+            "Этот домен загружается, но брандмауэр или CDN заблокировали проверку WPML."
+         ],
+         "This domain does not show this site.": [
+            "Этот домен не отображает данный сайт."
+         ],
+         "This address belongs to another site on this network.": [
+            "Этот адрес принадлежит другому сайту в этой сети."
+         ],
+         "WPML could not reach this domain.": [
+            "WPML не удалось связаться с этим доменом."
+         ],
+         "If you choose this, these URLs will open a sub-site: %s.": [
+            "Если вы выберете этот вариант, эти URL-адреса откроют подсайт: %s.",
+            "Если вы выберете этот вариант, эти URL-адреса откроют подсайт: %s.",
+            "Если вы выберете этот вариант, эти URL-адреса откроют подсайт: %s."
+         ],
+         "The domain you have entered is invalid.": [
+            "Введенный вами домен недействителен."
+         ],
+         "The domain you have entered must be unique.": [
+            "Введенный вами домен должен быть уникальным."
+         ],
+         "Please Note: Your site won't work in your secondary languages until this is successfully set up or you switch to a different URL option.": [
+            "Обратите внимание: ваш сайт не будет работать на дополнительных языках, пока это не будет успешно настроено или пока вы не переключитесь на другой вариант URL."
+         ],
+         "How would you like to structure your site's URLs?": [
+            "Как вы хотите структурировать URL-адреса вашего сайта?"
+         ],
+         "Different languages in directories": [
+            "Разные языки в каталогах"
+         ],
+         "The URL rewrite is not configured in your server.": [
+            "Перезапись URL не настроена на вашем сервере."
+         ],
+         "your pages": [
+            "вашим страницам"
+         ],
+         "your posts": [
+            "вашим записям"
+         ],
+         "the Language Switcher settings": [
+            "настройкам переключателя языков"
+         ],
+         "Need help? <a>Using WPML's Plus Icons to Translate Content</a>": [
+            "Нужна помощь? <a>Использование значков «плюс» WPML для перевода контента</a>"
+         ],
+         "To start translating, look for the \"plus\" icons that WPML introduces next to content lists and editors. Click the \"plus\" icon under each language to translate.": [
+            "Чтобы начать перевод, ищите значки «плюс», которые WPML добавляет рядом со списками контента и редакторами. Нажмите на значок «плюс» под каждым языком, чтобы перевести."
+         ],
+         "Apply settings while proceeding to:": [
+            "Применить настройки и перейти к:"
+         ],
+         "Translate your pages": [
+            "Перевести ваши страницы"
+         ],
+         "Translate your posts": [
+            "Перевести ваши записи"
+         ],
+         "%s will translate your whole site and keep new content translated from now on. You're charged per word, including later changes.": [
+            "%s переведет весь ваш сайт и в дальнейшем будет переводить новый контент. Оплата взимается за каждое слово, включая последующие изменения."
+         ],
+         "Private Translation Cloud (PTC) will translate your whole site and keep new content translated from now on. You pay once for what's translated — editing it afterward is free.": [
+            "Private Translation Cloud (PTC) переведет весь ваш сайт и будет переводить новый контент в дальнейшем. Вы платите один раз за то, что переведено — последующее редактирование бесплатно."
+         ],
+         "Automatic translation will translate your whole site and keep new content translated from now on.": [
+            "Автоматический перевод переведет весь ваш сайт и в дальнейшем будет переводить новый контент."
+         ],
+         "the Translation Dashboard": [
+            "панели управления переводами"
+         ],
+         "Apply settings and start site's translation": [
+            "Применить настройки и начать перевод сайта"
+         ],
+         "Start translating your site by visiting the <b>Translation Dashboard</b>.": [
+            "Начните переводить свой сайт, посетив <b>панель управления переводами</b>."
+         ],
+         "Apply settings and go to <b>Translation Dashboard</b>": [
+            "Применить настройки и перейти в <b>панель управления переводами</b>"
+         ],
+         "the WooCommerce Multilingual setup": [
+            "настройке WooCommerce Multilingual"
+         ],
+         "%s will start translating your site now and keep new content translated from now on. Next, you'll set up your multilingual store. Your products start translating once you finish the WooCommerce Multilingual setup.": [
+            "%s начнет переводить ваш сайт сейчас и в дальнейшем будет переводить новый контент. Далее вы настроите свой многоязычный магазин. Ваши товары начнут переводиться после завершения настройки WooCommerce Multilingual."
+         ],
+         "Private Translation Cloud (PTC) will start translating your site now and keep new content translated from now on. Next, you'll set up your multilingual store. Your products start translating once you finish the WooCommerce Multilingual setup. You pay once for what's translated. Editing it afterward is free.": [
+            "Private Translation Cloud (PTC) начнет переводить ваш сайт сейчас и будет переводить новый контент в дальнейшем. Далее вы настроите свой многоязычный магазин. Ваши товары начнут переводиться, как только вы завершите настройку WooCommerce Multilingual. Вы платите один раз за то, что переведено. Последующее редактирование бесплатно."
+         ],
+         "Automatic translation will start translating your site now and keep new content translated from now on. Next, you'll set up your multilingual store. Your products start translating once you finish the WooCommerce Multilingual setup.": [
+            "Автоматический перевод начнет переводить ваш сайт сейчас и в дальнейшем будет переводить новый контент. Далее вы настроите свой многоязычный магазин. Ваши товары начнут переводиться после завершения настройки WooCommerce Multilingual."
+         ],
+         "Continue to WooCommerce Multilingual Setup while translation begins": [
+            "Перейти к настройке WooCommerce Multilingual, пока начинается перевод"
+         ],
+         "Next, you need to set up your multilingual store.": [
+            "Далее вам нужно настроить свой многоязычный магазин."
+         ],
+         "Apply settings and continue to WooCommerce Multilingual Setup": [
+            "Применить настройки и продолжить настройку WooCommerce Multilingual"
+         ],
+         "support forum": [
+            "форум поддержки"
+         ],
+         "There was a critical error setting up WPML. Please contact our <LinkToSupportForum /> to resolve it.": [
+            "При настройке WPML произошла критическая ошибка. Пожалуйста, обратитесь на наш <LinkToSupportForum />, чтобы решить ее."
+         ],
+         "Hide error message": [
+            "Скрыть сообщение об ошибке"
+         ],
+         "Show error message": [
+            "Показать сообщение об ошибке"
+         ],
+         "Go back": [
+            "Вернуться"
+         ],
+         "Congratulations, your WPML setup is ready!": [
+            "Поздравляем, настройка WPML завершена!"
+         ],
+         "Apply your settings to make your site multilingual.": [
+            "Примените настройки, чтобы сделать ваш сайт многоязычным."
+         ],
+         "For language switcher customization and more language options, navigate to <a>Settings → Language Switchers</a>.": [
+            "Для настройки переключателя языков и других языковых параметров перейдите в раздел <a>Настройки → Переключатели языков</a>."
+         ],
+         "When you're done with the setup, we recommend visiting <s>Settings → Language Switchers</s> for language switcher customization and more language options.": [
+            "После завершения настройки рекомендуем перейти в раздел <s>Настройки → Переключатели языков</s> для настройки переключателя и доступа к дополнительным параметрам языков."
+         ],
+         "Your site's translation has started": [
+            "Перевод вашего сайта начался"
+         ],
+         "Applying your setup choices": [
+            "Применение выбранных настроек"
+         ],
+         "%s is translating your content. There's nothing else you need to do here.": [
+            "%s переводит ваш контент. Больше ничего делать не нужно."
+         ],
+         "PTC is translating your content. There's nothing else you need to do here.": [
+            "PTC переводит ваш контент. Вам больше ничего не нужно здесь делать."
+         ],
+         "Your content is being translated. There's nothing else you need to do here.": [
+            "Ваш контент переводится. Больше ничего делать не нужно."
+         ],
+         "We're applying all your setup choices and preparing WPML. This is a one-time process.": [
+            "Мы применяем все выбранные вами настройки и подготавливаем WPML. Это разовый процесс."
+         ],
+         "Taking you to %s…": [
+            "Переход к %s…"
+         ],
+         "What are the languages of your site?": [
+            "Какие языки используются на вашем сайте?"
+         ],
+         "Default language": [
+            "Язык по умолчанию"
+         ],
+         "What is the current language of your website?": [
+            "Какой текущий язык вашего сайта?"
+         ],
+         "Translation languages": [
+            "Языки перевода"
+         ],
+         "Which languages do you want to translate your site into?": [
+            "На какие языки вы хотите перевести свой сайт?"
+         ],
+         "If you cannot find languages that you need in the list,": [
+            "Если вы не можете найти нужные языки в списке,"
+         ],
+         "create a custom language": [
+            "создайте пользовательский язык"
+         ],
+         "Already purchased WPML?": [
+            "Уже купили WPML?"
+         ],
+         "Enter your site key from your WPML account to receive automatic updates.": [
+            "Введите ключ сайта из своей учетной записи WPML, чтобы получать автоматические обновления."
+         ],
+         "Site key": [
+            "Ключ сайта"
+         ],
+         "Get a key for this site": [
+            "Получить ключ для этого сайта"
+         ],
+         "If you don't have a WPML.org account or a valid subscription, %1$spurchase one%2$s to get automatic updates, full support, and a 30-day money-back guarantee.": [
+            "Если у вас нет учетной записи WPML.org или действующей подписки, %1$sкупите ее%2$s, чтобы получать автоматические обновления, полную поддержку и 30-дневную гарантию возврата денег."
+         ],
+         "This site key is too short. A site key has 10 letters and numbers. Copy it again from your WPML account.": [
+            "Этот ключ сайта слишком короткий. Ключ сайта состоит из 10 букв и цифр. Скопируйте его еще раз из своего аккаунта WPML."
+         ],
+         "This site key is too long. A site key has 10 letters and numbers. Copy it again from your WPML account.": [
+            "Этот ключ сайта слишком длинный. Ключ сайта состоит из 10 букв и цифр. Скопируйте его еще раз из своего аккаунта WPML."
+         ],
+         "Error in activating plugin.": [
+            "Ошибка при активации плагина."
+         ],
+         "Error in installing plugin.": [
+            "Ошибка при установке плагина."
+         ],
+         "Some of your site will stay in one language": [
+            "Часть вашего сайта останется на одном языке"
+         ],
+         "You are leaving out these components. Here is what you will not be able to translate:": [
+            "Вы оставляете без внимания эти компоненты. Вот что вы не сможете перевести:"
+         ],
+         "Go back and select them": [
+            "Вернуться и выбрать их"
+         ],
+         "Your site needs these WPML components": [
+            "Вашему сайту нужны эти компоненты WPML"
+         ],
+         "Based on the theme and plugins running on your site, these WPML components are essential for making your site fully multilingual. Without them, many parts of your site will not translate correctly. They are all included with your WPML purchase.": [
+            "Исходя из темы и плагинов, работающих на вашем сайте, эти компоненты WPML необходимы для того, чтобы сделать ваш сайт полностью многоязычным. Без них многие части вашего сайта не будут переведены правильно. Все они включены в вашу покупку WPML."
+         ],
+         "Skip anyway": [
+            "Все равно пропустить"
+         ],
+         "Install without them": [
+            "Установить без них"
+         ],
+         "Also send content statistics and your list of plugins and themes, to improve WPML and get maintenance alerts.": [
+            "Также отправлять статистику контента и список плагинов и тем для улучшения WPML и получения оповещений об обслуживании."
+         ],
+         "Content statistics are counts: how many posts and pages you have, how much text, and how much of it is translated into each language. The content itself is never sent. The list of plugins and themes lets us warn you about known compatibility problems.": [
+            "Статистика контента — это количественные показатели: сколько у вас записей и страниц, какой объем текста и сколько переведено на каждый из языков. Сам контент никогда не отправляется. Список плагинов и тем позволяет нам предупреждать вас об известных проблемах совместимости."
+         ],
+         "What WPML shares with wpml.org": [
+            "Какими данными WPML делится с wpml.org"
+         ],
+         "WPML sends wpml.org your site's WPML version, setup and translation settings, so that your account, updates and support work.": [
+            "WPML отправляет на wpml.org версию WPML вашего сайта, настройки конфигурации и перевода, чтобы работали ваша учетная запись, обновления и поддержка."
+         ],
+         "Privacy and data usage policy": [
+            "Политика конфиденциальности и использования данных"
+         ],
+         "Full details of the info we’re proposing to share": [
+            "Полная информация о данных, которыми мы предлагаем поделиться"
+         ],
+         "How it works": [
+            "Как это работает"
+         ],
+         "You select and submit what to translate.": [
+            "Вы выбираете и отправляете то, что нужно перевести."
+         ],
+         "Costs": [
+            "Цены"
+         ],
+         "Pay per translation job submitted.<br/>Each update or new content batch is a separate charge.": [
+            "Оплата за каждое отправленное задание на перевод.<br/>Каждое обновление или новый пакет контента оплачивается отдельно."
+         ],
+         "Ideal for": [
+            "Идеально для"
+         ],
+         "PTC (Private Translation Cloud) is WPML's own AI translation engine. It translates your entire site into every language you selected, in the background. You can edit any translation and exclude post types.": [
+            "PTC (Private Translation Cloud) — это собственная система перевода ИИ от WPML. Она переводит весь ваш сайт на каждый выбранный вами язык в фоновом режиме. Вы можете редактировать любой перевод и исключать типы записей."
+         ],
+         "Pay once for total content translated.<br/><strong>Revisions are free</strong> — only extending content is charged.": [
+            "Платите один раз за весь переведенный контент.<br/><strong>Исправления бесплатны</strong> — оплачивается только добавление нового контента."
+         ],
+         "Included with PTC": [
+            "Включено в PTC"
+         ],
+         "Only with PTC — not with %s": [
+            "Только с PTC — не с %s"
+         ],
+         "your current engine": [
+            "ваша текущая система"
+         ],
+         "%s translates your entire site into every language you selected, in the background. You can edit any translation and exclude post types.": [
+            "%s переводит весь ваш сайт на каждый выбранный язык в фоновом режиме. Вы можете изменить любой перевод и исключить типы записей."
+         ],
+         "Charged per word, including changes to content that's already translated.": [
+            "Оплата за каждое слово, включая изменения в уже переведенном контенте."
+         ],
+         "You choose what to translate, from the Translation Dashboard or with \"+\" next to each page. PTC translates it.": [
+            "Вы выбираете, что переводить, в Панели управления переводами или с помощью «+» рядом с каждой страницей. PTC переводит это."
+         ],
+         "Partial site translation": [
+            "Частичный перевод сайта"
+         ],
+         "Maximum control": [
+            "Максимальный контроль"
+         ],
+         "Quality without the work": [
+            "Качество без лишних усилий"
+         ],
+         "You choose what to translate. You or your translators write each translation in the Advanced Translation Editor.": [
+            "Вы выбираете, что переводить. Вы или ваши переводчики создаете каждый перевод в Расширенном редакторе переводов."
+         ],
+         "No words used, unless you start from a machine translation in the editor.": [
+            "Слова не расходуются, если вы не начнете с машинного перевода в редакторе."
+         ],
+         "Your own translators": [
+            "Собственные переводчики"
+         ],
+         "Texts that need a human touch": [
+            "Тексты, требующие участия человека"
+         ],
+         "PTC": [
+            "PTC"
+         ],
+         "PTC translates what you send. You review.": [
+            "PTC переводит то, что вы отправляете. Вы проверяете."
+         ],
+         "I translate": [
+            "Переводить самому"
+         ],
+         "You or your translators write it.": [
+            "Вы или ваши переводчики создаете перевод."
+         ],
+         "When you start a translation, who translates?": [
+            "Кто переводит, когда вы начинаете перевод?"
+         ],
+         "Who translates": [
+            "Кто переводит"
+         ],
+         "Contact our support team for help": [
+            "Обратитесь за помощью в нашу службу поддержки"
+         ],
+         "<LinkToTheDifferentWaysYouCanTranslateYourSite/> with choosing the best mode for your site.": [
+            "<LinkToTheDifferentWaysYouCanTranslateYourSite/> поможет выбрать лучший режим для вашего сайта."
+         ],
+         "How would you like to translate your content?": [
+            "Как вы хотите переводить ваш контент?"
+         ],
+         "Translate Everything Automatically": [
+            "Переводить все автоматически"
+         ],
+         "Translations always in sync": [
+            "Переводы всегда синхронизированы"
+         ],
+         "Full-site automatic translation needs AI translation set up.": [
+            "Для автоматического перевода всего сайта требуется настройка перевода ИИ."
+         ],
+         "New and updated content translated automatically": [
+            "Новый и обновленный контент переводится автоматически"
+         ],
+         "Set up AI translation": [
+            "Настроить перевод ИИ"
+         ],
+         "Sites that publish often": [
+            "Сайты с частыми публикациями"
+         ],
+         "All your languages at once": [
+            "Все ваши языки одновременно"
+         ],
+         "Translate Some: You Choose What to Translate": [
+            "Переводить выборочно: вы выбираете, что переводить"
+         ],
+         "Select this option": [
+            "Выбрать этот вариант"
+         ],
+         "WPML uses the Advanced Translation Editor. You can change the editor later in WPML > Settings > Translation editor and method.": [
+            "WPML использует Расширенный редактор переводов. Позже вы сможете изменить редактор в WPML > Настройки > Редактор и метод перевода."
+         ],
+         "Quality guarantee, bad translations refunded": [
+            "Гарантия качества, возврат средств за неудачные переводы"
+         ],
+         "Can't decide?": [
+            "Не можете решить?"
+         ],
+         "Pay once — revisions are free": [
+            "Оплата один раз — правки бесплатно"
+         ],
+         "Known upfront costs": [
+            "Известные заранее затраты"
+         ],
+         "Publish-ready results, no review needed": [
+            "Готово к публикации, проверка не требуется"
+         ],
+         "Marketing optimization based on your site and audience": [
+            "Маркетинговая оптимизация с учетом особенностей вашего сайта и аудитории"
+         ],
+         "Calculate Translation Costs": [
+            "Рассчитать стоимость перевода"
+         ],
+         "Review your site content and estimate the translation cost based on what you choose to translate.": [
+            "Просмотрите контент своего сайта и оцените стоимость перевода на основе того, что вы решите перевести."
+         ],
+         "Connecting to Automatic Translation…": [
+            "Подключение к автоматическому переводу…"
+         ],
+         "Before translating everything": [
+            "Перед тем как переводить всё"
+         ],
+         "You can continue without them. Nothing here stops the setup.": [
+            "Вы можете продолжить без них. Ничто здесь не мешает настройке."
+         ],
+         "Translation Contributors": [
+            "Участники перевода"
+         ],
+         "Users of this site": [
+            "Пользователи этого сайта"
+         ],
+         "You will choose or create new users of this WordPress site as the translators. You can also choose yourself. This allows you to set up a team of translators working in different language pairs.": [
+            "Вы выберете или создадите новых пользователей этого сайта WordPress в качестве переводчиков. Вы также можете выбрать себя. Это позволит вам создать команду переводчиков, работающих с разными языковыми парами."
+         ],
+         "A professional translation service": [
+            "Профессиональный сервис перевода"
+         ],
+         "You have preselected %s to translate your content. Finish setting it up by entering the API token they provided to you.": [
+            "Вы предварительно выбрали %s для перевода своего контента. Завершите настройку, введя токен API, который они вам предоставили."
+         ],
+         "WPML offers tight integration with over 70 translation services. You will choose the translation service that you prefer and enjoy a streamlined process for sending jobs and receiving completed translations.": [
+            "WPML предлагает тесную интеграцию с более чем 70 сервисами перевода. Вы выберете предпочтительный сервис перевода и оцените оптимизированный процесс отправки заданий и получения готовых переводов."
+         ],
+         "Human Translation": [
+            "Перевод человеком"
+         ],
+         "Besides the AI translation, you can translate yourself, add your own team of translators and use professional translation services.": [
+            "Помимо перевода ИИ, вы можете переводить самостоятельно, добавить свою команду переводчиков и использовать профессиональные сервисы перевода."
+         ],
+         "I'd like to set up human translation by:": [
+            "Я хочу настроить перевод человеком с помощью:"
+         ],
+         "Only myself": [
+            "Только я"
+         ],
+         "You will be the sole translator for this site.": [
+            "Вы будете единственным переводчиком на этом сайте."
+         ],
+         "A Translation Manager who will setup the translators for my site": [
+            "Менеджера переводов, который настроит переводчиков для моего сайта"
+         ],
+         "You will choose a user of this site and delegate the setup of translators to him/her. Choose this option when you are building a website for a client, who will set up translator users or choose a translation service.": [
+            "Вы выберете пользователя этого сайта и поручите ему/ей настройку переводчиков. Выберите этот вариант, если вы создаете сайт для клиента, который сам назначит переводчиков или выберет сервис перевода."
+         ],
+         "Error: %s": [
+            "Ошибка: %s"
+         ],
+         "Authenticate": [
+            "Авторизоваться"
+         ],
+         "To send content and receive translations from <service_name />, enter the credentials you received from them.": [
+            "Чтобы отправлять контент и получать переводы от <service_name />, введите учетные данные, полученные от них."
+         ],
+         "Need credentials? Contact <link_to_service />": [
+            "Нужны учетные данные? Свяжитесь с <link_to_service />"
+         ],
+         "Success! You can start sending content to %s for translation after you finish the setup wizard.": [
+            "Успешно! Вы сможете начать отправку контента в %s для перевода после завершения работы мастера настройки."
+         ],
+         "Choose a different one": [
+            "Выбрать другой"
+         ],
+         "The credentials are invalid. Please, try again.": [
+            "Неверные учетные данные. Пожалуйста, попробуйте еще раз."
+         ],
+         "Choose a Translation Service": [
+            "Выберите сервис перевода"
+         ],
+         "Loading": [
+            "Загрузка"
+         ],
+         "A new language could not be added correctly": [
+            "Не удалось правильно добавить новый язык"
+         ],
+         "The language could not be added.": [
+            "Не удалось добавить язык."
+         ],
+         "WPML no longer offers this language. You can still add it as a custom language with the same code: use “create a custom language” under the language lists.": [
+            "WPML больше не предлагает этот язык. Вы по-прежнему можете добавить его как пользовательский с тем же кодом: используйте ссылку «создать пользовательский язык» под списками языков."
+         ],
+         "%1$s (%2$s)": [
+            "%1$s (%2$s)"
+         ],
+         "This site has content from before in this language. Add the language from WPML → Languages, which asks whether to bring that content back or start fresh.": [
+            "На этом сайте уже есть контент на этом языке. Добавьте язык через «WPML → Языки», где вам будет предложено восстановить этот контент или начать заново."
+         ],
+         "Enter a language code.": [
+            "Введите код языка."
+         ],
+         "The language code can only contain letters, numbers, hyphens and underscores.": [
+            "Код языка может содержать только буквы, цифры, дефисы и символы подчеркивания."
+         ],
+         "The language code is too long.": [
+            "Код языка слишком длинный."
+         ],
+         "The locale is not in a valid format, for example en_US.": [
+            "Недопустимый формат локали, например en_US."
+         ],
+         "Choose a language from the list.": [
+            "Выберите язык из списка."
+         ],
+         "This language needs a country. Choose one and try again.": [
+            "Для этого языка необходимо указать страну. Выберите страну и повторите попытку."
+         ],
+         "This language is not offered for that country. Choose another country.": [
+            "Этот язык не поддерживается для данной страны. Выберите другую страну."
+         ],
+         "This language is no longer offered for that country. Choose another country.": [
+            "Этот язык больше не поддерживается для данной страны. Выберите другую страну."
+         ],
+         "This language is already on the site.": [
+            "Этот язык уже добавлен на сайт."
+         ],
+         "Another language already uses this language code. Choose a different code.": [
+            "Другой язык уже использует этот код языка. Выберите другой код."
+         ],
+         "Another language on the site already has this language and country. Choose a different country.": [
+            "Другой язык на сайте уже использует этот язык и страну. Выберите другую страну."
+         ],
+         "A custom language on this site already uses this code. Add it again as a custom language with the same code.": [
+            "Пользовательский язык на этом сайте уже использует этот код. Добавьте его снова как пользовательский язык с тем же кодом."
+         ],
+         "The language could not be saved. Please try again.": [
+            "Не удалось сохранить язык. Пожалуйста, повторите попытку."
+         ],
+         "Your products, product categories and checkout pages stay in one language, and you cannot sell in other currencies.": [
+            "Ваши товары, категории товаров и страницы оформления заказа останутся на одном языке, и вы не сможете продавать в других валютах."
+         ],
+         "The content you enter in custom fields stays in one language.": [
+            "Контент, который вы вводите в произвольные поля, остается на одном языке."
+         ],
+         "Texts that are not in posts or pages stay in one language. This includes your menus, widgets, and the texts that come from your theme and plugins.": [
+            "Тексты, которых нет в записях или на страницах, остаются на одном языке. Сюда относятся ваши меню, виджеты и тексты из ваших тем и плагинов."
+         ],
+         "You cannot use different images and other media in each language.": [
+            "Вы не сможете использовать разные изображения и другие медиафайлы для каждого языка."
+         ],
+         "Your site cannot run in more than one language. WPML needs this component.": [
+            "Ваш сайт не может работать более чем на одном языке. WPML необходим этот компонент."
+         ],
+         "Some of your site content stays in one language without this component.": [
+            "Без этого компонента часть контента вашего сайта останется на одном языке."
+         ],
+         "Languages": [
+            "Языки"
+         ],
+         "URL Format": [
+            "Формат URL"
+         ],
+         "Register WPML": [
+            "Зарегистрировать WPML"
+         ],
+         "AI Translation": [
+            "Перевод ИИ"
+         ],
+         "Skip the AI translation setup": [
+            "Пропустить настройку перевода ИИ"
+         ],
+         "Translation Mode": [
+            "Режим перевода"
+         ],
+         "Back to Translation Mode": [
+            "Назад к режиму перевода"
+         ],
+         "Support": [
+            "Поддержка"
+         ],
+         "Plugins": [
+            "Плагины"
+         ],
+         "Finished": [
+            "Завершено"
+         ],
+         "Back": [
+            "Назад"
+         ],
+         "Continue": [
+            "Продолжить"
+         ],
+         "Skip": [
+            "Пропустить"
+         ],
+         "Install and activate": [
+            "Установить и активировать"
+         ],
+         "Finish": [
+            "Завершить"
+         ],
+         "WPML could not save your progress because the wizard state on the server is out of sync. Please reload this page and repeat the last step.": [
+            "WPML не удалось сохранить ваш прогресс, так как состояние мастера на сервере рассинхронизировано. Пожалуйста, перезагрузите эту страницу и повторите последний шаг."
+         ],
+         "Search translation services": [
+            "Поиск сервисов перевода"
+         ],
+         "Search": [
+            "Поиск"
+         ],
+         "Settings": [
+            "Настройки"
+         ],
+         "It’s not currently possible to connect a translation service when WPML is set to translate your site’s content automatically. To use a translation service, please change your translation mode on the <LinkToSettingsPage /> page.": [
+            "В настоящее время невозможно подключить сервис перевода, если в WPML выбран режим автоматического перевода контента вашего сайта. Чтобы использовать сервис перевода, измените режим перевода на странице <LinkToSettingsPage />."
+         ],
+         "Sort descending": [
+            "Сортировать по убыванию"
+         ],
+         "Sort ascending": [
+            "Сортировать по возрастанию"
+         ],
+         "Cancel sorting": [
+            "Отменить сортировку"
+         ],
+         "Documentation": [
+            "Документация"
+         ],
+         "Activate": [
+            "Активировать"
+         ],
+         "Description": [
+            "Описание"
+         ],
+         "Ranking": [
+            "Рейтинг"
+         ],
+         "language URL directory and language name\u0004%1$s (%2$s)": [
+            "%1$s (%2$s)"
+         ]
+      }
+   }
+}

@@ -1,0 +1,348 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=utf-8\n"
+"X-Generator: babel-plugin-makepot\n"
+
+#: src/js/ate/AutoTranslate.js:39
+msgid "Sending for translation"
+msgstr ""
+
+#: src/js/ate/IntentControls.js:265
+msgid "The translation could not be started because the server did not answer."
+msgstr ""
+
+#: src/js/ate/IntentControls.js:366
+msgid "Your session has expired. Refresh this page and try again."
+msgstr ""
+
+#: src/js/ate/IntentControls.js:484
+#. Tooltip of the spinning icon after a click on "+": PTC translates the content, then WPML opens the editor. PTC is the name of WPML's automatic translation. Keep "PTC" as it is.
+msgid "PTC is translating. The editor opens when it is ready."
+msgstr ""
+
+#: src/js/ate/IntentControls.js:593
+#: src/js/ate/RefusalPopover.js:58
+msgid "This translation cannot be opened right now."
+msgstr ""
+
+#: src/js/ate/IntentControls.js:598
+#: src/js/ate/RefusalPopover.js:75
+msgid "Refresh this page"
+msgstr ""
+
+#: src/js/ate/RefusalPopover.js:57
+#. The popover next to a "+" in the WPML Language panel, when the site has not enough prepaid words for an automatic translation.
+msgid ""
+"Not enough prepaid words to translate this automatically. Add more words, "
+"then try again."
+msgstr ""
+
+#: src/js/ate/RefusalPopover.js:66
+#: src/js/ate/status-bar/model/notification-center-action-presets.js:34
+#: src/js/ate/status-icons/StatusUpdater.js:199
+msgid "Get more words"
+msgstr ""
+
+#: src/js/ate/RefusalPopover.js:83
+#. The screen reader name of the "×" that closes the popover next to a "+" in the WPML Language panel. Verb, imperative.
+msgid "Close"
+msgstr ""
+
+#: src/js/ate/TranslationDashboardJobsActions.js:23
+msgid ""
+"This content is being automatically translated. If you want to do something "
+"different with it cancel translation jobs first."
+msgstr ""
+
+#: src/js/ate/review/init.js:17
+msgid "You don't have the rights to review this language"
+msgstr ""
+
+#: src/js/ate/shared/listOf.js:29
+#. A list of names (custom fields, post types) in a sentence: "a, b and c". %1$s: all but the last, already joined with commas, %2$s: the last one.
+msgid "%1$s and %2$s"
+msgstr ""
+
+#: src/js/ate/status-bar/components/StatusBar/NotificationBadge.js:79
+msgid "Translating your content"
+msgstr ""
+
+#: src/js/ate/status-bar/components/StatusBar/NotificationBadge.js:86
+msgid "Translate Everything is active"
+msgstr ""
+
+#: src/js/ate/status-bar/components/StatusBar/NotificationBadge.js:97
+#. Text read out by screen readers for the counter on the WPML icon in the admin bar. %d: the number of notices.
+msgid "%d translation notice"
+msgid_plural "%d translation notices"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/js/ate/status-bar/components/StatusBar/Notifications.js:39
+#. Time left, shown under the title of a notification in the WPML admin bar menu. %d: the number of minutes.
+msgid "%d min remaining"
+msgstr ""
+
+#: src/js/ate/status-bar/components/StatusBar/Notifications.js:40
+#. Time left, shown under the title of a notification in the WPML admin bar menu, when under a minute is left.
+msgid "less than 1 min remaining"
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:104
+msgid "<b>Translate Everything Automatically</b> is temporarily paused"
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:106
+msgid "Automatic translation is temporarily paused"
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:108
+msgid ""
+"We noticed something unexpected in your recent translation activity and "
+"paused automatic translation on your account. Contact support and we’ll "
+"review it with you."
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:115
+msgid ""
+"<b>Translate Everything Automatically</b> is paused: monthly spending cap "
+"reached"
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:117
+msgid "Automatic translation is paused: monthly spending cap reached"
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:120
+#. Notification in the WPML admin bar menu. "AI Translation: billing and usage" is the name of a WPML admin page; keep it as that page is named in your language.
+msgid ""
+"This website reached the monthly spending cap set for it. Translation "
+"continues when the cap is raised, or when the cap resets. You can raise it "
+"on the AI Translation: billing and usage page."
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:163
+msgid "Preparing content for translation"
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:165
+msgid "Preparing more content for translation"
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:168
+#. Notification in the WPML admin bar menu. %s: the name of the language the site is written in.
+msgid ""
+"Your default language, %s, must be mapped to a supported language in order "
+"to use automatic translation."
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:176
+#. Notification in the WPML admin bar menu. %s: the name of the language; in the plural form, the list of language names separated by commas.
+msgid ""
+"Your language, %s, must be mapped to a supported language in order to use "
+"automatic translation."
+msgid_plural ""
+"The following languages on your site must be mapped to a supported language "
+"in order to use automatic translation: %s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/js/ate/status-bar/components/constants.js:190
+#. Notification in the WPML admin bar menu. %1$s: the site's default language, %2$s: the name of the language the automatic engine recognizes as the same language; in the plural form, the list of those languages. "Duplicate" is the option of that name on the Translation Dashboard.
+msgid ""
+"Automatic translation isn't available between %1$s and %2$s because they're "
+"recognized as the same language. Choose \"Duplicate\" instead to copy the "
+"content across."
+msgid_plural ""
+"Automatic translation isn't available between %1$s and these languages "
+"because they're recognized as the same language: %2$s. Choose \"Duplicate\" "
+"instead to copy the content across."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/js/ate/status-bar/components/constants.js:203
+#. Notification in the WPML admin bar menu. %d: the number of translations waiting to be reviewed.
+msgid "%d translation waiting for review"
+msgid_plural "%d translations waiting for review"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/js/ate/status-bar/components/constants.js:217
+msgid "<b>Translate Everything Automatically</b> has unresolved jobs"
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:219
+msgid "Automatic translation has unresolved jobs"
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:224
+#. Notification in the WPML admin bar menu. %d: the number of translation jobs. Keep the <b> tags around the name of the screen.
+msgid ""
+"%d job couldn't be completed. Go to <b>Translation Dashboard</b> to review "
+"and resolve."
+msgid_plural ""
+"%d jobs couldn't be completed. Go to <b>Translation Dashboard</b> to review "
+"and resolve."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/js/ate/status-bar/components/constants.js:23
+#. Title of a notification in the WPML admin bar menu. %1$s: how many custom fields (formatted), %2$s: their names, already written as one list ("a, b and c").
+msgid ""
+"%1$s custom field became translatable (%2$s). Decide what happens to the "
+"translations that already exist."
+msgid_plural ""
+"%1$s custom fields became translatable (%2$s). Decide what happens to the "
+"translations that already exist."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/js/ate/status-bar/components/constants.js:33
+#. Button label in a notification in the WPML admin bar menu; opens the custom-fields translation settings, where the decision is made. Verb, imperative.
+msgid "Review"
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:36
+msgid "Automatic translation status"
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:38
+msgid "No translations in the queue"
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:40
+msgid "Translate Everything Automatically"
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:42
+msgid "<b>Translate Everything Automatically</b> is active"
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:46
+msgid "<b>Translate Everything Automatically</b> is paused — payment required"
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:48
+msgid "Automatic translation is paused — payment required"
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:50
+msgid ""
+"We couldn’t process your payment. Click “Pay now” to complete the "
+"transaction and resume automatic translation."
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:56
+#. Title of a notification in the WPML admin bar menu: automatic translation is paused because another account linked to this one owes money. The <b> tags make the feature name bold; keep them around it.
+msgid ""
+"<b>Translate Everything Automatically</b> is paused — unpaid balance on a "
+"linked account"
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:59
+#. Title of a notification in the WPML admin bar menu: automatic translation is paused because another account linked to this one owes money.
+msgid "Automatic translation is paused — unpaid balance on a linked account"
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:62
+#. Notification in the WPML admin bar menu: another account that uses the same payment card owes money.
+msgid ""
+"There is an unpaid balance on another account linked to this card. Settle "
+"it or contact support."
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:65
+#. Notification in the WPML admin bar menu: another account that uses the same billing e-mail address owes money.
+msgid ""
+"There is an unpaid balance on another account linked to this billing "
+"e-mail. Settle it or contact support."
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:83
+msgid "<b>Translate Everything</b> automatically is paused - not enough words"
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:85
+msgid "Automatic translation is paused — not enough words"
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:87
+msgid "Translation will resume automatically once you assign more words."
+msgstr ""
+
+#: src/js/ate/status-bar/components/constants.js:92
+#. Notification in the WPML admin bar menu shown when automatic translation is paused. %s: the number of translation words on the account, already written out.
+msgid ""
+"You have %s prepaid translation words in your WPML account. Assign these "
+"words to this site to resume automatic translation"
+msgid_plural ""
+"You have %s prepaid translation words in your WPML account. Assign these "
+"words to this site to resume automatic translation"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/js/ate/status-bar/components/minimum-requirements/MinimumRequirementsNotification.js:25
+msgid "Your site doesn't meet WPML's minimum requirements"
+msgstr ""
+
+#: src/js/ate/status-bar/components/minimum-requirements/MinimumRequirementsNotification.js:31
+#. Button label in the notification that says the site does not meet WPML's minimum requirements; verb, imperative. "It" is the problem the notification names.
+msgid "Fix it"
+msgstr ""
+
+#: src/js/ate/status-bar/model/notification-center-action-presets.js:17
+#. Button label in a notification in the WPML admin bar menu: verb, imperative (stop automatic translation). Not the noun "a stop".
+msgid "Stop"
+msgstr ""
+
+#: src/js/ate/status-bar/model/notification-center-action-presets.js:26
+#: src/js/ate/status-icons/StatusUpdater.js:198
+#. Button label in the notification shown when a payment failed and automatic translation is paused; verb, imperative.
+msgid "Pay now"
+msgstr ""
+
+#: src/js/ate/status-bar/model/notification-center-action-presets.js:42
+#. Button label in a notification in the WPML admin bar menu: verb, imperative (move translation words from the account to this site).
+msgid "Assign words"
+msgstr ""
+
+#: src/js/ate/status-bar/model/notification-center-action-presets.js:50
+msgid "Go to Translation Jobs"
+msgstr ""
+
+#: src/js/ate/status-bar/model/notification-center-action-presets.js:58
+msgid "Raise the cap"
+msgstr ""
+
+#: src/js/ate/status-bar/model/notification-center-action-presets.js:65
+#. Link text that opens the WPML support forum; verb, imperative. Used in a notification and under the setup wizard error message.
+msgid "Contact support"
+msgstr ""
+
+#: src/js/ate/status-bar/model/notification-center-action-presets.js:73
+#. Button label in a notification in the WPML admin bar menu; it opens the "AI Translation: billing and usage" page of this site. Verb, imperative.
+msgid "Go to billing"
+msgstr ""
+
+#: src/js/ate/status-bar/model/notification-center-action-presets.js:8
+#. Button label in a notification in the WPML admin bar menu: verb, imperative (start automatic translation again). Not the noun "a resume".
+msgid "Resume"
+msgstr ""
+
+#: src/js/ate/status-icons/StatusUpdater.js:124
+#. Tooltip and screen reader name of the spinning status icon while WPML checks whether a translation is done.
+msgid "Refreshing translation status. Please wait."
+msgstr ""
+
+#: src/js/ate/status-icons/StatusUpdater.js:229
+msgid ""
+"This translation couldn't be completed due to an unexpected error. Please "
+"try resending it."
+msgstr ""
+
+#: src/js/shared/Request.js:39
+#. Shown when our translation system (WPML's own) refused a request. %d: the HTTP status it answered with.
+msgid ""
+"Our translation system did not accept this request (it answered %d). Wait a "
+"minute and try again, and contact WPML support if it keeps happening."
+msgstr ""

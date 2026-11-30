@@ -1,0 +1,1082 @@
+{
+   "domain": "messages",
+   "locale_data": {
+      "messages": {
+         "": {
+            "domain": "messages",
+            "plural_forms": "nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);",
+            "lang": "ar"
+         },
+         "Connecting this subsite to the main site's account…": [
+            "جارٍ ربط هذا الموقع الفرعي بحساب الموقع الرئيسي…"
+         ],
+         "Retry now": [
+            "أعد المحاولة الآن"
+         ],
+         "Use a separate account for this subsite": [
+            "استخدم حسابًا منفصلاً لهذا الموقع الفرعي"
+         ],
+         "Select %s": [
+            "تحديد %s"
+         ],
+         "From:": [
+            "من:"
+         ],
+         "--Choose language--": [
+            "--اختر اللغة--"
+         ],
+         "to:": [
+            "إلى:"
+         ],
+         "Set language pair(s) for Translator %s:": [
+            "تعيين أزواج اللغات للمترجم %s:"
+         ],
+         "+ Add more language pairs for this translator": [
+            "+ إضافة المزيد من أزواج اللغات لهذا المترجم"
+         ],
+         "First Name": [
+            "الاسم الأول"
+         ],
+         "Last Name": [
+            "اسم العائلة"
+         ],
+         "Role": [
+            "الدور"
+         ],
+         "(required)": [
+            "(مطلوب)"
+         ],
+         "Select a role for the user": [
+            "حدد دورًا للمستخدم"
+         ],
+         "Make sure that you have provided a correct email address e.g. name@domain.com": [
+            "تأكد من تقديم عنوان بريد إلكتروني صحيح، مثل name@domain.com"
+         ],
+         "This field is required": [
+            "هذا الحقل مطلوب"
+         ],
+         "A translator can be any WordPress role.": [
+            "يمكن للمترجم أن يكون بأي دور في WordPress."
+         ],
+         "Username": [
+            "اسم المستخدم"
+         ],
+         "Email": [
+            "البريد الإلكتروني"
+         ],
+         "Search by name, username or email": [
+            "البحث بالاسم أو اسم المستخدم أو البريد الإلكتروني"
+         ],
+         "Your site has a large number of users, please enter the exact username or email address.": [
+            "يحتوي موقعك على عدد كبير من المستخدمين، يرجى إدخال اسم المستخدم أو عنوان البريد الإلكتروني بدقة."
+         ],
+         "Cancel": [
+            "إلغاء"
+         ],
+         "Add Translation Manager": [
+            "أضف مدير ترجمة"
+         ],
+         "user": [
+            "مستخدم"
+         ],
+         "Editor": [
+            "محرر"
+         ],
+         "Select an existing user and set them as Translation Manager": [
+            "حدد مستخدمًا حاليًا وعينه كمدير ترجمة"
+         ],
+         "Create a new user and set them as Translation Manager": [
+            "أنشئ مستخدمًا جديدًا وعينه كمدير ترجمة"
+         ],
+         "Add a Translation Manager": [
+            "أضف مدير ترجمة"
+         ],
+         "Select an existing user and set as Translator": [
+            "حدد مستخدمًا حاليًا وعينه كمترجم"
+         ],
+         "Create a new user and set as Translator": [
+            "أنشئ مستخدمًا جديدًا وعينه كمترجم"
+         ],
+         "Set language pair(s)": [
+            "تعيين أزواج اللغات"
+         ],
+         "Previous": [
+            "السابق"
+         ],
+         "Save": [
+            "حفظ"
+         ],
+         "Add a Translator": [
+            "أضف مترجمًا"
+         ],
+         "Edit language pair(s) for translator": [
+            "تعديل أزواج اللغات للمترجم"
+         ],
+         "Name": [
+            "الاسم"
+         ],
+         "Language Pairs": [
+            "أزواج اللغات"
+         ],
+         "You can translate to and from all languages": [
+            "يمكنك الترجمة من وإلى جميع اللغات"
+         ],
+         "Edit language pair(s)": [
+            "تعديل أزواج اللغات"
+         ],
+         "Delete language pair(s)": [
+            "حذف أزواج اللغات"
+         ],
+         "Can translate to and from all languages": [
+            "يمكنه الترجمة من جميع اللغات وإليها"
+         ],
+         "An error occurred. Please try again.": [
+            "حدث خطأ. يرجى المحاولة مرة أخرى."
+         ],
+         "WPML setup isn't working properly": [
+            "إعداد WPML لا يعمل بشكل صحيح"
+         ],
+         "Something interrupted the setup process.": [
+            "حدث شيء ما أدى إلى مقاطعة عملية الإعداد."
+         ],
+         "You can safely reset the wizard and try again.": [
+            "يمكنك إعادة تعيين المعالج بأمان والمحاولة مرة أخرى."
+         ],
+         "Resetting…": [
+            "جاري إعادة التعيين…"
+         ],
+         "Reset setup": [
+            "إعادة تعيين الإعداد"
+         ],
+         "Need help?": [
+            "هل تحتاج إلى مساعدة؟"
+         ],
+         "Contact support": [
+            "اتصل بالدعم"
+         ],
+         "Back to Step %1$s: %2$s": [
+            "العودة إلى الخطوة %1$s: %2$s"
+         ],
+         "Available": [
+            "متاح"
+         ],
+         "Not available": [
+            "غير متاح"
+         ],
+         "Understands your site's topic, audience and tone": [
+            "يفهم موضوع موقعك وجمهوره ونبرته"
+         ],
+         "Publish-ready quality, backed by our guarantee": [
+            "جودة جاهزة للنشر، مدعومة بضماننا"
+         ],
+         "Review before publishing": [
+            "المراجعة قبل النشر"
+         ],
+         "Pay once per page – only added words are charged": [
+            "ادفع مرة واحدة لكل صفحة – يتم احتساب الكلمات المضافة فقط"
+         ],
+         "Per word, changes included": [
+            "لكل كلمة، بما في ذلك التغييرات"
+         ],
+         "A legacy engine": [
+            "محرك قديم"
+         ],
+         "<button>Switch to a different engine</button> if you prefer — no quality guarantee and no free translation edits with other engines.": [
+            "<button>التبديل إلى محرك مختلف</button> إذا كنت تفضل ذلك — لا يوجد ضمان للجودة ولا توجد تعديلات ترجمة مجانية مع المحركات الأخرى."
+         ],
+         "Your content will be translated by <strong>Private Translation Cloud (PTC)</strong>, WPML's own AI engine. PTC lets you translate the entire site automatically, in one click, offering free translation edits.": [
+            "ستتم ترجمة محتواك بواسطة <strong>Private Translation Cloud (PTC)</strong>، محرك الذكاء الاصطناعي الخاص بـ WPML. يتيح لك PTC ترجمة الموقع بالكامل تلقائيًا بنقرة واحدة، مع توفير تعديلات مجانية على الترجمة."
+         ],
+         "Couldn't save — try again": [
+            "تعذر الحفظ — حاول مرة أخرى"
+         ],
+         "Your content will be translated by <strong>%s</strong>, a machine translation engine. You pay per word, including changes to content that's already translated.": [
+            "ستتم ترجمة محتواك بواسطة <strong>%s</strong>، وهو محرك ترجمة آلية. أنت تدفع لكل كلمة، بما في ذلك التغييرات على المحتوى المترجم بالفعل."
+         ],
+         "Switch to PTC": [
+            "التبديل إلى PTC"
+         ],
+         "Switch away from PTC?": [
+            "هل تريد التبديل بعيدًا عن PTC؟"
+         ],
+         "DeepL, Google Translate or Microsoft Translator": [
+            "DeepL أو Google Translate أو Microsoft Translator"
+         ],
+         "Your engine now": [
+            "محركك الحالي"
+         ],
+         "Switch away from PTC": [
+            "التبديل بعيدًا عن PTC"
+         ],
+         "Stay with PTC": [
+            "البقاء مع PTC"
+         ],
+         "Technical Details (for WPML Support)": [
+            "التفاصيل الفنية (لدعم WPML)"
+         ],
+         "Copied!": [
+            "تم النسخ!"
+         ],
+         "Copy": [
+            "نسخ"
+         ],
+         "Failed to enable AI Translation Step": [
+            "فشل تمكين خطوة ترجمة AI"
+         ],
+         "AI Translation Activation Failed": [
+            "فشل تفعيل ترجمة AI"
+         ],
+         "We could not load the AI translation setup. Try again, or skip this step for now.": [
+            "تعذر علينا تحميل إعداد ترجمة AI. حاول مرة أخرى، أو تخطَّ هذه الخطوة في الوقت الحالي."
+         ],
+         "Try again": [
+            "حاول مرة أخرى"
+         ],
+         "If it keeps failing, contact ": [
+            "إذا استمر الفشل، فاتصل بـ "
+         ],
+         "Please contact ": [
+            "يرجى الاتصال بـ "
+         ],
+         "WPML Support": [
+            "دعم WPML"
+         ],
+         " and provide the technical details below (use the Copy button to copy them).": [
+            " وتزويدنا بالتفاصيل الفنية أدناه (استخدم زر النسخ لنسخها)."
+         ],
+         "Publish without review": [
+            "النشر بدون مراجعة"
+         ],
+         "Translations go live immediately in the target language.": [
+            "تُنشر الترجمات فورًا في اللغة الهدف."
+         ],
+         "Wait for review before publishing": [
+            "انتظار المراجعة قبل النشر"
+         ],
+         "Translations stay as drafts until a translation manager approves them.": [
+            "تبقى الترجمات كمسودات حتى يوافق عليها مدير الترجمة."
+         ],
+         "Recommended": [
+            "موصى به"
+         ],
+         "For DeepL, Google, and Microsoft we recommend a human review to confirm they are correct. PTC provides Better Than Human Translations that understand context, so you can confidently skip the review process.": [
+            "بالنسبة لـ DeepL وGoogle وMicrosoft، نوصي بمراجعة بشرية للتأكد من صحتها. توفر PTC ترجمات أفضل من الترجمة البشرية تفهم السياق، لذا يمكنك تخطي عملية المراجعة بكل ثقة."
+         ],
+         "Publish and mark for review": [
+            "النشر والتمييز للمراجعة"
+         ],
+         "Translations go live but appear in a \"needs review\" queue.": [
+            "تُنشر الترجمات ولكنها تظهر في قائمة انتظار ”بحاجة إلى مراجعة“."
+         ],
+         "After auto-translation": [
+            "بعد الترجمة التلقائية"
+         ],
+         "What happens to content once %s has translated it.": [
+            "ماذا يحدث للمحتوى بمجرد أن يترجمه %s."
+         ],
+         "Wait for review": [
+            "انتظار المراجعة"
+         ],
+         "%1$s (<strong>%2$s</strong>)": [
+            "%1$s (<strong>%2$s</strong>)"
+         ],
+         "What would you like to do when WPML finishes translating your content automatically?": [
+            "ماذا ترغب في فعله عندما ينتهي WPML من ترجمة محتواك تلقائيًا؟"
+         ],
+         "Loading AI Translation...": [
+            "جاري تحميل ترجمة AI..."
+         ],
+         "We couldn't save your AI translation context": [
+            "تعذر علينا حفظ سياق ترجمة AI الخاص بك"
+         ],
+         "Please edit a field to try again, or skip the AI translation setup.": [
+            "يرجى تعديل حقل للمحاولة مرة أخرى، أو تخطي إعداد ترجمة AI."
+         ],
+         "Are you sure?": [
+            "هل أنت متأكد؟"
+         ],
+         "Skipping this step means that you will not be able to automatically translate the entire site.": [
+            "تخطي هذه الخطوة يعني أنك لن تتمكن من ترجمة الموقع بالكامل تلقائيًا."
+         ],
+         "Yes, skip": [
+            "نعم، تخطَّ"
+         ],
+         "No, enter the details": [
+            "لا، سأدخل التفاصيل"
+         ],
+         "%s file upload failed.": [
+            "فشل رفع ملف %s."
+         ],
+         "Flag": [
+            "العلم"
+         ],
+         "Flag file": [
+            "ملف العلم"
+         ],
+         "You just added %s language. Next, select it as the site's default language or a translation language.": [
+            "لقد أضفت للتو لغة %s. بعد ذلك، حددها كلغة افتراضية للموقع أو لغة ترجمة."
+         ],
+         "Language added": [
+            "تمت إضافة اللغة"
+         ],
+         "The value \"%s\" already exists": [
+            "القيمة ”%s“ موجودة بالفعل"
+         ],
+         "Add a new language": [
+            "إضافة لغة جديدة"
+         ],
+         "Create a country-specific language by choosing the general language from the list below. Then, choose the country it should be localized for.": [
+            "أنشئ لغة خاصة ببلد معين عن طريق اختيار اللغة العامة من القائمة أدناه. ثم اختر البلد الذي يجب تعريبها له."
+         ],
+         "By choosing a combination that already exists in the database, WPML can help fill out the necessary fields. Read more about <AddingACustomLanguageLink />.": [
+            "من خلال اختيار مجموعة موجودة بالفعل في قاعدة البيانات، يمكن لـ WPML المساعدة في ملء الحقول اللازمة. اقرأ المزيد حول <AddingACustomLanguageLink />."
+         ],
+         "Cannot find?": [
+            "لا تجدها؟"
+         ],
+         "Click here": [
+            "انقر هنا"
+         ],
+         "The wrong format. It may contain only small letters and \"-\". E.g: \"fr\" , \"pt-br\", \"zh-hans\"": [
+            "تنسيق خاطئ. قد يحتوي فقط على أحرف صغيرة وعلامة ”-“. مثال: ”fr“ ، ”pt-br“، ”zh-hans“"
+         ],
+         "Language": [
+            "اللغة"
+         ],
+         "Location": [
+            "الموقع"
+         ],
+         "Code": [
+            "الرمز"
+         ],
+         "Flags must be:": [
+            "يجب أن تكون الأعلام:"
+         ],
+         "Automatic Translation will use the default behavior for this language": [
+            "ستستخدم الترجمة التلقائية السلوك الافتراضي لهذه اللغة"
+         ],
+         "Language mapping": [
+            "ربط اللغة"
+         ],
+         "Use Automatic Translation default behavior": [
+            "استخدام السلوك الافتراضي للترجمة التلقائية"
+         ],
+         "PNG, SVG, or JPG files": [
+            "ملفات PNG أو SVG أو JPG"
+         ],
+         "Default locale": [
+            "المحلية الافتراضية"
+         ],
+         "The wrong format. It may contain only small letters and \"_\". E.g: \"de\" , \"de_DE\", \"zh_Hant_TW\"": [
+            "تنسيق خاطئ. قد يحتوي فقط على أحرف صغيرة وعلامة ”_“. مثال: ”de“ ، ”de_DE“، ”zh_Hant_TW“"
+         ],
+         "hreflang": [
+            "hreflang"
+         ],
+         "18 x 12 pixels": [
+            "18 × 12 بكسل"
+         ],
+         "Encode url?": [
+            "ترميز عنوان url؟"
+         ],
+         "NO": [
+            "لا"
+         ],
+         "YES": [
+            "نعم"
+         ],
+         " (required)": [
+            " (مطلوب)"
+         ],
+         "The name of your language as it will appear on your site's language switcher.": [
+            "اسم لغتك كما سيظهر في مبدل اللغة لموقعك."
+         ],
+         "Please fill in the field": [
+            "يرجى ملء الحقل"
+         ],
+         "A unique value that identifies the language in the database and URL. Once saved, the language code cannot be changed.": [
+            "قيمة فريدة تحدد اللغة في قاعدة البيانات وعنوان URL. بمجرد الحفظ، لا يمكن تغيير كود اللغة."
+         ],
+         "Save language": [
+            "حفظ اللغة"
+         ],
+         "If your custom language is similar to an existing language, you can use the existing language's spellcheck and automatic translation. For example, if your custom language is Swiss-German, you can map to German as the language to use for spellcheck and automatic translation. If you don't map your custom language to an existing language, spellcheck and automatic translation features will be unavailable in that language.": [
+            "إذا كانت لغتك المخصصة مشابهة للغة موجودة، يمكنك استخدام التدقيق الإملائي والترجمة التلقائية للغة الموجودة. على سبيل المثال، إذا كانت لغتك المخصصة هي الألمانية السويسرية، يمكنك ربطها بالألمانية لاستخدامها في التدقيق الإملائي والترجمة التلقائية. إذا لم تقم بربط لغتك المخصصة بلغة موجودة، فلن تتوفر ميزات التدقيق الإملائي والترجمة التلقائية في تلك اللغة."
+         ],
+         "The value WPML checks when loading translations from MO and PO files. The default locale is included in the filenames in your /wp-content/languages/ folder in your WordPress setup.": [
+            "القيمة التي يتحقق منها WPML عند تحميل الترجمات من ملفات MO وPO. يتم تضمين المحلية الافتراضية في أسماء الملفات في مجلد /wp-content/languages/ في تثبيت WordPress الخاص بك."
+         ],
+         "Google uses the hreflang attribute to direct users to sites in their relevant language and location. Examples:": [
+            "تستخدم Google سمة hreflang لتوجيه المستخدمين إلى المواقع بلغتهم وموقعهم ذي الصلة. أمثلة:"
+         ],
+         "All English-speaking users: en": [
+            "جميع المستخدمين المتحدثين بالإنجليزية: en"
+         ],
+         "English for UK users: en-gb": [
+            "الإنجليزية للمستخدمين في المملكة المتحدة: en-gb"
+         ],
+         "English for US users: en-us": [
+            "الإنجليزية للمستخدمين في الولايات المتحدة: en-us"
+         ],
+         "Determines if URLs in this language are encoded or use ASCII characters (if unsure, leave it as \"No\").": [
+            "يحدد ما إذا كانت عناوين URL بهذه اللغة مشفرة أو تستخدم أحرف ASCII (إذا لم تكن متأكدًا، فاتركها ”لا“)."
+         ],
+         "adding a custom language": [
+            "إضافة لغة مخصصة"
+         ],
+         "I will fix my server settings to display languages in directories later.": [
+            "سأقوم بإصلاح إعدادات الخادم لعرض اللغات في أدلة لاحقًا."
+         ],
+         "We could not verify your server's URL-rewrite support.": [
+            "تعذر علينا التحقق من دعم خادمك لإعادة كتابة عنوان URL (URL-rewrite)."
+         ],
+         "Learn more about required server settings to display languages in directories": [
+            "تعرف على المزيد حول إعدادات الخادم المطلوبة لعرض اللغات في أدلة"
+         ],
+         "I will change the permalink structure later.": [
+            "سأغير بنية الروابط الدائمة لاحقًا."
+         ],
+         "Languages in directories do not work with Plain permalinks.": [
+            "لا تعمل خيارات اللغات في أدلة مع الروابط الدائمة البسيطة (العادية)."
+         ],
+         "Choose a different structure in Settings > Permalinks.": [
+            "اختر بنية مختلفة من الإعدادات > الروابط الدائمة."
+         ],
+         "A different domain per language": [
+            "نطاق مختلف لكل لغة"
+         ],
+         "This option is not yet available for Multisite installs": [
+            "هذا الخيار غير متاح بعد لتثبيتات متعدد المواقع"
+         ],
+         "Learn more about required server settings to use a different domain per language": [
+            "تعرف على المزيد حول إعدادات الخادم المطلوبة لاستخدام نطاق مختلف لكل لغة"
+         ],
+         "Language name added as a parameter": [
+            "اسم اللغة مضاف كمعلمة"
+         ],
+         "Learn more about Language URL Options": [
+            "تعرف على المزيد حول خيارات عناوين URL للغة"
+         ],
+         "My domains work. Continue without WPML's check.": [
+            "نطاقاتي تعمل. المتابعة دون فحص WPML."
+         ],
+         "I will set up the domains for my secondary languages later.": [
+            "سأقوم بإعداد النطاقات للغاتي الثانوية لاحقًا."
+         ],
+         "Your server cannot convert international domain names. Enter the xn-- form of %s.": [
+            "لا يمكن لخادمك تحويل أسماء النطاقات الدولية. أدخل صيغة xn-- لـ %s."
+         ],
+         "This domain loads, but a firewall or CDN blocked WPML's check.": [
+            "يتم تحميل هذا النطاق، لكن جدار حماية أو شبكة CDN حظرت فحص WPML."
+         ],
+         "This domain does not show this site.": [
+            "لا يعرض هذا النطاق هذا الموقع."
+         ],
+         "This address belongs to another site on this network.": [
+            "ينتمي هذا العنوان إلى موقع آخر على هذه الشبكة."
+         ],
+         "WPML could not reach this domain.": [
+            "تعذّر على WPML الوصول إلى هذا النطاق."
+         ],
+         "If you choose this, these URLs will open a sub-site: %s.": [
+            "إذا اخترت هذا، فستفتح عناوين URL هذه موقعًا فرعيًا: %s.",
+            "إذا اخترت هذا، فسيفتح عنوان URL هذا موقعًا فرعيًا: %s.",
+            "إذا اخترت هذا، فسيفتح عنونا URL هذان موقعًا فرعيًا: %s.",
+            "إذا اخترت هذا، فستفتح عناوين URL هذه موقعًا فرعيًا: %s.",
+            "إذا اخترت هذا، فستفتح عناوين URL هذه موقعًا فرعيًا: %s.",
+            "إذا اخترت هذا، فستفتح عناوين URL هذه موقعًا فرعيًا: %s."
+         ],
+         "The domain you have entered is invalid.": [
+            "النطاق الذي أدخلته غير صالح."
+         ],
+         "The domain you have entered must be unique.": [
+            "يجب أن يكون النطاق الذي أدخلته فريدًا."
+         ],
+         "Please Note: Your site won't work in your secondary languages until this is successfully set up or you switch to a different URL option.": [
+            "يرجى ملاحظة: لن يعمل موقعك بلغاتك الثانوية حتى يتم إعداد هذا بنجاح أو التبديل إلى خيار URL مختلف."
+         ],
+         "How would you like to structure your site's URLs?": [
+            "كيف ترغب في تنظيم عناوين URL لموقعك؟"
+         ],
+         "Different languages in directories": [
+            "لغات مختلفة في أدلة"
+         ],
+         "The URL rewrite is not configured in your server.": [
+            "إعادة كتابة عنوان URL غير مكونة في خادمك."
+         ],
+         "your pages": [
+            "صفحاتك"
+         ],
+         "your posts": [
+            "مقالاتك"
+         ],
+         "the Language Switcher settings": [
+            "إعدادات مبدل اللغة"
+         ],
+         "Need help? <a>Using WPML's Plus Icons to Translate Content</a>": [
+            "هل تحتاج إلى مساعدة؟ <a>استخدام أيقونات الزائد في WPML لترجمة المحتوى</a>"
+         ],
+         "To start translating, look for the \"plus\" icons that WPML introduces next to content lists and editors. Click the \"plus\" icon under each language to translate.": [
+            "لبدء الترجمة، ابحث عن أيقونات ”الزائد“ التي يضيفها WPML بجوار قوائم المحتوى والمحررين. انقر فوق أيقونة ”الزائد“ تحت كل لغة للترجمة."
+         ],
+         "Apply settings while proceeding to:": [
+            "تطبيق الإعدادات أثناء الانتقال إلى:"
+         ],
+         "Translate your pages": [
+            "ترجمة صفحاتك"
+         ],
+         "Translate your posts": [
+            "ترجمة مقالاتك"
+         ],
+         "%s will translate your whole site and keep new content translated from now on. You're charged per word, including later changes.": [
+            "سيقوم %s بترجمة موقعك بالكامل وإبقاء المحتوى الجديد مترجمًا من الآن فصاعدًا. تُحسب التكلفة لكل كلمة، بما في ذلك التغييرات اللاحقة."
+         ],
+         "Private Translation Cloud (PTC) will translate your whole site and keep new content translated from now on. You pay once for what's translated — editing it afterward is free.": [
+            "ستقوم سحابة الترجمة الخاصة (PTC) بترجمة موقعك بالكامل والحفاظ على ترجمة المحتوى الجديد من الآن فصاعدًا. تدفع مرة واحدة مقابل ما يتم ترجمته — وتعديله بعد ذلك مجاني."
+         ],
+         "Automatic translation will translate your whole site and keep new content translated from now on.": [
+            "ستقوم الترجمة التلقائية بترجمة موقعك بالكامل وإبقاء المحتوى الجديد مترجمًا من الآن فصاعدًا."
+         ],
+         "the Translation Dashboard": [
+            "لوحة إدارة الترجمة"
+         ],
+         "Apply settings and start site's translation": [
+            "طبق الإعدادات وابدأ ترجمة الموقع"
+         ],
+         "Start translating your site by visiting the <b>Translation Dashboard</b>.": [
+            "ابدأ بترجمة موقعك من خلال زيارة <b>لوحة إدارة الترجمة</b>."
+         ],
+         "Apply settings and go to <b>Translation Dashboard</b>": [
+            "طبق الإعدادات واذهب إلى <b>لوحة إدارة الترجمة</b>"
+         ],
+         "the WooCommerce Multilingual setup": [
+            "إعداد WooCommerce Multilingual"
+         ],
+         "%s will start translating your site now and keep new content translated from now on. Next, you'll set up your multilingual store. Your products start translating once you finish the WooCommerce Multilingual setup.": [
+            "سيبدأ %s بترجمة موقعك الآن وإبقاء المحتوى الجديد مترجمًا من الآن فصاعدًا. التالي، ستقوم بإعداد متجرك متعدد اللغات. ستبدأ ترجمة منتجاتك بمجرد الانتهاء من إعداد WooCommerce Multilingual."
+         ],
+         "Private Translation Cloud (PTC) will start translating your site now and keep new content translated from now on. Next, you'll set up your multilingual store. Your products start translating once you finish the WooCommerce Multilingual setup. You pay once for what's translated. Editing it afterward is free.": [
+            "ستبدأ سحابة الترجمة الخاصة (PTC) بترجمة موقعك الآن والحفاظ على ترجمة المحتوى الجديد من الآن فصاعدًا. بعد ذلك، ستعد متجرك متعدد اللغات. سيبدأ ترجمة منتجاتك بمجرد الانتهاء من إعداد WooCommerce Multilingual. تدفع مرة واحدة مقابل ما يتم ترجمته. وتعديله بعد ذلك مجاني."
+         ],
+         "Automatic translation will start translating your site now and keep new content translated from now on. Next, you'll set up your multilingual store. Your products start translating once you finish the WooCommerce Multilingual setup.": [
+            "ستبدأ الترجمة التلقائية بترجمة موقعك الآن وإبقاء المحتوى الجديد مترجمًا من الآن فصاعدًا. التالي، ستقوم بإعداد متجرك متعدد اللغات. ستبدأ ترجمة منتجاتك بمجرد الانتهاء من إعداد WooCommerce Multilingual."
+         ],
+         "Continue to WooCommerce Multilingual Setup while translation begins": [
+            "الاستمرار في إعداد WooCommerce Multilingual بينما تبدأ الترجمة"
+         ],
+         "Next, you need to set up your multilingual store.": [
+            "بعد ذلك، تحتاج إلى إعداد متجرك متعدد اللغات."
+         ],
+         "Apply settings and continue to WooCommerce Multilingual Setup": [
+            "طبق الإعدادات واستمر في إعداد WooCommerce Multilingual"
+         ],
+         "support forum": [
+            "منتدى الدعم"
+         ],
+         "There was a critical error setting up WPML. Please contact our <LinkToSupportForum /> to resolve it.": [
+            "حدث خطأ فادح أثناء إعداد WPML. يرجى الاتصال بـ <LinkToSupportForum /> لحله."
+         ],
+         "Hide error message": [
+            "إخفاء رسالة الخطأ"
+         ],
+         "Show error message": [
+            "إظهار رسالة الخطأ"
+         ],
+         "Go back": [
+            "العودة"
+         ],
+         "Congratulations, your WPML setup is ready!": [
+            "تهانينا، إعداد WPML الخاص بك جاهز!"
+         ],
+         "Apply your settings to make your site multilingual.": [
+            "طبق إعداداتك لجعل موقعك متعدد اللغات."
+         ],
+         "For language switcher customization and more language options, navigate to <a>Settings → Language Switchers</a>.": [
+            "لتخصيص مبدل اللغة والمزيد من خيارات اللغة، انتقل إلى <a>إعدادات ← مبدلات اللغة</a>."
+         ],
+         "When you're done with the setup, we recommend visiting <s>Settings → Language Switchers</s> for language switcher customization and more language options.": [
+            "عند الانتهاء من الإعداد، نوصي بزيارة <s>إعدادات ← مبدلات اللغة</s> لتخصيص مبدل اللغة والمزيد من خيارات اللغة."
+         ],
+         "Your site's translation has started": [
+            "لقد بدأت ترجمة موقعك"
+         ],
+         "Applying your setup choices": [
+            "جاري تطبيق خيارات الإعداد الخاصة بك"
+         ],
+         "%s is translating your content. There's nothing else you need to do here.": [
+            "يقوم %s بترجمة محتواك. لا يوجد شيء آخر تحتاج للقيام به هنا."
+         ],
+         "PTC is translating your content. There's nothing else you need to do here.": [
+            "تقوم PTC بترجمة محتواك. لا يوجد شيء آخر عليك القيام به هنا."
+         ],
+         "Your content is being translated. There's nothing else you need to do here.": [
+            "تجري ترجمة محتواك. لا يوجد شيء آخر تحتاج للقيام به هنا."
+         ],
+         "We're applying all your setup choices and preparing WPML. This is a one-time process.": [
+            "نحن نطبق جميع خيارات الإعداد الخاصة بك ونجهز WPML. هذه العملية تتم لمرة واحدة فقط."
+         ],
+         "Taking you to %s…": [
+            "جاري نقلك إلى %s…"
+         ],
+         "What are the languages of your site?": [
+            "ما هي لغات موقعك؟"
+         ],
+         "Default language": [
+            "اللغة الافتراضية"
+         ],
+         "What is the current language of your website?": [
+            "ما هي اللغة الحالية لموقعك؟"
+         ],
+         "Translation languages": [
+            "لغات الترجمة"
+         ],
+         "Which languages do you want to translate your site into?": [
+            "ما هي اللغات التي تريد ترجمة موقعك إليها؟"
+         ],
+         "If you cannot find languages that you need in the list,": [
+            "إذا لم تتمكن من العثور على اللغات التي تحتاجها في القائمة،"
+         ],
+         "create a custom language": [
+            "أنشئ لغة مخصصة"
+         ],
+         "Already purchased WPML?": [
+            "هل اشتريت WPML بالفعل؟"
+         ],
+         "Enter your site key from your WPML account to receive automatic updates.": [
+            "أدخل مفتاح موقعك من حساب WPML الخاص بك لتلقي التحديثات التلقائية."
+         ],
+         "Site key": [
+            "مفتاح الموقع"
+         ],
+         "Get a key for this site": [
+            "احصل على مفتاح لهذا الموقع"
+         ],
+         "If you don't have a WPML.org account or a valid subscription, %1$spurchase one%2$s to get automatic updates, full support, and a 30-day money-back guarantee.": [
+            "إذا لم يكن لديك حساب على WPML.org أو اشتراك صالح، %1$sفاشترِ واحدًا%2$s للحصول على تحديثات تلقائية ودعم كامل وضمان استرداد الأموال لمدة 30 يومًا."
+         ],
+         "This site key is too short. A site key has 10 letters and numbers. Copy it again from your WPML account.": [
+            "مفتاح الموقع هذا قصير جدًا. يتكون مفتاح الموقع من 10 أحرف وأرقام. انسخه مرة أخرى من حساب WPML الخاص بك."
+         ],
+         "This site key is too long. A site key has 10 letters and numbers. Copy it again from your WPML account.": [
+            "مفتاح الموقع هذا طويل جدًا. يتكون مفتاح الموقع من 10 أحرف وأرقام. انسخه مرة أخرى من حساب WPML الخاص بك."
+         ],
+         "Error in activating plugin.": [
+            "خطأ في تفعيل الإضافة."
+         ],
+         "Error in installing plugin.": [
+            "خطأ في تثبيت الإضافة."
+         ],
+         "Some of your site will stay in one language": [
+            "ستبقى بعض أجزاء موقعك بلغة واحدة"
+         ],
+         "You are leaving out these components. Here is what you will not be able to translate:": [
+            "أنت تترك هذه المكونات. إليك ما لن تتمكن من ترجمته:"
+         ],
+         "Go back and select them": [
+            "عد واخترها"
+         ],
+         "Your site needs these WPML components": [
+            "يحتاج موقعك إلى مكونات WPML هذه"
+         ],
+         "Based on the theme and plugins running on your site, these WPML components are essential for making your site fully multilingual. Without them, many parts of your site will not translate correctly. They are all included with your WPML purchase.": [
+            "بناءً على القالب والإضافات التي تعمل على موقعك، تعد مكونات WPML هذه ضرورية لجعل موقعك متعدد اللغات بالكامل. بدونها، لن تترجم أجزاء كثيرة من موقعك بشكل صحيح. جميعها مضمنة في عملية شراء WPML الخاصة بك."
+         ],
+         "Skip anyway": [
+            "تخطَّ على أي حال"
+         ],
+         "Install without them": [
+            "تثبيت بدونها"
+         ],
+         "Also send content statistics and your list of plugins and themes, to improve WPML and get maintenance alerts.": [
+            "أرسل أيضًا إحصاءات المحتوى وقائمة الإضافات والقوالب لديك، لتحسين WPML وتلقي تنبيهات الصيانة."
+         ],
+         "Content statistics are counts: how many posts and pages you have, how much text, and how much of it is translated into each language. The content itself is never sent. The list of plugins and themes lets us warn you about known compatibility problems.": [
+            "إحصاءات المحتوى هي أعداد: كم عدد المقالات والصفحات لديك، وكمية النصوص، والقدر المترجم منها إلى كل لغة. لا يتم إرسال المحتوى نفسه مطلقًا. وتتيح لنا قائمة الإضافات والقوالب تحذيرك من مشكلات التوافق المعروفة."
+         ],
+         "What WPML shares with wpml.org": [
+            "ما يشاركه WPML مع wpml.org"
+         ],
+         "WPML sends wpml.org your site's WPML version, setup and translation settings, so that your account, updates and support work.": [
+            "يرسل WPML إلى wpml.org إصدار WPML لموقعك وإعدادات التهيئة والترجمة، لضمان عمل حسابك والتحديثات والدعم."
+         ],
+         "Privacy and data usage policy": [
+            "سياسة الخصوصية واستخدام البيانات"
+         ],
+         "Full details of the info we’re proposing to share": [
+            "التفاصيل الكاملة للمعلومات التي نقترح مشاركتها"
+         ],
+         "How it works": [
+            "كيفية العمل"
+         ],
+         "You select and submit what to translate.": [
+            "أنت تختار وترسل ما تريد ترجمته."
+         ],
+         "Costs": [
+            "التكاليف"
+         ],
+         "Pay per translation job submitted.<br/>Each update or new content batch is a separate charge.": [
+            "ادفع مقابل كل مهمة ترجمة يتم إرسالها.<br/>كل تحديث أو دفعة محتوى جديدة تُحتسب كرسوم منفصلة."
+         ],
+         "Ideal for": [
+            "مثالي لـ"
+         ],
+         "PTC (Private Translation Cloud) is WPML's own AI translation engine. It translates your entire site into every language you selected, in the background. You can edit any translation and exclude post types.": [
+            "PTC (Private Translation Cloud) هو محرك ترجمة AI الخاص بـ WPML. يترجم موقعك بالكامل إلى كل لغة حددتها، في الخلفية. يمكنك تعديل أي ترجمة واستبعاد أنواع المقالات."
+         ],
+         "Pay once for total content translated.<br/><strong>Revisions are free</strong> — only extending content is charged.": [
+            "ادفع مرة واحدة لإجمالي المحتوى المترجم.<br/><strong>المراجعات مجانية</strong> — يتم فرض رسوم فقط على توسيع المحتوى."
+         ],
+         "Included with PTC": [
+            "مضمّن مع PTC"
+         ],
+         "Only with PTC — not with %s": [
+            "فقط مع PTC — ليس مع %s"
+         ],
+         "your current engine": [
+            "محركك الحالي"
+         ],
+         "%s translates your entire site into every language you selected, in the background. You can edit any translation and exclude post types.": [
+            "يترجم %s موقعك بالكامل إلى كل لغة حددتها، في الخلفية. يمكنك تعديل أي ترجمة واستبعاد أنواع المقالات."
+         ],
+         "Charged per word, including changes to content that's already translated.": [
+            "تُحسب التكلفة لكل كلمة، بما في ذلك التغييرات على المحتوى المترجم بالفعل."
+         ],
+         "You choose what to translate, from the Translation Dashboard or with \"+\" next to each page. PTC translates it.": [
+            "أنت تختار ما تريد ترجمته، من لوحة إدارة الترجمة أو باستخدام ”+“ بجوار كل صفحة. وتتولى PTC ترجمته."
+         ],
+         "Partial site translation": [
+            "ترجمة جزئية للموقع"
+         ],
+         "Maximum control": [
+            "أقصى قدر من التحكم"
+         ],
+         "Quality without the work": [
+            "جودة دون عناء"
+         ],
+         "You choose what to translate. You or your translators write each translation in the Advanced Translation Editor.": [
+            "أنت تختار ما تريد ترجمته. وتتولى أنت أو مترجموك كتابة كل ترجمة في محرر الترجمة المتقدم."
+         ],
+         "No words used, unless you start from a machine translation in the editor.": [
+            "لا تُستهلك أي كلمات، إلا إذا بدأت من ترجمة آلية في المحرر."
+         ],
+         "Your own translators": [
+            "مترجموك الخاصون"
+         ],
+         "Texts that need a human touch": [
+            "نصوص تحتاج إلى لمسة بشرية"
+         ],
+         "PTC": [
+            "PTC"
+         ],
+         "PTC translates what you send. You review.": [
+            "تترجم PTC ما ترسله. وأنت تراجع."
+         ],
+         "I translate": [
+            "أترجم بنفسي"
+         ],
+         "You or your translators write it.": [
+            "تتولى أنت أو مترجموك كتابتها."
+         ],
+         "When you start a translation, who translates?": [
+            "عندما تبدأ الترجمة، مَن يترجم؟"
+         ],
+         "Who translates": [
+            "مَن يترجم"
+         ],
+         "Contact our support team for help": [
+            "اتصل بفريق الدعم لدينا للحصول على المساعدة"
+         ],
+         "<LinkToTheDifferentWaysYouCanTranslateYourSite/> with choosing the best mode for your site.": [
+            "<LinkToTheDifferentWaysYouCanTranslateYourSite/> مع اختيار أفضل وضع لموقعك."
+         ],
+         "How would you like to translate your content?": [
+            "كيف ترغب في ترجمة محتواك؟"
+         ],
+         "Translate Everything Automatically": [
+            "ترجم كل شيء تلقائيًا"
+         ],
+         "Translations always in sync": [
+            "الترجمات متزامنة دائمًا"
+         ],
+         "Full-site automatic translation needs AI translation set up.": [
+            "تحتاج الترجمة التلقائية للموقع بالكامل إلى إعداد ترجمة AI."
+         ],
+         "New and updated content translated automatically": [
+            "ترجمة المحتوى الجديد والمحدّث تلقائيًا"
+         ],
+         "Set up AI translation": [
+            "أعدّ ترجمة AI"
+         ],
+         "Sites that publish often": [
+            "المواقع التي تنشر محتوى بشكل متكرر"
+         ],
+         "All your languages at once": [
+            "جميع لغاتك في وقت واحد"
+         ],
+         "Translate Some: You Choose What to Translate": [
+            "ترجم جزءًا من المحتوى: أنت تختار ما تترجمه"
+         ],
+         "Select this option": [
+            "حدد هذا الخيار"
+         ],
+         "WPML uses the Advanced Translation Editor. You can change the editor later in WPML > Settings > Translation editor and method.": [
+            "يستخدم WPML محرر الترجمة المتقدم. يمكنك تغيير المحرر لاحقًا من WPML > إعدادات > محرر الترجمة وطريقتها."
+         ],
+         "Quality guarantee, bad translations refunded": [
+            "ضمان الجودة، واسترداد الأموال مقابل الترجمات السيئة"
+         ],
+         "Can't decide?": [
+            "ألا تستطيع اتخاذ القرار؟"
+         ],
+         "Pay once — revisions are free": [
+            "ادفع مرة واحدة — التعديلات مجانية"
+         ],
+         "Known upfront costs": [
+            "تكاليف مسبقة معروفة"
+         ],
+         "Publish-ready results, no review needed": [
+            "نتائج جاهزة للنشر، لا حاجة للمراجعة"
+         ],
+         "Marketing optimization based on your site and audience": [
+            "تحسين التسويق استنادًا إلى موقعك وجمهورك"
+         ],
+         "Calculate Translation Costs": [
+            "حساب تكاليف الترجمة"
+         ],
+         "Review your site content and estimate the translation cost based on what you choose to translate.": [
+            "راجع محتوى موقعك وقم بتقدير تكلفة الترجمة بناءً على ما تختاره لترجمته."
+         ],
+         "Connecting to Automatic Translation…": [
+            "جاري الاتصال بالترجمة التلقائية..."
+         ],
+         "Before translating everything": [
+            "قبل ترجمة كل شيء"
+         ],
+         "You can continue without them. Nothing here stops the setup.": [
+            "يمكنك المتابعة بدونها. لا يوجد شيء هنا يمنع الإعداد."
+         ],
+         "Translation Contributors": [
+            "مساهمو الترجمة"
+         ],
+         "Users of this site": [
+            "مستخدمو هذا الموقع"
+         ],
+         "You will choose or create new users of this WordPress site as the translators. You can also choose yourself. This allows you to set up a team of translators working in different language pairs.": [
+            "ستختار مستخدمين حاليين لموقع WordPress هذا أو تنشئ مستخدمين جددًا ليكونوا مترجمين. يمكنك أيضًا اختيار نفسك. يتيح لك هذا إعداد فريق من المترجمين يعملون في أزواج لغات مختلفة."
+         ],
+         "A professional translation service": [
+            "خدمة ترجمة احترافية"
+         ],
+         "You have preselected %s to translate your content. Finish setting it up by entering the API token they provided to you.": [
+            "لقد اخترت مسبقًا %s لترجمة محتواك. أكمل إعدادها عن طريق إدخال رمز API الذي قدموه لك."
+         ],
+         "WPML offers tight integration with over 70 translation services. You will choose the translation service that you prefer and enjoy a streamlined process for sending jobs and receiving completed translations.": [
+            "يوفر WPML تكاملاً وثيقًا مع أكثر من 70 خدمة ترجمة. ستختار خدمة الترجمة التي تفضلها وتستمتع بعملية مبسطة لإرسال الوظائف واستلام الترجمات المكتملة."
+         ],
+         "Human Translation": [
+            "ترجمة بشرية"
+         ],
+         "Besides the AI translation, you can translate yourself, add your own team of translators and use professional translation services.": [
+            "إلى جانب ترجمة AI، يمكنك الترجمة بنفسك، وإضافة فريق المترجمين الخاص بك واستخدام خدمات ترجمة احترافية."
+         ],
+         "I'd like to set up human translation by:": [
+            "أود إعداد الترجمة البشرية بواسطة:"
+         ],
+         "Only myself": [
+            "أنا فقط"
+         ],
+         "You will be the sole translator for this site.": [
+            "ستكون المترجم الوحيد لهذا الموقع."
+         ],
+         "A Translation Manager who will setup the translators for my site": [
+            "مدير ترجمة سيقوم بإعداد المترجمين لموقعي"
+         ],
+         "You will choose a user of this site and delegate the setup of translators to him/her. Choose this option when you are building a website for a client, who will set up translator users or choose a translation service.": [
+            "ستختار مستخدمًا لهذا الموقع وتفوض إليه مهمة إعداد المترجمين. اختر هذا الخيار عندما تقوم ببناء موقع ويب لعميل، وهو من سيقوم بإعداد المستخدمين المترجمين أو اختيار خدمة ترجمة."
+         ],
+         "Error: %s": [
+            "خطأ: %s"
+         ],
+         "Authenticate": [
+            "مصادقة"
+         ],
+         "To send content and receive translations from <service_name />, enter the credentials you received from them.": [
+            "لإرسال المحتوى واستلام الترجمات من <service_name />، أدخل بيانات الاعتماد التي حصلت عليها منهم."
+         ],
+         "Need credentials? Contact <link_to_service />": [
+            "هل تحتاج إلى بيانات اعتماد؟ اتصل بـ <link_to_service />"
+         ],
+         "Success! You can start sending content to %s for translation after you finish the setup wizard.": [
+            "تم بنجاح! يمكنك البدء في إرسال المحتوى إلى %s للترجمة بعد الانتهاء من معالج الإعداد."
+         ],
+         "Choose a different one": [
+            "اختر واحدة أخرى"
+         ],
+         "The credentials are invalid. Please, try again.": [
+            "بيانات الاعتماد غير صالحة. يرجى المحاولة مرة أخرى."
+         ],
+         "Choose a Translation Service": [
+            "اختر خدمة ترجمة"
+         ],
+         "Loading": [
+            "جاري التحميل"
+         ],
+         "A new language could not be added correctly": [
+            "تعذر إضافة لغة جديدة بشكل صحيح"
+         ],
+         "The language could not be added.": [
+            "تعذرت إضافة اللغة."
+         ],
+         "WPML no longer offers this language. You can still add it as a custom language with the same code: use “create a custom language” under the language lists.": [
+            "لم يعد WPML يوفر هذه اللغة. لا يزال بإمكانك إضافتها كلغة مخصصة بنفس الرمز: استخدم ”إنشاء لغة مخصصة“ أسفل قوائم اللغات."
+         ],
+         "%1$s (%2$s)": [
+            "%1$s (%2$s)"
+         ],
+         "This site has content from before in this language. Add the language from WPML → Languages, which asks whether to bring that content back or start fresh.": [
+            "يحتوي هذا الموقع على محتوى سابق بهذه اللغة. أضف اللغة من WPML ← اللغات، حيث يسألك عما إذا كنت تريد استعادة ذلك المحتوى أو البدء من جديد."
+         ],
+         "Enter a language code.": [
+            "أدخل رمز اللغة."
+         ],
+         "The language code can only contain letters, numbers, hyphens and underscores.": [
+            "يمكن أن يحتوي رمز اللغة فقط على أحرف وأرقام وشرطات وشرطات سفلية."
+         ],
+         "The language code is too long.": [
+            "رمز اللغة طويل جدًا."
+         ],
+         "The locale is not in a valid format, for example en_US.": [
+            "الإعداد المحلي ليس بتنسيق صالح، على سبيل المثال en_US."
+         ],
+         "Choose a language from the list.": [
+            "اختر لغة من القائمة."
+         ],
+         "This language needs a country. Choose one and try again.": [
+            "تتطلب هذه اللغة بلدًا. اختر بلدًا ثم أعد المحاولة."
+         ],
+         "This language is not offered for that country. Choose another country.": [
+            "هذه اللغة غير متوفرة لهذا البلد. اختر بلدًا آخر."
+         ],
+         "This language is no longer offered for that country. Choose another country.": [
+            "لم تعد هذه اللغة متوفرة لهذا البلد. اختر بلدًا آخر."
+         ],
+         "This language is already on the site.": [
+            "هذه اللغة موجودة بالفعل في الموقع."
+         ],
+         "Another language already uses this language code. Choose a different code.": [
+            "تستخدم لغة أخرى بالفعل رمز اللغة هذا. اختر رمزًا مختلفًا."
+         ],
+         "Another language on the site already has this language and country. Choose a different country.": [
+            "توجد لغة أخرى في الموقع تتضمن بالفعل هذه اللغة وهذا البلد. اختر بلدًا مختلفًا."
+         ],
+         "A custom language on this site already uses this code. Add it again as a custom language with the same code.": [
+            "تستخدم لغة مخصصة في هذا الموقع هذا الرمز بالفعل. أضفها مجددًا كلغة مخصصة بالرمز نفسه."
+         ],
+         "The language could not be saved. Please try again.": [
+            "تعذر حفظ اللغة. يُرجى المحاولة مرة أخرى."
+         ],
+         "Your products, product categories and checkout pages stay in one language, and you cannot sell in other currencies.": [
+            "ستبقى منتجاتك وفئات المنتجات وصفحات إتمام الطلب بلغة واحدة، ولا يمكنك البيع بعملات أخرى."
+         ],
+         "The content you enter in custom fields stays in one language.": [
+            "المحتوى الذي تدخله في الحقول المخصصة يبقى بلغة واحدة."
+         ],
+         "Texts that are not in posts or pages stay in one language. This includes your menus, widgets, and the texts that come from your theme and plugins.": [
+            "النصوص التي ليست في المقالات أو الصفحات تبقى بلغة واحدة. يتضمن ذلك القوائم والودجت والنصوص التي تأتي من القالب والإضافات الخاصة بك."
+         ],
+         "You cannot use different images and other media in each language.": [
+            "لا يمكنك استخدام صور ووسائط أخرى مختلفة في كل لغة."
+         ],
+         "Your site cannot run in more than one language. WPML needs this component.": [
+            "لا يمكن لموقعك أن يعمل بأكثر من لغة واحدة. يحتاج WPML إلى هذا المكون."
+         ],
+         "Some of your site content stays in one language without this component.": [
+            "يبقى بعض محتوى موقعك بلغة واحدة بدون هذا المكون."
+         ],
+         "Languages": [
+            "اللغات"
+         ],
+         "URL Format": [
+            "تنسيق URL"
+         ],
+         "Register WPML": [
+            "تسجيل WPML"
+         ],
+         "AI Translation": [
+            "ترجمة AI"
+         ],
+         "Skip the AI translation setup": [
+            "تخطي إعداد ترجمة AI"
+         ],
+         "Translation Mode": [
+            "وضع الترجمة"
+         ],
+         "Back to Translation Mode": [
+            "العودة إلى وضع الترجمة"
+         ],
+         "Support": [
+            "الدعم"
+         ],
+         "Plugins": [
+            "الإضافات"
+         ],
+         "Finished": [
+            "الانتهاء"
+         ],
+         "Back": [
+            "السابق"
+         ],
+         "Continue": [
+            "متابعة"
+         ],
+         "Skip": [
+            "تخطي"
+         ],
+         "Install and activate": [
+            "تثبيت وتفعيل"
+         ],
+         "Finish": [
+            "إنهاء"
+         ],
+         "WPML could not save your progress because the wizard state on the server is out of sync. Please reload this page and repeat the last step.": [
+            "تعذر على WPML حفظ تقدمك لأن حالة المعالج على الخادم غير متزامنة. يرجى إعادة تحميل هذه الصفحة وتكرار الخطوة الأخيرة."
+         ],
+         "Search translation services": [
+            "البحث عن خدمات الترجمة"
+         ],
+         "Search": [
+            "بحث"
+         ],
+         "Settings": [
+            "إعدادات"
+         ],
+         "It’s not currently possible to connect a translation service when WPML is set to translate your site’s content automatically. To use a translation service, please change your translation mode on the <LinkToSettingsPage /> page.": [
+            "لا يمكن حاليًا ربط خدمة ترجمة عندما يكون WPML مضبوطًا على ترجمة محتوى موقعك تلقائيًا. لاستخدام خدمة ترجمة، يرجى تغيير وضع الترجمة في صفحة <LinkToSettingsPage />."
+         ],
+         "Sort descending": [
+            "فرز تنازلي"
+         ],
+         "Sort ascending": [
+            "فرز تصاعدي"
+         ],
+         "Cancel sorting": [
+            "إلغاء الفرز"
+         ],
+         "Documentation": [
+            "التوثيق"
+         ],
+         "Activate": [
+            "تفعيل"
+         ],
+         "Description": [
+            "الوصف"
+         ],
+         "Ranking": [
+            "التصنيف"
+         ],
+         "language URL directory and language name\u0004%1$s (%2$s)": [
+            "%1$s (%2$s)"
+         ]
+      }
+   }
+}

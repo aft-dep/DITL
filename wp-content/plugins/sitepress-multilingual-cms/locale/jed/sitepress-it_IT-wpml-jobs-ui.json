@@ -1,0 +1,595 @@
+{
+   "domain": "messages",
+   "locale_data": {
+      "messages": {
+         "": {
+            "domain": "messages",
+            "plural_forms": "nplurals=2; plural=(n != 1);",
+            "lang": "it_IT"
+         },
+         "%1$s and %2$s": [
+            "%1$s e %2$s"
+         ],
+         "Start batch sync": [
+            "Avvia sincronizzazione lotto"
+         ],
+         "Cancel job": [
+            "Annulla lavoro"
+         ],
+         "Continue reviewing": [
+            "Continua la revisione"
+         ],
+         "Start downloading XLIFF file": [
+            "Avvia il download del file XLIFF"
+         ],
+         "Edit": [
+            "Modifica"
+         ],
+         "Get translation": [
+            "Ottieni traduzione"
+         ],
+         "Edit Translation": [
+            "Modifica traduzione"
+         ],
+         "Continue Translating": [
+            "Continua a tradurre"
+         ],
+         "Resign": [
+            "Rinuncia"
+         ],
+         "Review": [
+            "Revisiona"
+         ],
+         "Translate": [
+            "Traduci"
+         ],
+         "Take and Translate": [
+            "Prendi e traduci"
+         ],
+         "This job was created by Translate Everything and cannot be cancelled on its own. To stop it, turn off Translate Everything from the Translation Dashboard.": [
+            "Questo lavoro è stato creato da Traduci tutto e non può essere cancellato singolarmente. Per interromperlo, disattiva Traduci tutto dalla Dashboard di traduzione."
+         ],
+         "View": [
+            "Visualizza"
+         ],
+         "Never mind. I want to review these translations.": [
+            "Non importa. Voglio revisionare queste traduzioni."
+         ],
+         "Cancel": [
+            "Annulla"
+         ],
+         "This will remove the selected jobs from the Translations Queue without publishing them. What would you like to do with the translations?": [
+            "Questo rimuoverà i lavori selezionati dalla coda di traduzione senza pubblicarli. Cosa vorresti fare con le traduzioni?"
+         ],
+         "Cancel Translation Review": [
+            "Annulla revisione traduzione"
+         ],
+         "Delete Translations": [
+            "Elimina traduzioni"
+         ],
+         "Keep Translations as Draft": [
+            "Mantieni le traduzioni come bozza"
+         ],
+         "Bulk actions": [
+            "Azioni di gruppo"
+         ],
+         "Apply": [
+            "Applica"
+         ],
+         "Actions applied to multiple translation jobs can take a few seconds. Please do not leave the page.": [
+            "Le azioni applicate a più lavori di traduzione possono richiedere alcuni secondi. Si prega di non lasciare la pagina."
+         ],
+         "Actions applied to multiple translation jobs can take a few minutes. Please do not leave the page.": [
+            "Le azioni applicate a più lavori di traduzione possono richiedere alcuni minuti. Si prega di non lasciare la pagina."
+         ],
+         "Select translator": [
+            "Seleziona traduttore"
+         ],
+         "Assign": [
+            "Assegna"
+         ],
+         "Cancelled": [
+            "Annullato"
+         ],
+         "Published — Pending review": [
+            "Pubblicato — In attesa di revisione"
+         ],
+         "Needs translation": [
+            "Necessita di traduzione"
+         ],
+         "Review in progress": [
+            "Revisione in corso"
+         ],
+         "Waiting for your Pay-As-You-Go payment": [
+            "In attesa del tuo pagamento a consumo"
+         ],
+         "Translation ready to download": [
+            "Traduzione pronta da scaricare"
+         ],
+         "Waiting for payment": [
+            "In attesa di pagamento"
+         ],
+         "Waiting for words": [
+            "In attesa di parole"
+         ],
+         "Completed": [
+            "Completato"
+         ],
+         "Insufficient funds": [
+            "Fondi insufficienti"
+         ],
+         "Sending": [
+            "Invio in corso"
+         ],
+         "Automatic translation is off, so this job is not retried. Resend it, or switch Translate Everything on.": [
+            "La traduzione automatica è disattivata, quindi questo lavoro non verrà ritentato. Invialo di nuovo o attiva Traduci tutto."
+         ],
+         "Waiting for you": [
+            "In attesa di una tua azione"
+         ],
+         "Failed - needs attention": [
+            "Non riuscito - richiede attenzione"
+         ],
+         "You can also resend the content or open the job in the Translation Queue.": [
+            "Puoi anche inviare nuovamente il contenuto o aprire il lavoro nella Coda di traduzione."
+         ],
+         "If it keeps failing for about a day, the job is marked as needing your attention.": [
+            "Se continua a non riuscire per circa un giorno, il lavoro verrà contrassegnato come richiedente attenzione."
+         ],
+         "In progress": [
+            "In corso"
+         ],
+         "Automatic translation failed repeatedly and WPML stopped retrying. Resend or discard the job from the Translation Dashboard, or cancel it here.": [
+            "La traduzione automatica non è riuscita ripetutamente e WPML ha smesso di riprovare. Invia di nuovo o scarta il lavoro dalla Dashboard di traduzione, oppure annullalo qui."
+         ],
+         "Needs update": [
+            "Necessita di un aggiornamento"
+         ],
+         "Scheduled — Pending review": [
+            "Pianificato — In attesa di revisione"
+         ],
+         "Private — Pending review": [
+            "Privato — In attesa di revisione"
+         ],
+         "Draft — Pending review": [
+            "Bozza — In attesa di revisione"
+         ],
+         "Published — Review in progress": [
+            "Pubblicato — Revisione in corso"
+         ],
+         "Scheduled — Review in progress": [
+            "Pianificato — Revisione in corso"
+         ],
+         "Private — Review in progress": [
+            "Privato — Revisione in corso"
+         ],
+         "Draft — Review in progress": [
+            "Bozza — Revisione in corso"
+         ],
+         "WPML could not reach our translation system.": [
+            "WPML non è riuscito a raggiungere il nostro sistema di traduzione."
+         ],
+         "Our translation system did not accept this job.": [
+            "Il nostro sistema di traduzione non ha accettato questo lavoro."
+         ],
+         "WPML could not calculate the word count for this job.": [
+            "WPML non è riuscito a calcolare il conteggio parole per questo lavoro."
+         ],
+         "WPML could not read the price of automatic translation for this job.": [
+            "WPML non è riuscito a leggere il prezzo della traduzione automatica per questo lavoro."
+         ],
+         "WPML could not prepare this job for automatic translation.": [
+            "WPML non è riuscito a preparare questo lavoro per la traduzione automatica."
+         ],
+         "Sending this job to automatic translation failed.": [
+            "L'invio di questo lavoro alla traduzione automatica non è riuscito."
+         ],
+         "WPML tries again within a minute.": [
+            "WPML riproverà entro un minuto."
+         ],
+         "WPML tries again in about %d minutes.": [
+            "WPML riproverà tra circa %d minuti."
+         ],
+         "WPML tries again in about %d hours.": [
+            "WPML riproverà tra circa %d ore."
+         ],
+         "%s terms are published immediately because they don't support draft mode.": [
+            "I termini di %s vengono pubblicati immediatamente perché non supportano la modalità bozza."
+         ],
+         "%s are immediately published because they don't support draft mode.": [
+            "%s vengono pubblicati immediatamente perché non supportano la modalità bozza."
+         ],
+         "(no title)": [
+            "(nessun titolo)"
+         ],
+         "%1$s (ID %2$d)": [
+            "%1$s (ID %2$d)"
+         ],
+         "View original": [
+            "Visualizza originale"
+         ],
+         "Automatic translation": [
+            "Traduzione automatica"
+         ],
+         "TP ID: %d": [
+            "ID TP: %d"
+         ],
+         "Reset": [
+            "Reimposta"
+         ],
+         "Filter": [
+            "Filtra"
+         ],
+         "Reference ID (%s)": [
+            "ID di riferimento (%s)"
+         ],
+         "Job ID (%s)": [
+            "ID lavoro (%s)"
+         ],
+         "Title (%s)": [
+            "Titolo (%s)"
+         ],
+         "Type (%s)": [
+            "Tipo (%s)"
+         ],
+         "Language (%s)": [
+            "Lingua (%s)"
+         ],
+         "Batch name (%s)": [
+            "Nome del lotto (%s)"
+         ],
+         "Status (%s)": [
+            "Stato (%s)"
+         ],
+         "Translated by (%s)": [
+            "Tradotto da (%s)"
+         ],
+         "Sent date (%s)": [
+            "Data di invio (%s)"
+         ],
+         "Deadline (%s)": [
+            "Scadenza (%s)"
+         ],
+         "Clear all filters": [
+            "Cancella tutti i filtri"
+         ],
+         "Any Translation Service": [
+            "Qualsiasi servizio di traduzione"
+         ],
+         "Any WordPress Translator": [
+            "Qualsiasi traduttore WordPress"
+         ],
+         "From": [
+            "Da"
+         ],
+         "To": [
+            "A"
+         ],
+         "Anyone": [
+            "Chiunque"
+         ],
+         "Include jobs from translation services": [
+            "Includi i lavori dei servizi di traduzione"
+         ],
+         "All types": [
+            "Tutti i tipi"
+         ],
+         "Select visible columns": [
+            "Seleziona le colonne visibili"
+         ],
+         "No Data": [
+            "Nessun dato"
+         ],
+         "Sort descending": [
+            "Ordina in modo decrescente"
+         ],
+         "Sort ascending": [
+            "Ordina in modo crescente"
+         ],
+         "Cancel sorting": [
+            "Annulla ordinamento"
+         ],
+         "The bulk action is running...": [
+            "L'azione di gruppo è in corso..."
+         ],
+         "Export all jobs to XLIFF 1.0": [
+            "Esporta tutti i lavori in XLIFF 1.0"
+         ],
+         "Export all filtered jobs to XLIFF 1.0": [
+            "Esporta tutti i lavori filtrati in XLIFF 1.0"
+         ],
+         "Export all jobs to XLIFF 1.1": [
+            "Esporta tutti i lavori in XLIFF 1.1"
+         ],
+         "Export all filtered jobs to XLIFF 1.1": [
+            "Esporta tutti i lavori filtrati in XLIFF 1.1"
+         ],
+         "Export all jobs to XLIFF 1.2": [
+            "Esporta tutti i lavori in XLIFF 1.2"
+         ],
+         "Export all filtered jobs to XLIFF 1.2": [
+            "Esporta tutti i lavori filtrati in XLIFF 1.2"
+         ],
+         "Export": [
+            "Esporta"
+         ],
+         "Select File": [
+            "Seleziona file"
+         ],
+         ".xliff .zip": [
+            ".xliff .zip"
+         ],
+         "Importing": [
+            "Importazione in corso"
+         ],
+         "Import": [
+            "Importa"
+         ],
+         "Import / Export XLIFF": [
+            "Importa / esporta XLIFF"
+         ],
+         "Actions": [
+            "Azioni"
+         ],
+         "Batch name": [
+            "Nome del lotto"
+         ],
+         "Filter by %s": [
+            "Filtra per %s"
+         ],
+         "WPML's id for this translation. It stays the same when the job is sent again.": [
+            "ID di riferimento di WPML per questa traduzione. Rimane lo stesso quando il lavoro viene inviato di nuovo."
+         ],
+         "The number in exported XLIFF file names. It changes when the job is sent again.": [
+            "Il numero nei nomi dei file XLIFF esportati. Cambia quando il lavoro viene inviato di nuovo."
+         ],
+         "Title": [
+            "Titolo"
+         ],
+         "Approve translation reviews": [
+            "Approva le revisioni delle traduzioni"
+         ],
+         "Cancel jobs": [
+            "Annulla lavori"
+         ],
+         "Cancel translation reviews": [
+            "Annulla le revisioni delle traduzioni"
+         ],
+         "Export to XLIFF %s": [
+            "Esporta in XLIFF %s"
+         ],
+         "Get translations": [
+            "Ottieni traduzioni"
+         ],
+         "This action does not apply to any of the selected translation jobs": [
+            "Questa azione non si applica a nessuno dei lavori di traduzione selezionati"
+         ],
+         "%d translation is still in progress. You will not be charged for it.": [
+            "%d traduzione è ancora in corso. Non ti verrà addebitata.",
+            "%d traduzioni sono ancora in corso. Non ti verranno addebitate."
+         ],
+         "usage ledger": [
+            "registro di utilizzo"
+         ],
+         "Cancelled. %1$d translation was in progress; its %2$s words are back on your account. Details:": [
+            "Annullato. %1$d traduzione era in corso; le sue %2$s parole sono di nuovo sul tuo account. Dettagli:",
+            "Annullato. %1$d traduzioni erano in corso; le loro %2$s parole sono di nuovo sul tuo account. Dettagli:"
+         ],
+         "Cancelled. We asked to return the words for %d translation in progress; the usage ledger shows it once confirmed.": [
+            "Annullato. Abbiamo chiesto di restituire le parole per %d traduzione in corso; il registro di utilizzo le mostrerà una volta confermate.",
+            "Annullato. Abbiamo chiesto di restituire le parole per %d traduzioni in corso; il registro di utilizzo le mostrerà una volta confermate."
+         ],
+         "Translations have been downloaded": [
+            "Le traduzioni sono state scaricate"
+         ],
+         "Translation has been downloaded": [
+            "La traduzione è stata scaricata"
+         ],
+         "Translations could not be downloaded": [
+            "Impossibile scaricare le traduzioni"
+         ],
+         "Translation could not be downloaded": [
+            "Impossibile scaricare la traduzione"
+         ],
+         "paused after repeated failures, will be retried automatically — %s": [
+            "in pausa dopo ripetuti fallimenti, verrà riprovato automaticamente — %s"
+         ],
+         "%d translation could not be downloaded": [
+            "Impossibile scaricare %d traduzione",
+            "Impossibile scaricare %d traduzioni"
+         ],
+         "%d translation has been downloaded": [
+            "%d traduzione è stata scaricata",
+            "%d traduzioni sono state scaricate"
+         ],
+         "No valid jobs selected to approve translations reviews!": [
+            "Nessun lavoro valido selezionato per approvare le revisioni delle traduzioni!"
+         ],
+         "%1$s (%2$s)": [
+            "%1$s (%2$s)"
+         ],
+         "%s was not approved because it is still open for editing.": [
+            "%s non è stata approvata perché è ancora aperta per la modifica.",
+            "%s non sono state approvate perché sono ancora aperte per la modifica."
+         ],
+         "Approving it now would publish the translation without the edits.": [
+            "Approvandola ora, la traduzione verrebbe pubblicata senza le modifiche.",
+            "Approvandole ora, le traduzioni verrebbero pubblicate senza le modifiche."
+         ],
+         "Click Continue reviewing, finish the edits and click Complete in the editor.": [
+            "Fai clic su Continua la revisione, completa le modifiche e fai clic su Completa nell'editor."
+         ],
+         "Then approve the translation here.": [
+            "Quindi approva la traduzione qui.",
+            "Quindi approva le traduzioni qui."
+         ],
+         "If the editor does not open, send the content to translation again from the Translation Dashboard.": [
+            "Se l'editor non si apre, invia di nuovo il contenuto alla traduzione dalla Dashboard di traduzione."
+         ],
+         "Approving translations reviews failed!": [
+            "Approvazione delle revisioni delle traduzioni fallita!"
+         ],
+         "Failed approving translations for the following posts: ": [
+            "Approvazione delle traduzioni fallita per i seguenti articoli: "
+         ],
+         "Translations reviews approved successfully!": [
+            "Revisioni delle traduzioni approvate con successo!"
+         ],
+         "The translator has been assigned to the job": [
+            "Il traduttore è stato assegnato al lavoro"
+         ],
+         "The translator could not be assigned to the job": [
+            "Impossibile assegnare il traduttore al lavoro"
+         ],
+         "The jobs have been cancelled": [
+            "I lavori sono stati annullati"
+         ],
+         "The job has been cancelled": [
+            "Il lavoro è stato annullato"
+         ],
+         "The jobs could not be cancelled": [
+            "Impossibile annullare i lavori"
+         ],
+         "The job could not be cancelled": [
+            "Impossibile annullare il lavoro"
+         ],
+         "Translation reviews have been canceled": [
+            "Le revisioni delle traduzioni sono state annullate"
+         ],
+         "Translation review has been canceled": [
+            "La revisione della traduzione è stata annullata"
+         ],
+         "Translation reviews could not be canceled": [
+            "Impossibile annullare le revisioni delle traduzioni"
+         ],
+         "Translation review could not be canceled": [
+            "Impossibile annullare la revisione della traduzione"
+         ],
+         "Translated by": [
+            "Tradotto da"
+         ],
+         "Sent on": [
+            "Inviato il"
+         ],
+         "Deadline": [
+            "Scadenza"
+         ],
+         "Status": [
+            "Stato"
+         ],
+         "Pending review": [
+            "In attesa di revisione"
+         ],
+         "Reference ID": [
+            "ID di riferimento"
+         ],
+         "Job ID": [
+            "ID lavoro"
+         ],
+         "Type": [
+            "Tipo"
+         ],
+         "Languages": [
+            "Lingue"
+         ],
+         "Download XLIFF file couldn't be finished": [
+            "Impossibile completare lo scaricamento del file XLIFF"
+         ],
+         "Could not load jobs for export": [
+            "Impossibile caricare i lavori per l'esportazione"
+         ],
+         "The export to XLIFF failed": [
+            "L'esportazione in XLIFF è fallita"
+         ],
+         "Imported %d jobs": [
+            "Importati %d lavori"
+         ],
+         "Imported one job": [
+            "Importato un lavoro"
+         ],
+         "Could not import any job": [
+            "Impossibile importare alcun lavoro"
+         ],
+         "Import failed!": [
+            "Importazione fallita!"
+         ],
+         "Loading translations queue": [
+            "Caricamento della coda di traduzione"
+         ],
+         "Loading translation jobs": [
+            "Caricamento dei lavori di traduzione"
+         ],
+         "Jobs could not be loaded": [
+            "Impossibile caricare i lavori"
+         ],
+         "This translator cannot translate this language pair.": [
+            "Questo traduttore non può tradurre questa coppia di lingue."
+         ],
+         "This translator is no longer available. Reload the page and choose a translator again.": [
+            "Questo traduttore non è più disponibile. Ricarica la pagina e scegli di nuovo un traduttore."
+         ],
+         "Specify some jobs to resign": [
+            "Specifica alcuni lavori a cui rinunciare"
+         ],
+         "We could not resign jobs: %s": [
+            "Impossibile rinunciare ai lavori: %s"
+         ],
+         "Resigned from jobs": [
+            "Rinunciato ai lavori"
+         ],
+         "Resigned from job": [
+            "Rinunciato al lavoro"
+         ],
+         "Failed to resign from jobs": [
+            "Impossibile rinunciare ai lavori"
+         ],
+         "Synchronization with the Professional Translation service has failed": [
+            "La sincronizzazione con il servizio di traduzione professionale è fallita"
+         ],
+         "%d batches are still being processed by the translation service. Check again in a few minutes.": [
+            "%d lotti sono ancora in fase di elaborazione dal servizio di traduzione. Controlla di nuovo tra pochi minuti."
+         ],
+         "Batch sync finished successfully!": [
+            "Sincronizzazione del lotto terminata con successo!"
+         ],
+         "Batch sync couldn't be finished": [
+            "Impossibile completare la sincronizzazione del lotto"
+         ],
+         "More details": [
+            "Maggiori dettagli"
+         ],
+         "%s job was left out of the export.": [
+            "%s lavoro è stato escluso dall'esportazione.",
+            "%s lavori sono stati esclusi dall'esportazione."
+         ],
+         "%s job could not be exported. No file was downloaded.": [
+            "Impossibile esportare %s lavoro. Nessun file è stato scaricato.",
+            "Impossibile esportare %s lavori. Nessun file è stato scaricato."
+         ],
+         "This job was saved while this server had the PHP zlib extension, so its text is stored compressed. PHP on this server has no zlib now, so WPML cannot read it. Ask your hosting provider to enable the PHP zlib extension, then export it again.": [
+            "Questo lavoro è stato salvato quando il server disponeva dell'estensione PHP zlib, pertanto il suo testo è memorizzato in formato compresso. Al momento PHP su questo server non ha zlib, quindi WPML non può leggerlo. Chiedi al tuo provider di hosting di abilitare l'estensione PHP zlib, poi esportalo di nuovo.",
+            "Questi lavori sono stati salvati quando il server disponeva dell'estensione PHP zlib, pertanto il loro testo è memorizzato in formato compresso. Al momento PHP su questo server non ha zlib, quindi WPML non può leggerli. Chiedi al tuo provider di hosting di abilitare l'estensione PHP zlib, poi esportali di nuovo."
+         ],
+         "This job could not be exported.": [
+            "Impossibile esportare questo lavoro.",
+            "Impossibile esportare questi lavori."
+         ],
+         "%1$s (job %2$s)": [
+            "%1$s (lavoro %2$s)"
+         ],
+         "Job %s": [
+            "Lavoro %s"
+         ],
+         "and %s more job": [
+            "e un altro %s lavoro",
+            "e altri %s lavori"
+         ],
+         "Our translation system did not accept this request (it answered %d). Wait a minute and try again, and contact WPML support if it keeps happening.": [
+            "Il nostro sistema di traduzione non ha accettato questa richiesta (ha risposto %d). Attendi un minuto e riprova; contatta il supporto di WPML se il problema persiste."
+         ],
+         "The site stopped answering before this translation was confirmed. If it was not saved, the next download takes it again.": [
+            "Il sito ha smesso di rispondere prima della conferma di questa traduzione. Se non è stata salvata, il download successivo la scaricherà nuovamente."
+         ]
+      }
+   }
+}

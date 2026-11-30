@@ -1,0 +1,1078 @@
+{
+   "domain": "messages",
+   "locale_data": {
+      "messages": {
+         "": {
+            "domain": "messages",
+            "plural_forms": "nplurals=2; plural=(n != 1);",
+            "lang": "sv_SE"
+         },
+         "Connecting this subsite to the main site's account…": [
+            "Ansluter denna underwebbplats till huvudwebbplatsens konto…"
+         ],
+         "Retry now": [
+            "Försök igen nu"
+         ],
+         "Use a separate account for this subsite": [
+            "Använd ett separat konto för denna underwebbplats"
+         ],
+         "Select %s": [
+            "Välj %s"
+         ],
+         "From:": [
+            "Från:"
+         ],
+         "--Choose language--": [
+            "--Välj språk--"
+         ],
+         "to:": [
+            "till:"
+         ],
+         "Set language pair(s) for Translator %s:": [
+            "Ställ in språkpar för översättare %s:"
+         ],
+         "+ Add more language pairs for this translator": [
+            "+ Lägg till fler språkpar för den här översättaren"
+         ],
+         "First Name": [
+            "Förnamn"
+         ],
+         "Last Name": [
+            "Efternamn"
+         ],
+         "Role": [
+            "Roll"
+         ],
+         "(required)": [
+            "(obligatoriskt)"
+         ],
+         "Select a role for the user": [
+            "Välj en roll för användaren"
+         ],
+         "Make sure that you have provided a correct email address e.g. name@domain.com": [
+            "Se till att du har angett en korrekt e-postadress, t.ex. name@domain.com"
+         ],
+         "This field is required": [
+            "Detta fält är obligatoriskt"
+         ],
+         "A translator can be any WordPress role.": [
+            "En översättare kan ha vilken WordPress-roll som helst."
+         ],
+         "Username": [
+            "Användarnamn"
+         ],
+         "Email": [
+            "E-post"
+         ],
+         "Search by name, username or email": [
+            "Sök efter namn, användarnamn eller e-post"
+         ],
+         "Your site has a large number of users, please enter the exact username or email address.": [
+            "Din webbplats har ett stort antal användare, vänligen ange exakt användarnamn eller e-postadress."
+         ],
+         "Cancel": [
+            "Avbryt"
+         ],
+         "Add Translation Manager": [
+            "Lägg till översättningshanterare"
+         ],
+         "user": [
+            "användare"
+         ],
+         "Editor": [
+            "Redaktör"
+         ],
+         "Select an existing user and set them as Translation Manager": [
+            "Välj en befintlig användare och ange dem som översättningshanterare"
+         ],
+         "Create a new user and set them as Translation Manager": [
+            "Skapa en ny användare och ange dem som översättningshanterare"
+         ],
+         "Add a Translation Manager": [
+            "Lägg till en översättningshanterare"
+         ],
+         "Select an existing user and set as Translator": [
+            "Välj en befintlig användare och ange som översättare"
+         ],
+         "Create a new user and set as Translator": [
+            "Skapa en ny användare och ange som översättare"
+         ],
+         "Set language pair(s)": [
+            "Ställ in språkpar"
+         ],
+         "Previous": [
+            "Föregående"
+         ],
+         "Save": [
+            "Spara"
+         ],
+         "Add a Translator": [
+            "Lägg till en översättare"
+         ],
+         "Edit language pair(s) for translator": [
+            "Redigera språkpar för översättare"
+         ],
+         "Name": [
+            "Namn"
+         ],
+         "Language Pairs": [
+            "Språkpar"
+         ],
+         "You can translate to and from all languages": [
+            "Du kan översätta till och från alla språk"
+         ],
+         "Edit language pair(s)": [
+            "Redigera språkpar"
+         ],
+         "Delete language pair(s)": [
+            "Ta bort språkpar"
+         ],
+         "Can translate to and from all languages": [
+            "Kan översätta till och från alla språk"
+         ],
+         "An error occurred. Please try again.": [
+            "Ett fel uppstod. Försök igen."
+         ],
+         "WPML setup isn't working properly": [
+            "WPML-installationen fungerar inte korrekt"
+         ],
+         "Something interrupted the setup process.": [
+            "Något avbröt installationsprocessen."
+         ],
+         "You can safely reset the wizard and try again.": [
+            "Du kan säkert återställa guiden och försöka igen."
+         ],
+         "Resetting…": [
+            "Återställer…"
+         ],
+         "Reset setup": [
+            "Återställ installationen"
+         ],
+         "Need help?": [
+            "Behöver du hjälp?"
+         ],
+         "Contact support": [
+            "Kontakta support"
+         ],
+         "Back to Step %1$s: %2$s": [
+            "Tillbaka till steg %1$s: %2$s"
+         ],
+         "Available": [
+            "Tillgänglig"
+         ],
+         "Not available": [
+            "Inte tillgänglig"
+         ],
+         "Understands your site's topic, audience and tone": [
+            "Förstår din webbplats ämne, målgrupp och ton"
+         ],
+         "Publish-ready quality, backed by our guarantee": [
+            "Kvalitet redo för publicering, med stöd av vår garanti"
+         ],
+         "Review before publishing": [
+            "Granska före publicering"
+         ],
+         "Pay once per page – only added words are charged": [
+            "Betala en gång per sida – endast tillagda ord debiteras"
+         ],
+         "Per word, changes included": [
+            "Per ord, ändringar inkluderade"
+         ],
+         "A legacy engine": [
+            "En äldre motor"
+         ],
+         "<button>Switch to a different engine</button> if you prefer — no quality guarantee and no free translation edits with other engines.": [
+            "<button>Byt till en annan motor</button> om du föredrar det – ingen kvalitetsgaranti och inga kostnadsfria översättningsredigeringar med andra motorer."
+         ],
+         "Your content will be translated by <strong>Private Translation Cloud (PTC)</strong>, WPML's own AI engine. PTC lets you translate the entire site automatically, in one click, offering free translation edits.": [
+            "Ditt innehåll översätts av <strong>Private Translation Cloud (PTC)</strong>, WPML:s egen AI-motor. Med PTC kan du översätta hela webbplatsen automatiskt med ett klick och få kostnadsfria översättningsredigeringar."
+         ],
+         "Couldn't save — try again": [
+            "Kunde inte spara – försök igen"
+         ],
+         "Your content will be translated by <strong>%s</strong>, a machine translation engine. You pay per word, including changes to content that's already translated.": [
+            "Ditt innehåll översätts av <strong>%s</strong>, en maskinöversättningsmotor. Du betalar per ord, inklusive för ändringar av innehåll som redan har översatts."
+         ],
+         "Switch to PTC": [
+            "Byt till PTC"
+         ],
+         "Switch away from PTC?": [
+            "Sluta använda PTC?"
+         ],
+         "DeepL, Google Translate or Microsoft Translator": [
+            "DeepL, Google Translate eller Microsoft Translator"
+         ],
+         "Your engine now": [
+            "Din motor nu"
+         ],
+         "Switch away from PTC": [
+            "Sluta använda PTC"
+         ],
+         "Stay with PTC": [
+            "Stanna kvar med PTC"
+         ],
+         "Technical Details (for WPML Support)": [
+            "Tekniska detaljer (för WPML-support)"
+         ],
+         "Copied!": [
+            "Kopierat!"
+         ],
+         "Copy": [
+            "Kopiera"
+         ],
+         "Failed to enable AI Translation Step": [
+            "Misslyckades med att aktivera steget för AI-översättning"
+         ],
+         "AI Translation Activation Failed": [
+            "Aktivering av AI-översättning misslyckades"
+         ],
+         "We could not load the AI translation setup. Try again, or skip this step for now.": [
+            "Vi kunde inte läsa in konfigurationen för AI-översättning. Försök igen eller hoppa över det här steget tills vidare."
+         ],
+         "Try again": [
+            "Försök igen"
+         ],
+         "If it keeps failing, contact ": [
+            "Om det fortsätter att misslyckas, kontakta "
+         ],
+         "Please contact ": [
+            "Vänligen kontakta "
+         ],
+         "WPML Support": [
+            "WPML-support"
+         ],
+         " and provide the technical details below (use the Copy button to copy them).": [
+            " och ange de tekniska detaljerna nedan (använd knappen Kopiera för att kopiera dem)."
+         ],
+         "Publish without review": [
+            "Publicera utan granskning"
+         ],
+         "Translations go live immediately in the target language.": [
+            "Översättningar publiceras omedelbart på målspråket."
+         ],
+         "Wait for review before publishing": [
+            "Vänta på granskning före publicering"
+         ],
+         "Translations stay as drafts until a translation manager approves them.": [
+            "Översättningar förblir utkast tills en översättningschef godkänner dem."
+         ],
+         "Recommended": [
+            "Rekommenderas"
+         ],
+         "For DeepL, Google, and Microsoft we recommend a human review to confirm they are correct. PTC provides Better Than Human Translations that understand context, so you can confidently skip the review process.": [
+            "För DeepL, Google och Microsoft rekommenderar vi en mänsklig granskning för att bekräfta att de är korrekta. PTC levererar översättningar som är bättre än mänskliga och som förstår kontexten, så du kan tryggt hoppa över granskningsprocessen."
+         ],
+         "Publish and mark for review": [
+            "Publicera och markera för granskning"
+         ],
+         "Translations go live but appear in a \"needs review\" queue.": [
+            "Översättningar publiceras men visas i en kö för granskning."
+         ],
+         "After auto-translation": [
+            "Efter automatisk översättning"
+         ],
+         "What happens to content once %s has translated it.": [
+            "Vad som händer med innehållet när %s har översatt det."
+         ],
+         "Wait for review": [
+            "Vänta på granskning"
+         ],
+         "%1$s (<strong>%2$s</strong>)": [
+            "%1$s (<strong>%2$s</strong>)"
+         ],
+         "What would you like to do when WPML finishes translating your content automatically?": [
+            "Vad vill du göra när WPML har översatt ditt innehåll automatiskt?"
+         ],
+         "Loading AI Translation...": [
+            "Laddar AI-översättning..."
+         ],
+         "We couldn't save your AI translation context": [
+            "Vi kunde inte spara din kontext för AI-översättning"
+         ],
+         "Please edit a field to try again, or skip the AI translation setup.": [
+            "Redigera ett fält för att försöka igen, eller hoppa över installationen av AI-översättning."
+         ],
+         "Are you sure?": [
+            "Är du säker?"
+         ],
+         "Skipping this step means that you will not be able to automatically translate the entire site.": [
+            "Om du hoppar över detta steg innebär det att du inte kommer att kunna översätta hela webbplatsen automatiskt."
+         ],
+         "Yes, skip": [
+            "Ja, hoppa över"
+         ],
+         "No, enter the details": [
+            "Nej, ange detaljerna"
+         ],
+         "%s file upload failed.": [
+            "Filuppladdning av %s misslyckades."
+         ],
+         "Flag": [
+            "Flagga"
+         ],
+         "Flag file": [
+            "Flaggfil"
+         ],
+         "You just added %s language. Next, select it as the site's default language or a translation language.": [
+            "Du har lagt till språket %s. Välj det sedan som webbplatsens standardspråk eller som ett översättningsspråk."
+         ],
+         "Language added": [
+            "Språk tillagt"
+         ],
+         "The value \"%s\" already exists": [
+            "Värdet ”%s” finns redan"
+         ],
+         "Add a new language": [
+            "Lägg till ett nytt språk"
+         ],
+         "Create a country-specific language by choosing the general language from the list below. Then, choose the country it should be localized for.": [
+            "Skapa ett landsspecifikt språk genom att välja det allmänna språket från listan nedan. Välj sedan vilket land det ska lokaliseras för."
+         ],
+         "By choosing a combination that already exists in the database, WPML can help fill out the necessary fields. Read more about <AddingACustomLanguageLink />.": [
+            "Genom att välja en kombination som redan finns i databasen kan WPML hjälpa till att fylla i de nödvändiga fälten. Läs mer om <AddingACustomLanguageLink />."
+         ],
+         "Cannot find?": [
+            "Hittar du det inte?"
+         ],
+         "Click here": [
+            "Klicka här"
+         ],
+         "The wrong format. It may contain only small letters and \"-\". E.g: \"fr\" , \"pt-br\", \"zh-hans\"": [
+            "Fel format. Det får endast innehålla små bokstäver och ”-”. T.ex: ”fr”, ”pt-br”, ”zh-hans”"
+         ],
+         "Language": [
+            "Språk"
+         ],
+         "Location": [
+            "Plats"
+         ],
+         "Code": [
+            "Kod"
+         ],
+         "Flags must be:": [
+            "Flaggor måste vara:"
+         ],
+         "Automatic Translation will use the default behavior for this language": [
+            "Automatisk översättning kommer att använda standardbeteendet för detta språk"
+         ],
+         "Language mapping": [
+            "Språkmappning"
+         ],
+         "Use Automatic Translation default behavior": [
+            "Använd standardbeteende för automatisk översättning"
+         ],
+         "PNG, SVG, or JPG files": [
+            "PNG-, SVG- eller JPG-filer"
+         ],
+         "Default locale": [
+            "Standard-locale"
+         ],
+         "The wrong format. It may contain only small letters and \"_\". E.g: \"de\" , \"de_DE\", \"zh_Hant_TW\"": [
+            "Fel format. Det får endast innehålla små bokstäver och ”_”. T.ex: ”de”, ”de_DE”, ”zh_Hant_TW”"
+         ],
+         "hreflang": [
+            "hreflang"
+         ],
+         "18 x 12 pixels": [
+            "18 x 12 pixlar"
+         ],
+         "Encode url?": [
+            "Koda URL?"
+         ],
+         "NO": [
+            "NEJ"
+         ],
+         "YES": [
+            "JA"
+         ],
+         " (required)": [
+            " (obligatoriskt)"
+         ],
+         "The name of your language as it will appear on your site's language switcher.": [
+            "Namn på språket så som det kommer att visas i din webbplats språkväljare."
+         ],
+         "Please fill in the field": [
+            "Vänligen fyll i fältet"
+         ],
+         "A unique value that identifies the language in the database and URL. Once saved, the language code cannot be changed.": [
+            "Ett unikt värde som identifierar språket i databasen och URL:en. När det väl har sparats kan språkkoden inte ändras."
+         ],
+         "Save language": [
+            "Spara språk"
+         ],
+         "If your custom language is similar to an existing language, you can use the existing language's spellcheck and automatic translation. For example, if your custom language is Swiss-German, you can map to German as the language to use for spellcheck and automatic translation. If you don't map your custom language to an existing language, spellcheck and automatic translation features will be unavailable in that language.": [
+            "Om ditt anpassade språk liknar ett befintligt språk kan du använda det befintliga språkets stavningskontroll och automatiska översättning. Om ditt anpassade språk till exempel är schweizertyska kan du mappa till tyska som det språk som ska användas för stavningskontroll och automatisk översättning. Om du inte mappar ditt anpassade språk till ett befintligt språk kommer funktioner för stavningskontroll och automatisk översättning inte att vara tillgängliga på det språket."
+         ],
+         "The value WPML checks when loading translations from MO and PO files. The default locale is included in the filenames in your /wp-content/languages/ folder in your WordPress setup.": [
+            "Värdet som WPML kontrollerar när översättningar laddas från MO- och PO-filer. Standard-locale ingår i filnamnen i din mapp /wp-content/languages/ i din WordPress-installation."
+         ],
+         "Google uses the hreflang attribute to direct users to sites in their relevant language and location. Examples:": [
+            "Google använder hreflang-attributet för att dirigera användare till webbplatser på deras relevanta språk och plats. Exempel:"
+         ],
+         "All English-speaking users: en": [
+            "Alla engelsktalande användare: en"
+         ],
+         "English for UK users: en-gb": [
+            "Engelska för användare i Storbritannien: en-gb"
+         ],
+         "English for US users: en-us": [
+            "Engelska för användare i USA: en-us"
+         ],
+         "Determines if URLs in this language are encoded or use ASCII characters (if unsure, leave it as \"No\").": [
+            "Avgör om URL:er på detta språk kodas eller använder ASCII-tecken (om du är osäker, låt det stå som ”Nej”)."
+         ],
+         "adding a custom language": [
+            "lägga till ett anpassat språk"
+         ],
+         "I will fix my server settings to display languages in directories later.": [
+            "Jag kommer att fixa mina serverinställningar för att visa språk i mappar senare."
+         ],
+         "We could not verify your server's URL-rewrite support.": [
+            "Vi kunde inte verifiera din servers stöd för URL-omskrivning (URL-rewrite)."
+         ],
+         "Learn more about required server settings to display languages in directories": [
+            "Läs mer om nödvändiga serverinställningar för att visa språk i mappar"
+         ],
+         "I will change the permalink structure later.": [
+            "Jag kommer att ändra permalänkstrukturen senare."
+         ],
+         "Languages in directories do not work with Plain permalinks.": [
+            "Språk i mappar fungerar inte med enkla permalänkar."
+         ],
+         "Choose a different structure in Settings > Permalinks.": [
+            "Välj en annan struktur i Inställningar > Permalänkar."
+         ],
+         "A different domain per language": [
+            "En egen domän per språk"
+         ],
+         "This option is not yet available for Multisite installs": [
+            "Det här alternativet är ännu inte tillgängligt för Multisite-installationer"
+         ],
+         "Learn more about required server settings to use a different domain per language": [
+            "Läs mer om nödvändiga serverinställningar för att använda en egen domän per språk"
+         ],
+         "Language name added as a parameter": [
+            "Språknamn tillagt som en parameter"
+         ],
+         "Learn more about Language URL Options": [
+            "Läs mer om alternativ för språk-URL:er"
+         ],
+         "My domains work. Continue without WPML's check.": [
+            "Mina domäner fungerar. Fortsätt utan WPML:s kontroll."
+         ],
+         "I will set up the domains for my secondary languages later.": [
+            "Jag kommer att ställa in domänerna för mina sekundära språk senare."
+         ],
+         "Your server cannot convert international domain names. Enter the xn-- form of %s.": [
+            "Din server kan inte konvertera internationella domännamn. Ange xn---formen av %s."
+         ],
+         "This domain loads, but a firewall or CDN blocked WPML's check.": [
+            "Den här domänen laddas, men en brandvägg eller ett CDN blockerade WPML:s kontroll."
+         ],
+         "This domain does not show this site.": [
+            "Den här domänen visar inte denna webbplats."
+         ],
+         "This address belongs to another site on this network.": [
+            "Den här adressen tillhör en annan webbplats i detta nätverk."
+         ],
+         "WPML could not reach this domain.": [
+            "WPML kunde inte nå den här domänen."
+         ],
+         "If you choose this, these URLs will open a sub-site: %s.": [
+            "Om du väljer detta öppnar följande URL en underwebbplats: %s.",
+            "Om du väljer detta öppnar följande URL:er en underwebbplats: %s."
+         ],
+         "The domain you have entered is invalid.": [
+            "Domänen du har angett är ogiltig."
+         ],
+         "The domain you have entered must be unique.": [
+            "Domänen du har angett måste vara unik."
+         ],
+         "Please Note: Your site won't work in your secondary languages until this is successfully set up or you switch to a different URL option.": [
+            "Observera: Din webbplats kommer inte att fungera på dina sekundära språk förrän detta är korrekt inställt eller du byter till ett annat URL-alternativ."
+         ],
+         "How would you like to structure your site's URLs?": [
+            "Hur vill du strukturera din webbplats URL:er?"
+         ],
+         "Different languages in directories": [
+            "Olika språk i mappar"
+         ],
+         "The URL rewrite is not configured in your server.": [
+            "URL-omskrivning är inte konfigurerad på din server."
+         ],
+         "your pages": [
+            "dina sidor"
+         ],
+         "your posts": [
+            "dina inlägg"
+         ],
+         "the Language Switcher settings": [
+            "inställningarna för språkväljaren"
+         ],
+         "Need help? <a>Using WPML's Plus Icons to Translate Content</a>": [
+            "Behöver du hjälp? <a>Använda WPML:s plus-ikoner för att översätta innehåll</a>"
+         ],
+         "To start translating, look for the \"plus\" icons that WPML introduces next to content lists and editors. Click the \"plus\" icon under each language to translate.": [
+            "För att börja översätta, leta efter ”plus”-ikonerna som WPML visar bredred innehållslistor och redigerare. Klicka på ”plus”-ikonen under varje språk för att översätta."
+         ],
+         "Apply settings while proceeding to:": [
+            "Använd inställningar och fortsätt till:"
+         ],
+         "Translate your pages": [
+            "Översätt dina sidor"
+         ],
+         "Translate your posts": [
+            "Översätt dina inlägg"
+         ],
+         "%s will translate your whole site and keep new content translated from now on. You're charged per word, including later changes.": [
+            "%s översätter hela din webbplats och ser till att nytt innehåll förblir översatt framöver. Du debiteras per ord, inklusive för senare ändringar."
+         ],
+         "Private Translation Cloud (PTC) will translate your whole site and keep new content translated from now on. You pay once for what's translated — editing it afterward is free.": [
+            "Private Translation Cloud (PTC) kommer att översätta hela din webbplats och hålla nytt innehåll översatt från och med nu. Du betalar en gång för det som översätts – att redigera det efteråt är gratis."
+         ],
+         "Automatic translation will translate your whole site and keep new content translated from now on.": [
+            "Automatisk översättning översätter hela din webbplats och ser till att nytt innehåll förblir översatt framöver."
+         ],
+         "the Translation Dashboard": [
+            "översättningspanelen"
+         ],
+         "Apply settings and start site's translation": [
+            "Använd inställningar och påbörja webbplatsens översättning"
+         ],
+         "Start translating your site by visiting the <b>Translation Dashboard</b>.": [
+            "Börja översätta din webbplats genom att besöka <b>översättningspanelen</b>."
+         ],
+         "Apply settings and go to <b>Translation Dashboard</b>": [
+            "Använd inställningar och gå till <b>översättningspanelen</b>"
+         ],
+         "the WooCommerce Multilingual setup": [
+            "installationen av WooCommerce Multilingual"
+         ],
+         "%s will start translating your site now and keep new content translated from now on. Next, you'll set up your multilingual store. Your products start translating once you finish the WooCommerce Multilingual setup.": [
+            "%s börjar översätta din webbplats nu och ser till att nytt innehåll förblir översatt framöver. Därefter konfigurerar du din flerspråkiga butik. Dina produkter börjar översättas så snart du har slutfört konfigurationen av WooCommerce Multilingual."
+         ],
+         "Private Translation Cloud (PTC) will start translating your site now and keep new content translated from now on. Next, you'll set up your multilingual store. Your products start translating once you finish the WooCommerce Multilingual setup. You pay once for what's translated. Editing it afterward is free.": [
+            "Private Translation Cloud (PTC) kommer att börja översätta din webbplats nu och hålla nytt innehåll översatt från och med nu. Härnäst kommer du att ställa in din flerspråkiga butik. Dina produkter börjar översättas när du är klar med installationen av WooCommerce Multilingual. Du betalar en gång för det som översätts. Att redigera det efteråt är gratis."
+         ],
+         "Automatic translation will start translating your site now and keep new content translated from now on. Next, you'll set up your multilingual store. Your products start translating once you finish the WooCommerce Multilingual setup.": [
+            "Automatisk översättning börjar översätta din webbplats nu och ser till att nytt innehåll förblir översatt framöver. Därefter konfigurerar du din flerspråkiga butik. Dina produkter börjar översättas så snart du har slutfört konfigurationen av WooCommerce Multilingual."
+         ],
+         "Continue to WooCommerce Multilingual Setup while translation begins": [
+            "Fortsätt till installationen av WooCommerce Multilingual medan översättningen påbörjas"
+         ],
+         "Next, you need to set up your multilingual store.": [
+            "Härnäst behöver du ställa in din flerspråkiga butik."
+         ],
+         "Apply settings and continue to WooCommerce Multilingual Setup": [
+            "Använd inställningar och fortsätt till installationen av WooCommerce Multilingual"
+         ],
+         "support forum": [
+            "supportforum"
+         ],
+         "There was a critical error setting up WPML. Please contact our <LinkToSupportForum /> to resolve it.": [
+            "Ett kritiskt fel uppstod vid installationen av WPML. Vänligen kontakta vårt <LinkToSupportForum /> för att lösa det."
+         ],
+         "Hide error message": [
+            "Dölj felmeddelande"
+         ],
+         "Show error message": [
+            "Visa felmeddelande"
+         ],
+         "Go back": [
+            "Gå tillbaka"
+         ],
+         "Congratulations, your WPML setup is ready!": [
+            "Grattis, din WPML-installation är klar!"
+         ],
+         "Apply your settings to make your site multilingual.": [
+            "Använd dina inställningar för att göra din webbplats flerspråkig."
+         ],
+         "For language switcher customization and more language options, navigate to <a>Settings → Language Switchers</a>.": [
+            "För anpassning av språkväljare och fler språkalternativ, navigera till <a>Inställningar → Språkväljare</a>."
+         ],
+         "When you're done with the setup, we recommend visiting <s>Settings → Language Switchers</s> for language switcher customization and more language options.": [
+            "När du är klar med installationen rekommenderar vi att du besöker <s>Inställningar → Språkväljare</s> för att anpassa språkväljaren och se fler språkalternativ."
+         ],
+         "Your site's translation has started": [
+            "Din webbplats översättning har påbörjats"
+         ],
+         "Applying your setup choices": [
+            "Tillämpar dina installationsval"
+         ],
+         "%s is translating your content. There's nothing else you need to do here.": [
+            "%s översätter ditt innehåll. Du behöver inte göra något mer här."
+         ],
+         "PTC is translating your content. There's nothing else you need to do here.": [
+            "PTC översätter ditt innehåll. Det finns inget mer du behöver göra här."
+         ],
+         "Your content is being translated. There's nothing else you need to do here.": [
+            "Ditt innehåll översätts. Du behöver inte göra något mer här."
+         ],
+         "We're applying all your setup choices and preparing WPML. This is a one-time process.": [
+            "Vi tillämpar alla dina installationsval och förbereder WPML. Detta är en engångsprocess."
+         ],
+         "Taking you to %s…": [
+            "Tar dig till %s…"
+         ],
+         "What are the languages of your site?": [
+            "Vilka är språken på din webbplats?"
+         ],
+         "Default language": [
+            "Standardspråk"
+         ],
+         "What is the current language of your website?": [
+            "Vilket är det nuvarande språket på din webbplats?"
+         ],
+         "Translation languages": [
+            "Översättningsspråk"
+         ],
+         "Which languages do you want to translate your site into?": [
+            "Vilka språk vill du översätta din webbplats till?"
+         ],
+         "If you cannot find languages that you need in the list,": [
+            "Om du inte hittar språken du behöver i listan,"
+         ],
+         "create a custom language": [
+            "skapa ett anpassat språk"
+         ],
+         "Already purchased WPML?": [
+            "Har du redan köpt WPML?"
+         ],
+         "Enter your site key from your WPML account to receive automatic updates.": [
+            "Ange din webbplatsnyckel från ditt WPML-konto för att få automatiska uppdateringar."
+         ],
+         "Site key": [
+            "Webbplatsnyckel"
+         ],
+         "Get a key for this site": [
+            "Hämta en nyckel för denna webbplats"
+         ],
+         "If you don't have a WPML.org account or a valid subscription, %1$spurchase one%2$s to get automatic updates, full support, and a 30-day money-back guarantee.": [
+            "Om det saknas ett WPML.org-konto eller en giltig prenumeration, %1$sköp en%2$s för att få automatiska uppdateringar, full support och en 30-dagars pengarna-tillbaka-garanti."
+         ],
+         "This site key is too short. A site key has 10 letters and numbers. Copy it again from your WPML account.": [
+            "Den här webbplatsnyckeln är för kort. En webbplatsnyckel består av 10 bokstäver och siffror. Kopiera den igen från ditt WPML-konto."
+         ],
+         "This site key is too long. A site key has 10 letters and numbers. Copy it again from your WPML account.": [
+            "Den här webbplatsnyckeln är för lång. En webbplatsnyckel består av 10 bokstäver och siffror. Kopiera den igen från ditt WPML-konto."
+         ],
+         "Error in activating plugin.": [
+            "Fel vid aktivering av tillägg."
+         ],
+         "Error in installing plugin.": [
+            "Fel vid installation av tillägg."
+         ],
+         "Some of your site will stay in one language": [
+            "Vissa delar av din webbplats kommer att förbli på ett språk"
+         ],
+         "You are leaving out these components. Here is what you will not be able to translate:": [
+            "Du lämnar ute dessa komponenter. Här är vad du inte kommer att kunna översätta:"
+         ],
+         "Go back and select them": [
+            "Gå tillbaka och välj dem"
+         ],
+         "Your site needs these WPML components": [
+            "Din webbplats behöver dessa WPML-komponenter"
+         ],
+         "Based on the theme and plugins running on your site, these WPML components are essential for making your site fully multilingual. Without them, many parts of your site will not translate correctly. They are all included with your WPML purchase.": [
+            "Baserat på temat och tilläggen som körs på din webbplats är dessa WPML-komponenter nödvändiga för att göra din webbplats helt flerspråkig. Utan dem kommer många delar av din webbplats inte att översättas korrekt. De ingår alla i ditt WPML-köp."
+         ],
+         "Skip anyway": [
+            "Hoppa över ändå"
+         ],
+         "Install without them": [
+            "Installera utan dem"
+         ],
+         "Also send content statistics and your list of plugins and themes, to improve WPML and get maintenance alerts.": [
+            "Skicka även innehållsstatistik och din lista över tillägg och teman för att förbättra WPML och få underhållsaviseringar."
+         ],
+         "Content statistics are counts: how many posts and pages you have, how much text, and how much of it is translated into each language. The content itself is never sent. The list of plugins and themes lets us warn you about known compatibility problems.": [
+            "Innehållsstatistik är antal: hur många inlägg och sidor du har, hur mycket text och hur mycket av den som är översatt till varje språk. Själva innehållet skickas aldrig. Listan över tillägg och teman gör att vi kan varna dig om kända kompatibilitetsproblem."
+         ],
+         "What WPML shares with wpml.org": [
+            "Vad WPML delar med wpml.org"
+         ],
+         "WPML sends wpml.org your site's WPML version, setup and translation settings, so that your account, updates and support work.": [
+            "WPML skickar din webbplats WPML-version, konfiguration och översättningsinställningar till wpml.org så att ditt konto, uppdateringar och support fungerar."
+         ],
+         "Privacy and data usage policy": [
+            "Policy för integritet och dataanvändning"
+         ],
+         "Full details of the info we’re proposing to share": [
+            "Fullständiga detaljer om den information vi föreslår att dela"
+         ],
+         "How it works": [
+            "Hur det fungerar"
+         ],
+         "You select and submit what to translate.": [
+            "Du väljer och skickar in vad som ska översättas."
+         ],
+         "Costs": [
+            "Kostnader"
+         ],
+         "Pay per translation job submitted.<br/>Each update or new content batch is a separate charge.": [
+            "Betala per inskickat översättningsjobb.<br/>Varje uppdatering eller ny batch med innehåll är en separat avgift."
+         ],
+         "Ideal for": [
+            "Idealiskt för"
+         ],
+         "PTC (Private Translation Cloud) is WPML's own AI translation engine. It translates your entire site into every language you selected, in the background. You can edit any translation and exclude post types.": [
+            "PTC (Private Translation Cloud) är WPML:s egen motor för AI-översättning. Den översätter hela din webbplats till varje språk du valt, i bakgrunden. Du kan redigera vilken översättning som helst och exkludera inläggstyper."
+         ],
+         "Pay once for total content translated.<br/><strong>Revisions are free</strong> — only extending content is charged.": [
+            "Betala en gång för totalt översatt innehåll.<br/><strong>Revisioner är gratis</strong> — endast utökat innehåll debiteras."
+         ],
+         "Included with PTC": [
+            "Ingår i PTC"
+         ],
+         "Only with PTC — not with %s": [
+            "Bara med PTC – inte med %s"
+         ],
+         "your current engine": [
+            "din nuvarande motor"
+         ],
+         "%s translates your entire site into every language you selected, in the background. You can edit any translation and exclude post types.": [
+            "%s översätter hela din webbplats till alla språk du har valt, i bakgrunden. Du kan redigera alla översättningar och utesluta inläggstyper."
+         ],
+         "Charged per word, including changes to content that's already translated.": [
+            "Debiteras per ord, inklusive för ändringar av innehåll som redan har översatts."
+         ],
+         "You choose what to translate, from the Translation Dashboard or with \"+\" next to each page. PTC translates it.": [
+            "Ni väljer vad som ska översättas, från Översättningspanelen eller med ”+” bredvid varje sida. PTC översätter det."
+         ],
+         "Partial site translation": [
+            "Delvis översättning av webbplatsen"
+         ],
+         "Maximum control": [
+            "Maximal kontroll"
+         ],
+         "Quality without the work": [
+            "Kvalitet utan krångel"
+         ],
+         "You choose what to translate. You or your translators write each translation in the Advanced Translation Editor.": [
+            "Ni väljer vad som ska översättas. Ni eller Era översättare skriver varje översättning i Advanced Translation Editor."
+         ],
+         "No words used, unless you start from a machine translation in the editor.": [
+            "Inga ord förbrukas, såvida Ni inte utgår från en maskinöversättning i redigeraren."
+         ],
+         "Your own translators": [
+            "Era egna översättare"
+         ],
+         "Texts that need a human touch": [
+            "Texter som behöver en mänsklig touch"
+         ],
+         "PTC": [
+            "PTC"
+         ],
+         "PTC translates what you send. You review.": [
+            "PTC översätter det Ni skickar. Ni granskar."
+         ],
+         "I translate": [
+            "Jag översätter"
+         ],
+         "You or your translators write it.": [
+            "Ni eller Era översättare skriver det."
+         ],
+         "When you start a translation, who translates?": [
+            "Vem ska översätta när Ni startar en översättning?"
+         ],
+         "Who translates": [
+            "Vem översätter"
+         ],
+         "Contact our support team for help": [
+            "Kontakta vårt supportteam för att få hjälp"
+         ],
+         "<LinkToTheDifferentWaysYouCanTranslateYourSite/> with choosing the best mode for your site.": [
+            "<LinkToTheDifferentWaysYouCanTranslateYourSite/> med att välja det bästa läget för din webbplats."
+         ],
+         "How would you like to translate your content?": [
+            "Hur vill du översätta ditt innehåll?"
+         ],
+         "Translate Everything Automatically": [
+            "Översätt allt automatiskt"
+         ],
+         "Translations always in sync": [
+            "Översättningar hålls alltid synkroniserade"
+         ],
+         "Full-site automatic translation needs AI translation set up.": [
+            "Automatisk översättning av hela webbplatsen kräver att AI-översättning är inställd."
+         ],
+         "New and updated content translated automatically": [
+            "Nytt och uppdaterat innehåll översätts automatiskt"
+         ],
+         "Set up AI translation": [
+            "Ställ in AI-översättning"
+         ],
+         "Sites that publish often": [
+            "Webbplatser som publicerar ofta"
+         ],
+         "All your languages at once": [
+            "Alla dina språk samtidigt"
+         ],
+         "Translate Some: You Choose What to Translate": [
+            "Översätt en del: du väljer vad som ska översättas"
+         ],
+         "Select this option": [
+            "Välj detta alternativ"
+         ],
+         "WPML uses the Advanced Translation Editor. You can change the editor later in WPML > Settings > Translation editor and method.": [
+            "WPML använder Advanced Translation Editor. Ni kan ändra redigerare senare under WPML > Inställningar > Översättningsredigerare och metod."
+         ],
+         "Quality guarantee, bad translations refunded": [
+            "Kvalitetsgaranti, dåliga översättningar återbetalas"
+         ],
+         "Can't decide?": [
+            "Kan du inte bestämma dig?"
+         ],
+         "Pay once — revisions are free": [
+            "Betala en gång – ändringar är kostnadsfria"
+         ],
+         "Known upfront costs": [
+            "Kända kostnader i förväg"
+         ],
+         "Publish-ready results, no review needed": [
+            "Publiceringsklara resultat, ingen granskning behövs"
+         ],
+         "Marketing optimization based on your site and audience": [
+            "Marknadsföringsoptimering baserad på din webbplats och målgrupp"
+         ],
+         "Calculate Translation Costs": [
+            "Beräkna översättningskostnader"
+         ],
+         "Review your site content and estimate the translation cost based on what you choose to translate.": [
+            "Granska din webbplats innehåll och uppskatta översättningskostnaden baserat på vad du väljer att översätta."
+         ],
+         "Connecting to Automatic Translation…": [
+            "Ansluter till automatisk översättning…"
+         ],
+         "Before translating everything": [
+            "Innan du översätter allt"
+         ],
+         "You can continue without them. Nothing here stops the setup.": [
+            "Du kan fortsätta utan dem. Inget här stoppar konfigurationen."
+         ],
+         "Translation Contributors": [
+            "Översättningsbidragsgivare"
+         ],
+         "Users of this site": [
+            "Användare på denna webbplats"
+         ],
+         "You will choose or create new users of this WordPress site as the translators. You can also choose yourself. This allows you to set up a team of translators working in different language pairs.": [
+            "Du kommer att välja eller skapa nya användare på denna WordPress-webbplats som översättare. Du kan även välja dig själv. Detta gör att du kan ställa in ett team av översättare som arbetar i olika språkpar."
+         ],
+         "A professional translation service": [
+            "En professionell översättningstjänst"
+         ],
+         "You have preselected %s to translate your content. Finish setting it up by entering the API token they provided to you.": [
+            "Du har förvalt %s för att översätta ditt innehåll. Slutför konfigurationen genom att ange den API-token som de har gett dig."
+         ],
+         "WPML offers tight integration with over 70 translation services. You will choose the translation service that you prefer and enjoy a streamlined process for sending jobs and receiving completed translations.": [
+            "WPML erbjuder tät integration med över 70 översättningstjänster. Du väljer den översättningstjänst du föredrar och får en smidig process för att skicka jobb och ta emot färdiga översättningar."
+         ],
+         "Human Translation": [
+            "Mänsklig översättning"
+         ],
+         "Besides the AI translation, you can translate yourself, add your own team of translators and use professional translation services.": [
+            "Utöver AI-översättningen kan du översätta själv, lägga till ditt eget team av översättare och använda professionella översättningstjänster."
+         ],
+         "I'd like to set up human translation by:": [
+            "Jag vill ställa in mänsklig översättning genom:"
+         ],
+         "Only myself": [
+            "Bara jag själv"
+         ],
+         "You will be the sole translator for this site.": [
+            "Du kommer att vara den enda översättaren för denna webbplats."
+         ],
+         "A Translation Manager who will setup the translators for my site": [
+            "En översättningshanterare som ställer in översättarna för min webbplats"
+         ],
+         "You will choose a user of this site and delegate the setup of translators to him/her. Choose this option when you are building a website for a client, who will set up translator users or choose a translation service.": [
+            "Du väljer en användare på denna webbplats och delegerar inställningen av översättare till honom/henne. Välj det här alternativet när du bygger en webbplats åt en kund som ska ställa in översättaranvändare eller välja en översättningstjänst."
+         ],
+         "Error: %s": [
+            "Fel: %s"
+         ],
+         "Authenticate": [
+            "Autentisera"
+         ],
+         "To send content and receive translations from <service_name />, enter the credentials you received from them.": [
+            "För att skicka innehåll och ta emot översättningar från <service_name /> anger du de inloggningsuppgifter du fått från dem."
+         ],
+         "Need credentials? Contact <link_to_service />": [
+            "Behöver du inloggningsuppgifter? Kontakta <link_to_service />"
+         ],
+         "Success! You can start sending content to %s for translation after you finish the setup wizard.": [
+            "Klart! Du kan börja skicka innehåll till %s för översättning när du har slutfört Setup Wizard."
+         ],
+         "Choose a different one": [
+            "Välj en annan"
+         ],
+         "The credentials are invalid. Please, try again.": [
+            "Inloggningsuppgifterna är ogiltiga. Försök igen."
+         ],
+         "Choose a Translation Service": [
+            "Välj en översättningstjänst"
+         ],
+         "Loading": [
+            "Laddar"
+         ],
+         "A new language could not be added correctly": [
+            "Ett nytt språk kunde inte läggas till korrekt"
+         ],
+         "The language could not be added.": [
+            "Språket kunde inte läggas till."
+         ],
+         "WPML no longer offers this language. You can still add it as a custom language with the same code: use “create a custom language” under the language lists.": [
+            "WPML erbjuder inte längre detta språk. Du kan fortfarande lägga till det som ett anpassat språk med samma kod: använd “skapa ett anpassat språk” under språklistorna."
+         ],
+         "%1$s (%2$s)": [
+            "%1$s (%2$s)"
+         ],
+         "This site has content from before in this language. Add the language from WPML → Languages, which asks whether to bring that content back or start fresh.": [
+            "Denna webbplats har tidigare innehåll på detta språk. Lägg till språket från WPML → Språk, där du får välja om du vill återställa innehållet eller börja om från början."
+         ],
+         "Enter a language code.": [
+            "Ange en språkkod."
+         ],
+         "The language code can only contain letters, numbers, hyphens and underscores.": [
+            "Språkkoden kan endast innehålla bokstäver, siffror, bindestreck och understreck."
+         ],
+         "The language code is too long.": [
+            "Språkkoden är för lång."
+         ],
+         "The locale is not in a valid format, for example en_US.": [
+            "Språkvarianten har inte ett giltigt format, till exempel en_US."
+         ],
+         "Choose a language from the list.": [
+            "Välj ett språk från listan."
+         ],
+         "This language needs a country. Choose one and try again.": [
+            "Detta språk behöver ett land. Välj ett och försök igen."
+         ],
+         "This language is not offered for that country. Choose another country.": [
+            "Detta språk erbjuds inte för det landet. Välj ett annat land."
+         ],
+         "This language is no longer offered for that country. Choose another country.": [
+            "Detta språk erbjuds inte längre för det landet. Välj ett annat land."
+         ],
+         "This language is already on the site.": [
+            "Detta språk finns redan på webbplatsen."
+         ],
+         "Another language already uses this language code. Choose a different code.": [
+            "Ett annat språk använder redan denna språkkod. Välj en annan kod."
+         ],
+         "Another language on the site already has this language and country. Choose a different country.": [
+            "Ett annat språk på webbplatsen har redan detta språk och land. Välj ett annat land."
+         ],
+         "A custom language on this site already uses this code. Add it again as a custom language with the same code.": [
+            "Ett anpassat språk på denna webbplats använder redan denna kod. Lägg till det igen som ett anpassat språk med samma kod."
+         ],
+         "The language could not be saved. Please try again.": [
+            "Språket kunde inte sparas. Försök igen."
+         ],
+         "Your products, product categories and checkout pages stay in one language, and you cannot sell in other currencies.": [
+            "Dina produkter, produktkategorier och kassasidor förblir på ett språk, och du kan inte sälja i andra valutor."
+         ],
+         "The content you enter in custom fields stays in one language.": [
+            "Innehållet du anger i anpassade fält förblir på ett språk."
+         ],
+         "Texts that are not in posts or pages stay in one language. This includes your menus, widgets, and the texts that come from your theme and plugins.": [
+            "Texter som inte finns i inlägg eller på sidor förblir på ett språk. Detta inkluderar dina menyer, widgetar och texter som kommer från ditt tema och dina tillägg."
+         ],
+         "You cannot use different images and other media in each language.": [
+            "Du kan inte använda olika bilder och andra medier för varje språk."
+         ],
+         "Your site cannot run in more than one language. WPML needs this component.": [
+            "Din webbplats kan inte köras på mer än ett språk. WPML behöver denna komponent."
+         ],
+         "Some of your site content stays in one language without this component.": [
+            "En del av din webbplats innehåll förblir på ett språk utan denna komponent."
+         ],
+         "Languages": [
+            "Språk"
+         ],
+         "URL Format": [
+            "URL-format"
+         ],
+         "Register WPML": [
+            "Registrera WPML"
+         ],
+         "AI Translation": [
+            "AI-översättning"
+         ],
+         "Skip the AI translation setup": [
+            "Hoppa över inställningen för AI-översättning"
+         ],
+         "Translation Mode": [
+            "Översättningsläge"
+         ],
+         "Back to Translation Mode": [
+            "Tillbaka till översättningsläge"
+         ],
+         "Support": [
+            "Support"
+         ],
+         "Plugins": [
+            "Tillägg"
+         ],
+         "Finished": [
+            "Slutförd"
+         ],
+         "Back": [
+            "Bakåt"
+         ],
+         "Continue": [
+            "Fortsätt"
+         ],
+         "Skip": [
+            "Hoppa över"
+         ],
+         "Install and activate": [
+            "Installera och aktivera"
+         ],
+         "Finish": [
+            "Slutför"
+         ],
+         "WPML could not save your progress because the wizard state on the server is out of sync. Please reload this page and repeat the last step.": [
+            "WPML kunde inte spara dina framsteg eftersom guidens status på servern inte är synkroniserad. Ladda om sidan och upprepa det senaste steget."
+         ],
+         "Search translation services": [
+            "Sök efter översättningstjänster"
+         ],
+         "Search": [
+            "Sök"
+         ],
+         "Settings": [
+            "Inställningar"
+         ],
+         "It’s not currently possible to connect a translation service when WPML is set to translate your site’s content automatically. To use a translation service, please change your translation mode on the <LinkToSettingsPage /> page.": [
+            "Det går för närvarande inte att ansluta en översättningstjänst när WPML är inställt på att översätta din webbplats innehåll automatiskt. För att använda en översättningstjänst, ändra ditt översättningsläge på sidan <LinkToSettingsPage />."
+         ],
+         "Sort descending": [
+            "Sortera fallande"
+         ],
+         "Sort ascending": [
+            "Sortera stigande"
+         ],
+         "Cancel sorting": [
+            "Avbryt sortering"
+         ],
+         "Documentation": [
+            "Dokumentation"
+         ],
+         "Activate": [
+            "Aktivera"
+         ],
+         "Description": [
+            "Beskrivning"
+         ],
+         "Ranking": [
+            "Ranking"
+         ],
+         "language URL directory and language name\u0004%1$s (%2$s)": [
+            "%1$s (%2$s)"
+         ]
+      }
+   }
+}

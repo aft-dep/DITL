@@ -1,0 +1,30 @@
+{
+  "entrypoints": {
+    "otgsSwitcher": {
+      "css": [
+        "css/otgsSwitcher.css?ver=117cface7e67b977074060d2ad3bef67"
+      ],
+      "js": [
+        "js/otgsSwitcher.js?ver=9e0636e7a6b4de2a9c70436e3b901255"
+      ]
+    },
+    "otgsPopoverTooltip": {
+      "css": [
+        "css/otgsPopoverTooltip.css?ver=2d8e4ce7a41caae5016f94f4cbd64749"
+      ],
+      "js": [
+        "js/otgsPopoverTooltip.js?ver=5d8b837c7162cc3ff00207280b8488b3"
+      ]
+    },
+    "otgsTableStickyHeader": {
+      "js": [
+        "js/otgsTableStickyHeader.js?ver=536393856ae27be0ce4cf34eeedca5e7"
+      ]
+    }
+  },
+  "otgsSwitcher.css": "css/otgsSwitcher.css?ver=117cface7e67b977074060d2ad3bef67",
+  "otgsSwitcher.js": "js/otgsSwitcher.js?ver=9e0636e7a6b4de2a9c70436e3b901255",
+  "otgsPopoverTooltip.css": "css/otgsPopoverTooltip.css?ver=2d8e4ce7a41caae5016f94f4cbd64749",
+  "otgsPopoverTooltip.js": "js/otgsPopoverTooltip.js?ver=5d8b837c7162cc3ff00207280b8488b3",
+  "otgsTableStickyHeader.js": "js/otgsTableStickyHeader.js?ver=536393856ae27be0ce4cf34eeedca5e7"
+}

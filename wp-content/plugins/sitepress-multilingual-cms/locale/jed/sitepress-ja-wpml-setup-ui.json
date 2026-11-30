@@ -1,0 +1,1077 @@
+{
+   "domain": "messages",
+   "locale_data": {
+      "messages": {
+         "": {
+            "domain": "messages",
+            "plural_forms": "nplurals=1; plural=0;",
+            "lang": "ja"
+         },
+         "Connecting this subsite to the main site's account…": [
+            "このサブサイトをメインサイトのアカウントに接続しています…"
+         ],
+         "Retry now": [
+            "今すぐ再試行"
+         ],
+         "Use a separate account for this subsite": [
+            "このサブサイトには別のアカウントを使用する"
+         ],
+         "Select %s": [
+            "%s を選択"
+         ],
+         "From:": [
+            "翻訳元："
+         ],
+         "--Choose language--": [
+            "--言語を選択--"
+         ],
+         "to:": [
+            "翻訳先："
+         ],
+         "Set language pair(s) for Translator %s:": [
+            "翻訳者 %s の言語ペアを設定："
+         ],
+         "+ Add more language pairs for this translator": [
+            "+ この翻訳者に言語ペアを追加する"
+         ],
+         "First Name": [
+            "名"
+         ],
+         "Last Name": [
+            "姓"
+         ],
+         "Role": [
+            "権限グループ"
+         ],
+         "(required)": [
+            "(必須)"
+         ],
+         "Select a role for the user": [
+            "ユーザーの権限グループを選択してください"
+         ],
+         "Make sure that you have provided a correct email address e.g. name@domain.com": [
+            "正しいメールアドレス（例： name@domain.com）が入力されているか確認してください"
+         ],
+         "This field is required": [
+            "このフィールドは必須です"
+         ],
+         "A translator can be any WordPress role.": [
+            "翻訳者はどの WordPress 権限グループでも可能です。"
+         ],
+         "Username": [
+            "ユーザー名"
+         ],
+         "Email": [
+            "メールアドレス"
+         ],
+         "Search by name, username or email": [
+            "名前、ユーザー名、またはメールアドレスで検索"
+         ],
+         "Your site has a large number of users, please enter the exact username or email address.": [
+            "サイトのユーザー数が多いため、正確なユーザー名またはメールアドレスを入力してください。"
+         ],
+         "Cancel": [
+            "キャンセル"
+         ],
+         "Add Translation Manager": [
+            "翻訳マネージャーを追加"
+         ],
+         "user": [
+            "ユーザー"
+         ],
+         "Editor": [
+            "編集者"
+         ],
+         "Select an existing user and set them as Translation Manager": [
+            "既存のユーザーを選択して翻訳マネージャーに設定する"
+         ],
+         "Create a new user and set them as Translation Manager": [
+            "新規ユーザーを作成して翻訳マネージャーに設定する"
+         ],
+         "Add a Translation Manager": [
+            "翻訳マネージャーを追加"
+         ],
+         "Select an existing user and set as Translator": [
+            "既存のユーザーを選択して翻訳者に設定する"
+         ],
+         "Create a new user and set as Translator": [
+            "新規ユーザーを作成して翻訳者に設定する"
+         ],
+         "Set language pair(s)": [
+            "言語ペアを設定"
+         ],
+         "Previous": [
+            "戻る"
+         ],
+         "Save": [
+            "保存"
+         ],
+         "Add a Translator": [
+            "翻訳者を追加"
+         ],
+         "Edit language pair(s) for translator": [
+            "翻訳者の言語ペアを編集"
+         ],
+         "Name": [
+            "名前"
+         ],
+         "Language Pairs": [
+            "言語ペア"
+         ],
+         "You can translate to and from all languages": [
+            "すべての言語間で翻訳可能です"
+         ],
+         "Edit language pair(s)": [
+            "言語ペアを編集"
+         ],
+         "Delete language pair(s)": [
+            "言語ペアを削除"
+         ],
+         "Can translate to and from all languages": [
+            "すべての言語間で翻訳可能"
+         ],
+         "An error occurred. Please try again.": [
+            "エラーが発生しました。もう一度お試しください。"
+         ],
+         "WPML setup isn't working properly": [
+            "WPML セットアップが正常に動作していません"
+         ],
+         "Something interrupted the setup process.": [
+            "セットアッププロセスが中断されました。"
+         ],
+         "You can safely reset the wizard and try again.": [
+            "ウィザードをリセットして、もう一度やり直すことができます。"
+         ],
+         "Resetting…": [
+            "リセット中…"
+         ],
+         "Reset setup": [
+            "セットアップをリセット"
+         ],
+         "Need help?": [
+            "お困りですか？"
+         ],
+         "Contact support": [
+            "サポートに連絡"
+         ],
+         "Back to Step %1$s: %2$s": [
+            "ステップ %1$s に戻る： %2$s"
+         ],
+         "Available": [
+            "利用可能"
+         ],
+         "Not available": [
+            "利用不可"
+         ],
+         "Understands your site's topic, audience and tone": [
+            "サイトのトピック、オーディエンス、トーンを理解する"
+         ],
+         "Publish-ready quality, backed by our guarantee": [
+            "保証付きの、そのまま公開できる品質"
+         ],
+         "Review before publishing": [
+            "公開前にレビューする"
+         ],
+         "Pay once per page – only added words are charged": [
+            "ページごとに一度だけ支払い – 追加された単語のみが課金対象"
+         ],
+         "Per word, changes included": [
+            "単語あたり、変更を含む"
+         ],
+         "A legacy engine": [
+            "レガシーエンジン"
+         ],
+         "<button>Switch to a different engine</button> if you prefer — no quality guarantee and no free translation edits with other engines.": [
+            "ご希望の場合は<button>別のエンジンに切り替える</button>ことができます。ただし、他のエンジンでは品質保証はなく、翻訳の無料編集も利用できません。"
+         ],
+         "Your content will be translated by <strong>Private Translation Cloud (PTC)</strong>, WPML's own AI engine. PTC lets you translate the entire site automatically, in one click, offering free translation edits.": [
+            "コンテンツは WPML 独自の AI エンジンである <strong>Private Translation Cloud (PTC)</strong> によって翻訳されます。PTC を使用すると、ワンクリックでサイト全体を自動翻訳でき、翻訳の無料編集も可能です。"
+         ],
+         "Couldn't save — try again": [
+            "保存できませんでした。もう一度お試しください"
+         ],
+         "Your content will be translated by <strong>%s</strong>, a machine translation engine. You pay per word, including changes to content that's already translated.": [
+            "コンテンツは機械翻訳エンジン <strong>%s</strong> によって翻訳されます。翻訳済みのコンテンツへの変更を含め、単語ごとに課金されます。"
+         ],
+         "Switch to PTC": [
+            "PTC に切り替える"
+         ],
+         "Switch away from PTC?": [
+            "PTC から切り替えますか？"
+         ],
+         "DeepL, Google Translate or Microsoft Translator": [
+            "DeepL, Google Translate or Microsoft Translator"
+         ],
+         "Your engine now": [
+            "現在のエンジン"
+         ],
+         "Switch away from PTC": [
+            "PTC から切り替える"
+         ],
+         "Stay with PTC": [
+            "PTC を使い続ける"
+         ],
+         "Technical Details (for WPML Support)": [
+            "技術詳細 (WPML サポート用)"
+         ],
+         "Copied!": [
+            "コピーしました！"
+         ],
+         "Copy": [
+            "コピー"
+         ],
+         "Failed to enable AI Translation Step": [
+            "AI 翻訳ステップの有効化に失敗しました"
+         ],
+         "AI Translation Activation Failed": [
+            "AI 翻訳の有効化に失敗しました"
+         ],
+         "We could not load the AI translation setup. Try again, or skip this step for now.": [
+            "AI 翻訳のセットアップを読み込めませんでした。もう一度試すか、今はこのステップをスキップしてください。"
+         ],
+         "Try again": [
+            "再試行"
+         ],
+         "If it keeps failing, contact ": [
+            "失敗が続く場合は、以下にお問い合わせください： "
+         ],
+         "Please contact ": [
+            "以下より "
+         ],
+         "WPML Support": [
+            "WPML サポート"
+         ],
+         " and provide the technical details below (use the Copy button to copy them).": [
+            " に連絡し、以下の技術詳細を提供してください（「コピー」ボタンでコピーできます）。"
+         ],
+         "Publish without review": [
+            "レビューなしで公開する"
+         ],
+         "Translations go live immediately in the target language.": [
+            "翻訳は翻訳先言語ですぐに公開されます。"
+         ],
+         "Wait for review before publishing": [
+            "公開前にレビューを待つ"
+         ],
+         "Translations stay as drafts until a translation manager approves them.": [
+            "翻訳は翻訳マネージャーが承認するまで下書き状態のままになります。"
+         ],
+         "Recommended": [
+            "推奨"
+         ],
+         "For DeepL, Google, and Microsoft we recommend a human review to confirm they are correct. PTC provides Better Than Human Translations that understand context, so you can confidently skip the review process.": [
+            "DeepL、Google、Microsoft の場合は、正しさを確認するために人力レビューを推奨します。PTC はコンテキストを理解する人間以上の翻訳を提供するため、安心してレビュープロセスをスキップできます。"
+         ],
+         "Publish and mark for review": [
+            "公開してレビュー用にマークする"
+         ],
+         "Translations go live but appear in a \"needs review\" queue.": [
+            "翻訳は公開されますが、「レビューが必要」キューに表示されます。"
+         ],
+         "After auto-translation": [
+            "自動翻訳後"
+         ],
+         "What happens to content once %s has translated it.": [
+            "%s による翻訳後、コンテンツがどうなるか。"
+         ],
+         "Wait for review": [
+            "レビューを待つ"
+         ],
+         "%1$s (<strong>%2$s</strong>)": [
+            "%1$s (<strong>%2$s</strong>)"
+         ],
+         "What would you like to do when WPML finishes translating your content automatically?": [
+            "WPML がコンテンツの自動翻訳を完了したとき、どうしますか？"
+         ],
+         "Loading AI Translation...": [
+            "AI 翻訳を読み込み中..."
+         ],
+         "We couldn't save your AI translation context": [
+            "AI 翻訳のコンテキストを保存できませんでした"
+         ],
+         "Please edit a field to try again, or skip the AI translation setup.": [
+            "フィールドを編集して再試行するか、AI 翻訳のセットアップをスキップしてください。"
+         ],
+         "Are you sure?": [
+            "本当によろしいですか？"
+         ],
+         "Skipping this step means that you will not be able to automatically translate the entire site.": [
+            "このステップをスキップすると、サイト全体を自動翻訳することができなくなります。"
+         ],
+         "Yes, skip": [
+            "はい、スキップします"
+         ],
+         "No, enter the details": [
+            "いいえ、詳細を入力します"
+         ],
+         "%s file upload failed.": [
+            "%s のファイルアップロードに失敗しました。"
+         ],
+         "Flag": [
+            "国旗"
+         ],
+         "Flag file": [
+            "国旗ファイル"
+         ],
+         "You just added %s language. Next, select it as the site's default language or a translation language.": [
+            "%s 言語を追加しました。次に、それをサイトのデフォルト言語または翻訳言語として選択してください。"
+         ],
+         "Language added": [
+            "言語が追加されました"
+         ],
+         "The value \"%s\" already exists": [
+            "値「%s」は既に存在します"
+         ],
+         "Add a new language": [
+            "新しい言語を追加"
+         ],
+         "Create a country-specific language by choosing the general language from the list below. Then, choose the country it should be localized for.": [
+            "下のリストから一般的な言語を選択して、特定の国向けの言語を作成します。次に、ローカライズする国を選択してください。"
+         ],
+         "By choosing a combination that already exists in the database, WPML can help fill out the necessary fields. Read more about <AddingACustomLanguageLink />.": [
+            "データベースに既に存在する組み合わせを選択することで、WPML が必要なフィールドの入力を補助します。詳細は <AddingACustomLanguageLink /> をご覧ください。"
+         ],
+         "Cannot find?": [
+            "見つかりませんか？"
+         ],
+         "Click here": [
+            "ここをクリック"
+         ],
+         "The wrong format. It may contain only small letters and \"-\". E.g: \"fr\" , \"pt-br\", \"zh-hans\"": [
+            "形式が正しくありません。小文字と「-」のみ使用できます。例：「fr」、「pt-br」、「zh-hans」"
+         ],
+         "Language": [
+            "言語"
+         ],
+         "Location": [
+            "場所"
+         ],
+         "Code": [
+            "コード"
+         ],
+         "Flags must be:": [
+            "国旗の条件："
+         ],
+         "Automatic Translation will use the default behavior for this language": [
+            "自動翻訳はこの言語に対してデフォルトの動作を使用します"
+         ],
+         "Language mapping": [
+            "言語マッピング"
+         ],
+         "Use Automatic Translation default behavior": [
+            "自動翻訳のデフォルトの動作を使用する"
+         ],
+         "PNG, SVG, or JPG files": [
+            "PNG、SVG、または JPG ファイル"
+         ],
+         "Default locale": [
+            "デフォルトのロケール"
+         ],
+         "The wrong format. It may contain only small letters and \"_\". E.g: \"de\" , \"de_DE\", \"zh_Hant_TW\"": [
+            "形式が正しくありません。小文字と「_」のみ使用できます。例：「de」、「de_DE」、「zh_Hant_TW」"
+         ],
+         "hreflang": [
+            "hreflang"
+         ],
+         "18 x 12 pixels": [
+            "18 x 12 ピクセル"
+         ],
+         "Encode url?": [
+            "URL をエンコードしますか？"
+         ],
+         "NO": [
+            "いいえ"
+         ],
+         "YES": [
+            "はい"
+         ],
+         " (required)": [
+            " (必須)"
+         ],
+         "The name of your language as it will appear on your site's language switcher.": [
+            "サイトの言語スイッチャーに表示される言語名です。"
+         ],
+         "Please fill in the field": [
+            "フィールドを入力してください"
+         ],
+         "A unique value that identifies the language in the database and URL. Once saved, the language code cannot be changed.": [
+            "データベースおよび URL 内で言語を識別する一意の値です。一度保存すると、言語コードは変更できません。"
+         ],
+         "Save language": [
+            "言語を保存"
+         ],
+         "If your custom language is similar to an existing language, you can use the existing language's spellcheck and automatic translation. For example, if your custom language is Swiss-German, you can map to German as the language to use for spellcheck and automatic translation. If you don't map your custom language to an existing language, spellcheck and automatic translation features will be unavailable in that language.": [
+            "カスタム言語が既存の言語に似ている場合、既存の言語のスペルチェックや自動翻訳を使用できます。例えば、カスタム言語がスイスドイツ語の場合、ドイツ語にマッピングしてスペルチェックや自動翻訳を利用できます。既存の言語にマッピングしない場合、その言語ではスペルチェックや自動翻訳機能が利用できなくなります。"
+         ],
+         "The value WPML checks when loading translations from MO and PO files. The default locale is included in the filenames in your /wp-content/languages/ folder in your WordPress setup.": [
+            "MO および PO ファイルから翻訳を読み込む際に WPML が確認する値です。デフォルトのロケールは、WordPress セットアップの /wp-content/languages/ フォルダ内にあるファイル名に含まれています。"
+         ],
+         "Google uses the hreflang attribute to direct users to sites in their relevant language and location. Examples:": [
+            "Google は hreflang 属性を使用して、ユーザーを適切な言語と場所のサイトに誘導します。例："
+         ],
+         "All English-speaking users: en": [
+            "すべての英語ユーザー：en"
+         ],
+         "English for UK users: en-gb": [
+            "英国の英語ユーザー：en-gb"
+         ],
+         "English for US users: en-us": [
+            "米国の英語ユーザー：en-us"
+         ],
+         "Determines if URLs in this language are encoded or use ASCII characters (if unsure, leave it as \"No\").": [
+            "この言語の URL をエンコードするか、ASCII 文字を使用するかを決定します（不明な場合は「いいえ」のままにしてください）。"
+         ],
+         "adding a custom language": [
+            "カスタム言語の追加"
+         ],
+         "I will fix my server settings to display languages in directories later.": [
+            "ディレクトリに言語を表示するためのサーバー設定は後で修正します。"
+         ],
+         "We could not verify your server's URL-rewrite support.": [
+            "サーバーの URL リライト対応を確認できませんでした。"
+         ],
+         "Learn more about required server settings to display languages in directories": [
+            "ディレクトリに言語を表示するために必要なサーバー設定の詳細"
+         ],
+         "I will change the permalink structure later.": [
+            "パーマリンク構造は後で変更します。"
+         ],
+         "Languages in directories do not work with Plain permalinks.": [
+            "ディレクトリごとの言語は、基本パーマリンクでは機能しません。"
+         ],
+         "Choose a different structure in Settings > Permalinks.": [
+            "「設定」>「パーマリンク」で別の構造を選択してください。"
+         ],
+         "A different domain per language": [
+            "言語ごとに異なるドメイン"
+         ],
+         "This option is not yet available for Multisite installs": [
+            "このオプションはマルチサイトのインストールではまだ利用できません"
+         ],
+         "Learn more about required server settings to use a different domain per language": [
+            "言語ごとに異なるドメインを使用するために必要なサーバー設定の詳細"
+         ],
+         "Language name added as a parameter": [
+            "パラメータとして追加された言語名"
+         ],
+         "Learn more about Language URL Options": [
+            "言語 URL オプションの詳細"
+         ],
+         "My domains work. Continue without WPML's check.": [
+            "ドメインは機能しています。WPML のチェックを行わずに続行します。"
+         ],
+         "I will set up the domains for my secondary languages later.": [
+            "セカンダリ言語のドメイン設定は後で行います。"
+         ],
+         "Your server cannot convert international domain names. Enter the xn-- form of %s.": [
+            "お使いのサーバーは国際化ドメイン名を変換できません。%s の xn-- 形式を入力してください。"
+         ],
+         "This domain loads, but a firewall or CDN blocked WPML's check.": [
+            "このドメインは読み込まれますが、ファイアウォールまたは CDN によって WPML のチェックがブロックされました。"
+         ],
+         "This domain does not show this site.": [
+            "このドメインにはこのサイトが表示されていません。"
+         ],
+         "This address belongs to another site on this network.": [
+            "このアドレスは、このネットワーク上の別のサイトに属しています。"
+         ],
+         "WPML could not reach this domain.": [
+            "WPML はこのドメインにアクセスできませんでした。"
+         ],
+         "If you choose this, these URLs will open a sub-site: %s.": [
+            "これを選択すると、これらの URL によりサブサイトが開きます：%s。"
+         ],
+         "The domain you have entered is invalid.": [
+            "入力されたドメインは無効です。"
+         ],
+         "The domain you have entered must be unique.": [
+            "入力されたドメインは一意である必要があります。"
+         ],
+         "Please Note: Your site won't work in your secondary languages until this is successfully set up or you switch to a different URL option.": [
+            "注意：これが正常に設定されるか、別の URL オプションに切り替えるまで、サイトはセカンダリ言語で機能しません。"
+         ],
+         "How would you like to structure your site's URLs?": [
+            "サイトの URL をどのように構成しますか？"
+         ],
+         "Different languages in directories": [
+            "ディレクトリごとの異なる言語"
+         ],
+         "The URL rewrite is not configured in your server.": [
+            "サーバーで URL リライトが設定されていません。"
+         ],
+         "your pages": [
+            "固定ページ"
+         ],
+         "your posts": [
+            "投稿"
+         ],
+         "the Language Switcher settings": [
+            "言語スイッチャーの設定"
+         ],
+         "Need help? <a>Using WPML's Plus Icons to Translate Content</a>": [
+            "お困りですか？ <a>WPML のプラスアイコンを使用してコンテンツを翻訳する方法</a>"
+         ],
+         "To start translating, look for the \"plus\" icons that WPML introduces next to content lists and editors. Click the \"plus\" icon under each language to translate.": [
+            "翻訳を開始するには、WPML がコンテンツリストやエディタの横に表示する「プラス」アイコンを探してください。各言語の下にある「プラス」アイコンをクリックして翻訳します。"
+         ],
+         "Apply settings while proceeding to:": [
+            "設定を適用して次へ進む："
+         ],
+         "Translate your pages": [
+            "固定ページを翻訳する"
+         ],
+         "Translate your posts": [
+            "投稿を翻訳する"
+         ],
+         "%s will translate your whole site and keep new content translated from now on. You're charged per word, including later changes.": [
+            "%s がサイト全体を翻訳し、今後の新規コンテンツも翻訳された状態に保ちます。今後の変更を含め、単語あたりで課金されます。"
+         ],
+         "Private Translation Cloud (PTC) will translate your whole site and keep new content translated from now on. You pay once for what's translated — editing it afterward is free.": [
+            "Private Translation Cloud (PTC) がサイト全体を翻訳し、今後新しいコンテンツも翻訳された状態に保ちます。翻訳された分だけ一度支払えば、その後の編集は無料です。"
+         ],
+         "Automatic translation will translate your whole site and keep new content translated from now on.": [
+            "自動翻訳がサイト全体を翻訳し、今後の新規コンテンツも翻訳された状態に保ちます。"
+         ],
+         "the Translation Dashboard": [
+            "翻訳ダッシュボード"
+         ],
+         "Apply settings and start site's translation": [
+            "設定を適用してサイトの翻訳を開始する"
+         ],
+         "Start translating your site by visiting the <b>Translation Dashboard</b>.": [
+            "<b>翻訳ダッシュボード</b>にアクセスして、サイトの翻訳を開始してください。"
+         ],
+         "Apply settings and go to <b>Translation Dashboard</b>": [
+            "設定を適用して<b>翻訳ダッシュボード</b>へ移動する"
+         ],
+         "the WooCommerce Multilingual setup": [
+            "WooCommerce Multilingual のセットアップ"
+         ],
+         "%s will start translating your site now and keep new content translated from now on. Next, you'll set up your multilingual store. Your products start translating once you finish the WooCommerce Multilingual setup.": [
+            "%s がサイトの翻訳を今すぐ開始し、今後の新しいコンテンツも継続して翻訳します。次に、多言語ストアをセットアップします。WooCommerce Multilingual のセットアップが完了すると、商品の翻訳が開始されます。"
+         ],
+         "Private Translation Cloud (PTC) will start translating your site now and keep new content translated from now on. Next, you'll set up your multilingual store. Your products start translating once you finish the WooCommerce Multilingual setup. You pay once for what's translated. Editing it afterward is free.": [
+            "Private Translation Cloud (PTC) がサイトの翻訳を開始し、今後新しいコンテンツも翻訳された状態に保ちます。次に、多言語ストアのセットアップを行います。WooCommerce Multilingual のセットアップが完了すると、商品の翻訳が開始されます。翻訳された分だけ一度支払えば、その後の編集は無料です。"
+         ],
+         "Automatic translation will start translating your site now and keep new content translated from now on. Next, you'll set up your multilingual store. Your products start translating once you finish the WooCommerce Multilingual setup.": [
+            "自動翻訳がサイトの翻訳を今すぐ開始し、今後の新しいコンテンツも継続して翻訳します。次に、多言語ストアをセットアップします。WooCommerce Multilingual のセットアップが完了すると、商品の翻訳が開始されます。"
+         ],
+         "Continue to WooCommerce Multilingual Setup while translation begins": [
+            "翻訳を開始しながら WooCommerce Multilingual のセットアップに進む"
+         ],
+         "Next, you need to set up your multilingual store.": [
+            "次に、多言語ストアのセットアップが必要です。"
+         ],
+         "Apply settings and continue to WooCommerce Multilingual Setup": [
+            "設定を適用して WooCommerce Multilingual のセットアップに進む"
+         ],
+         "support forum": [
+            "サポートフォーラム"
+         ],
+         "There was a critical error setting up WPML. Please contact our <LinkToSupportForum /> to resolve it.": [
+            "WPML のセットアップ中に致命的なエラーが発生しました。解決するには <LinkToSupportForum /> に連絡してください。"
+         ],
+         "Hide error message": [
+            "エラーメッセージを隠す"
+         ],
+         "Show error message": [
+            "エラーメッセージを表示する"
+         ],
+         "Go back": [
+            "戻る"
+         ],
+         "Congratulations, your WPML setup is ready!": [
+            "おめでとうございます。WPML セットアップが完了しました！"
+         ],
+         "Apply your settings to make your site multilingual.": [
+            "設定を適用してサイトを多言語化しましょう。"
+         ],
+         "For language switcher customization and more language options, navigate to <a>Settings → Language Switchers</a>.": [
+            "言語スイッチャーのカスタマイズやその他の言語オプションについては、<a>設定 → 言語スイッチャー</a>に移動してください。"
+         ],
+         "When you're done with the setup, we recommend visiting <s>Settings → Language Switchers</s> for language switcher customization and more language options.": [
+            "セットアップが完了したら、言語スイッチャーのカスタマイズやその他の言語オプションについて、<s>設定 → 言語スイッチャー</s>を確認することをお勧めします。"
+         ],
+         "Your site's translation has started": [
+            "サイトの翻訳が開始されました"
+         ],
+         "Applying your setup choices": [
+            "セットアップの選択内容を適用中"
+         ],
+         "%s is translating your content. There's nothing else you need to do here.": [
+            "%s がコンテンツを翻訳しています。ここで行う操作はもうありません。"
+         ],
+         "PTC is translating your content. There's nothing else you need to do here.": [
+            "PTC がコンテンツを翻訳しています。ここで行うべき操作は他にありません。"
+         ],
+         "Your content is being translated. There's nothing else you need to do here.": [
+            "コンテンツを翻訳しています。ここで行う操作はもうありません。"
+         ],
+         "We're applying all your setup choices and preparing WPML. This is a one-time process.": [
+            "セットアップの選択内容をすべて適用し、WPML を準備しています。これは一度限りのプロセスです。"
+         ],
+         "Taking you to %s…": [
+            "%s に移動中…"
+         ],
+         "What are the languages of your site?": [
+            "サイトの言語は何ですか？"
+         ],
+         "Default language": [
+            "デフォルト言語"
+         ],
+         "What is the current language of your website?": [
+            "ウェブサイトの現在の言語は何ですか？"
+         ],
+         "Translation languages": [
+            "翻訳言語"
+         ],
+         "Which languages do you want to translate your site into?": [
+            "サイトをどの言語に翻訳したいですか？"
+         ],
+         "If you cannot find languages that you need in the list,": [
+            "リストに必要な言語が見つからない場合は、"
+         ],
+         "create a custom language": [
+            "カスタム言語を作成してください"
+         ],
+         "Already purchased WPML?": [
+            "既に WPML を購入済みですか？"
+         ],
+         "Enter your site key from your WPML account to receive automatic updates.": [
+            "自動更新を受け取るために、WPML アカウントのサイトキーを入力してください。"
+         ],
+         "Site key": [
+            "サイトキー"
+         ],
+         "Get a key for this site": [
+            "このサイトのキーを取得する"
+         ],
+         "If you don't have a WPML.org account or a valid subscription, %1$spurchase one%2$s to get automatic updates, full support, and a 30-day money-back guarantee.": [
+            "WPML.org アカウントまたは有効なサブスクリプションをお持ちでない場合は、%1$sこちらから購入%2$sして、自動更新、フルサポート、30日間の返金保証を受けてください。"
+         ],
+         "This site key is too short. A site key has 10 letters and numbers. Copy it again from your WPML account.": [
+            "このサイトキーは短すぎます。サイトキーは10文字の英数字です。WPML アカウントから再度コピーしてください。"
+         ],
+         "This site key is too long. A site key has 10 letters and numbers. Copy it again from your WPML account.": [
+            "このサイトキーは長すぎます。サイトキーは10文字の英数字です。WPML アカウントから再度コピーしてください。"
+         ],
+         "Error in activating plugin.": [
+            "プラグインの有効化中にエラーが発生しました。"
+         ],
+         "Error in installing plugin.": [
+            "プラグインのインストール中にエラーが発生しました。"
+         ],
+         "Some of your site will stay in one language": [
+            "サイトの一部が単一言語のままになります"
+         ],
+         "You are leaving out these components. Here is what you will not be able to translate:": [
+            "これらのコンポーネントを除外しています。翻訳できなくなるものは以下の通りです："
+         ],
+         "Go back and select them": [
+            "戻ってこれらを選択する"
+         ],
+         "Your site needs these WPML components": [
+            "サイトにはこれらの WPML コンポーネントが必要です"
+         ],
+         "Based on the theme and plugins running on your site, these WPML components are essential for making your site fully multilingual. Without them, many parts of your site will not translate correctly. They are all included with your WPML purchase.": [
+            "サイトで実行されているテーマやプラグインに基づき、これらの WPML コンポーネントはサイトを完全に多言語化するために不可欠です。これらがないと、サイトの多くの部分が正しく翻訳されません。これらはすべて WPML の購入に含まれています。"
+         ],
+         "Skip anyway": [
+            "とにかくスキップする"
+         ],
+         "Install without them": [
+            "これらを除いてインストールする"
+         ],
+         "Also send content statistics and your list of plugins and themes, to improve WPML and get maintenance alerts.": [
+            "WPML の改善およびメンテナンスアラートの受信のため、コンテンツ統計とプラグインおよびテーマのリストも送信する。"
+         ],
+         "Content statistics are counts: how many posts and pages you have, how much text, and how much of it is translated into each language. The content itself is never sent. The list of plugins and themes lets us warn you about known compatibility problems.": [
+            "コンテンツ統計とは、投稿や固定ページの件数、テキスト量、各言語に翻訳されている割合などの数値データです。コンテンツ自体が送信されることはありません。プラグインとテーマのリストにより、既知の互換性の問題について警告をお知らせできます。"
+         ],
+         "What WPML shares with wpml.org": [
+            "WPML が wpml.org と共有する情報"
+         ],
+         "WPML sends wpml.org your site's WPML version, setup and translation settings, so that your account, updates and support work.": [
+            "WPML は、アカウント、アップデート、サポートが適切に機能するよう、サイトの WPML バージョン、セットアップ、翻訳設定を wpml.org に送信します。"
+         ],
+         "Privacy and data usage policy": [
+            "プライバシーおよびデータ使用ポリシー"
+         ],
+         "Full details of the info we’re proposing to share": [
+            "共有を提案している情報の詳細"
+         ],
+         "How it works": [
+            "仕組み"
+         ],
+         "You select and submit what to translate.": [
+            "翻訳するものを選択して送信します。"
+         ],
+         "Costs": [
+            "料金"
+         ],
+         "Pay per translation job submitted.<br/>Each update or new content batch is a separate charge.": [
+            "送信された翻訳ジョブごとに支払います。<br/>更新や新しいコンテンツのバッチごとに個別の料金が発生します。"
+         ],
+         "Ideal for": [
+            "次のような場合に最適"
+         ],
+         "PTC (Private Translation Cloud) is WPML's own AI translation engine. It translates your entire site into every language you selected, in the background. You can edit any translation and exclude post types.": [
+            "PTC (Private Translation Cloud) は WPML 独自の AI 翻訳エンジンです。バックグラウンドで、選択したすべての言語にサイト全体を翻訳します。翻訳の編集や、特定の投稿タイプの除外も可能です。"
+         ],
+         "Pay once for total content translated.<br/><strong>Revisions are free</strong> — only extending content is charged.": [
+            "翻訳された総コンテンツ量に対して一度だけ支払います。<br/><strong>修正は無料</strong>です。追加されたコンテンツのみ課金されます。"
+         ],
+         "Included with PTC": [
+            "PTC に含まれる機能"
+         ],
+         "Only with PTC — not with %s": [
+            "PTC 限定 — %s では利用不可"
+         ],
+         "your current engine": [
+            "現在のエンジン"
+         ],
+         "%s translates your entire site into every language you selected, in the background. You can edit any translation and exclude post types.": [
+            "%s が選択したすべての言語にサイト全体をバックグラウンドで翻訳します。翻訳は自由に編集でき、投稿タイプを除外することも可能です。"
+         ],
+         "Charged per word, including changes to content that's already translated.": [
+            "翻訳済みのコンテンツへの変更を含め、単語あたりで課金されます。"
+         ],
+         "You choose what to translate, from the Translation Dashboard or with \"+\" next to each page. PTC translates it.": [
+            "翻訳ダッシュボードから、または各ページの横にある「+」から、翻訳するものを選択します。PTC がそれを翻訳します。"
+         ],
+         "Partial site translation": [
+            "サイトの部分翻訳"
+         ],
+         "Maximum control": [
+            "最大限のコントロール"
+         ],
+         "Quality without the work": [
+            "手間をかけずに高品質を実現"
+         ],
+         "You choose what to translate. You or your translators write each translation in the Advanced Translation Editor.": [
+            "翻訳するものを選択します。あなたまたはあなたの翻訳者が高度な翻訳エディタで各翻訳を作成します。"
+         ],
+         "No words used, unless you start from a machine translation in the editor.": [
+            "エディタ内で機械翻訳から開始しない限り、単語は消費されません。"
+         ],
+         "Your own translators": [
+            "専属の翻訳者"
+         ],
+         "Texts that need a human touch": [
+            "人手による作業が必要なテキスト"
+         ],
+         "PTC": [
+            "PTC"
+         ],
+         "PTC translates what you send. You review.": [
+            "PTC が送信されたものを翻訳します。あなたがレビューします。"
+         ],
+         "I translate": [
+            "自分で翻訳"
+         ],
+         "You or your translators write it.": [
+            "あなたまたはあなたの翻訳者が作成します。"
+         ],
+         "When you start a translation, who translates?": [
+            "翻訳を開始する際、誰が翻訳しますか？"
+         ],
+         "Who translates": [
+            "誰が翻訳するか"
+         ],
+         "Contact our support team for help": [
+            "サポートチームにお問い合わせください"
+         ],
+         "<LinkToTheDifferentWaysYouCanTranslateYourSite/> with choosing the best mode for your site.": [
+            "サイトに最適なモードを選択するために、<LinkToTheDifferentWaysYouCanTranslateYourSite/> をご覧ください。"
+         ],
+         "How would you like to translate your content?": [
+            "コンテンツをどのように翻訳しますか？"
+         ],
+         "Translate Everything Automatically": [
+            "すべてを自動翻訳する"
+         ],
+         "Translations always in sync": [
+            "翻訳を常に同期"
+         ],
+         "Full-site automatic translation needs AI translation set up.": [
+            "サイト全体の自動翻訳には AI 翻訳のセットアップが必要です。"
+         ],
+         "New and updated content translated automatically": [
+            "新規および更新されたコンテンツを自動的に翻訳"
+         ],
+         "Set up AI translation": [
+            "AI 翻訳をセットアップする"
+         ],
+         "Sites that publish often": [
+            "頻繁に公開するサイト"
+         ],
+         "All your languages at once": [
+            "すべての言語を一度に翻訳"
+         ],
+         "Translate Some: You Choose What to Translate": [
+            "一部を翻訳する：翻訳するものを選択"
+         ],
+         "Select this option": [
+            "このオプションを選択"
+         ],
+         "WPML uses the Advanced Translation Editor. You can change the editor later in WPML > Settings > Translation editor and method.": [
+            "WPML は高度な翻訳エディタを使用します。エディタは後から WPML > 設定 > 翻訳エディタと方法 で変更できます。"
+         ],
+         "Quality guarantee, bad translations refunded": [
+            "品質保証付き、質の低い翻訳は返金"
+         ],
+         "Can't decide?": [
+            "決められませんか？"
+         ],
+         "Pay once — revisions are free": [
+            "支払いは一度のみ — 修正は無料"
+         ],
+         "Known upfront costs": [
+            "前払いのコストを把握したい"
+         ],
+         "Publish-ready results, no review needed": [
+            "すぐに公開できる仕上がり、レビュー不要"
+         ],
+         "Marketing optimization based on your site and audience": [
+            "サイトと対象読者に合わせたマーケティングの最適化"
+         ],
+         "Calculate Translation Costs": [
+            "翻訳コストを計算する"
+         ],
+         "Review your site content and estimate the translation cost based on what you choose to translate.": [
+            "サイトのコンテンツを確認し、翻訳対象として選択したものに基づいて翻訳コストを見積もります。"
+         ],
+         "Connecting to Automatic Translation…": [
+            "自動翻訳に接続中…"
+         ],
+         "Before translating everything": [
+            "すべてを翻訳する前に"
+         ],
+         "You can continue without them. Nothing here stops the setup.": [
+            "これらがなくても続行できます。セットアップを妨げるものはありません。"
+         ],
+         "Translation Contributors": [
+            "翻訳コントリビューター"
+         ],
+         "Users of this site": [
+            "このサイトのユーザー"
+         ],
+         "You will choose or create new users of this WordPress site as the translators. You can also choose yourself. This allows you to set up a team of translators working in different language pairs.": [
+            "この WordPress サイトの既存ユーザーを選択するか、新規ユーザーを作成して翻訳者に指定します。自分自身を選択することも可能です。これにより、異なる言語ペアで作業する翻訳チームを編成できます。"
+         ],
+         "A professional translation service": [
+            "プロの翻訳サービス"
+         ],
+         "You have preselected %s to translate your content. Finish setting it up by entering the API token they provided to you.": [
+            "コンテンツの翻訳に %s が事前選択されています。提供された API トークンを入力して、セットアップを完了してください。"
+         ],
+         "WPML offers tight integration with over 70 translation services. You will choose the translation service that you prefer and enjoy a streamlined process for sending jobs and receiving completed translations.": [
+            "WPML は 70 以上の翻訳サービスと緊密に連携しています。お好みの翻訳サービスを選択し、ジョブの送信から完了した翻訳の受信まで、効率化されたプロセスを利用できます。"
+         ],
+         "Human Translation": [
+            "人力翻訳"
+         ],
+         "Besides the AI translation, you can translate yourself, add your own team of translators and use professional translation services.": [
+            "AI 翻訳のほかに、自分で翻訳したり、独自の翻訳チームを追加したり、プロの翻訳サービスを利用したりすることもできます。"
+         ],
+         "I'd like to set up human translation by:": [
+            "以下の方法で人力翻訳をセットアップする："
+         ],
+         "Only myself": [
+            "自分のみ"
+         ],
+         "You will be the sole translator for this site.": [
+            "あなたがこのサイトの唯一の翻訳者になります。"
+         ],
+         "A Translation Manager who will setup the translators for my site": [
+            "サイトの翻訳者をセットアップする翻訳マネージャー"
+         ],
+         "You will choose a user of this site and delegate the setup of translators to him/her. Choose this option when you are building a website for a client, who will set up translator users or choose a translation service.": [
+            "このサイトのユーザーを選択し、翻訳者のセットアップをそのユーザーに委任します。クライアントのためにウェブサイトを構築しており、クライアント自身が翻訳者ユーザーの設定や翻訳サービスの選択を行う場合に、このオプションを選択してください。"
+         ],
+         "Error: %s": [
+            "エラー： %s"
+         ],
+         "Authenticate": [
+            "認証する"
+         ],
+         "To send content and receive translations from <service_name />, enter the credentials you received from them.": [
+            "<service_name /> とコンテンツの送受信を行うには、提供された認証情報を入力してください。"
+         ],
+         "Need credentials? Contact <link_to_service />": [
+            "認証情報が必要ですか？ <link_to_service /> にお問い合わせください"
+         ],
+         "Success! You can start sending content to %s for translation after you finish the setup wizard.": [
+            "成功しました！セットアップウィザードの完了後、%s に翻訳用コンテンツを送信できるようになります。"
+         ],
+         "Choose a different one": [
+            "別のものを選択する"
+         ],
+         "The credentials are invalid. Please, try again.": [
+            "認証情報が無効です。もう一度お試しください。"
+         ],
+         "Choose a Translation Service": [
+            "翻訳サービスを選択"
+         ],
+         "Loading": [
+            "読み込み中"
+         ],
+         "A new language could not be added correctly": [
+            "新しい言語を正しく追加できませんでした"
+         ],
+         "The language could not be added.": [
+            "言語を追加できませんでした。"
+         ],
+         "WPML no longer offers this language. You can still add it as a custom language with the same code: use “create a custom language” under the language lists.": [
+            "WPML ではこの言語の提供を終了しました。言語リストの下にある「カスタム言語を作成」を使用して、同じコードのカスタム言語として追加できます。"
+         ],
+         "%1$s (%2$s)": [
+            "%1$s (%2$s)"
+         ],
+         "This site has content from before in this language. Add the language from WPML → Languages, which asks whether to bring that content back or start fresh.": [
+            "このサイトには、この言語で過去に作成されたコンテンツがあります。「WPML」→「言語」から言語を追加してください。そのコンテンツを復元するか新しくやり直すかを確認するメッセージが表示されます。"
+         ],
+         "Enter a language code.": [
+            "言語コードを入力してください。"
+         ],
+         "The language code can only contain letters, numbers, hyphens and underscores.": [
+            "言語コードには、半角英数字、ハイフン、アンダースコアのみ使用できます。"
+         ],
+         "The language code is too long.": [
+            "言語コードが長すぎます。"
+         ],
+         "The locale is not in a valid format, for example en_US.": [
+            "ロケールの形式が無効です（例：en_US）。"
+         ],
+         "Choose a language from the list.": [
+            "リストから言語を選択してください。"
+         ],
+         "This language needs a country. Choose one and try again.": [
+            "この言語には国を指定する必要があります。国を選択してもう一度お試しください。"
+         ],
+         "This language is not offered for that country. Choose another country.": [
+            "この言語はその国向けに提供されていません。別の国を選択してください。"
+         ],
+         "This language is no longer offered for that country. Choose another country.": [
+            "この言語はその国向けに提供されなくなりました。別の国を選択してください。"
+         ],
+         "This language is already on the site.": [
+            "この言語はすでにサイトに存在します。"
+         ],
+         "Another language already uses this language code. Choose a different code.": [
+            "別の言語がすでにこの言語コードを使用しています。別のコードを選択してください。"
+         ],
+         "Another language on the site already has this language and country. Choose a different country.": [
+            "サイト上の別の言語がすでにこの言語と国を使用しています。別の国を選択してください。"
+         ],
+         "A custom language on this site already uses this code. Add it again as a custom language with the same code.": [
+            "このサイトのカスタム言語がすでにこのコードを使用しています。同じコードのカスタム言語として再度追加してください。"
+         ],
+         "The language could not be saved. Please try again.": [
+            "言語を保存できませんでした。もう一度お試しください。"
+         ],
+         "Your products, product categories and checkout pages stay in one language, and you cannot sell in other currencies.": [
+            "商品、商品カテゴリー、チェックアウトページは1つの言語のままになり、他の通貨で販売することはできません。"
+         ],
+         "The content you enter in custom fields stays in one language.": [
+            "カスタムフィールドに入力したコンテンツは1つの言語のままになります。"
+         ],
+         "Texts that are not in posts or pages stay in one language. This includes your menus, widgets, and the texts that come from your theme and plugins.": [
+            "投稿や固定ページ以外のテキストは1つの言語のままになります。これにはメニュー、ウィジェット、テーマやプラグイン由来のテキストが含まれます。"
+         ],
+         "You cannot use different images and other media in each language.": [
+            "言語ごとに異なる画像やその他のメディアを使用することはできません。"
+         ],
+         "Your site cannot run in more than one language. WPML needs this component.": [
+            "サイトを複数の言語で運営することはできません。WPML にはこのコンポーネントが必要です。"
+         ],
+         "Some of your site content stays in one language without this component.": [
+            "このコンポーネントがないと、サイトコンテンツの一部が1つの言語のままになります。"
+         ],
+         "Languages": [
+            "言語"
+         ],
+         "URL Format": [
+            "URL フォーマット"
+         ],
+         "Register WPML": [
+            "WPML を登録する"
+         ],
+         "AI Translation": [
+            "AI 翻訳"
+         ],
+         "Skip the AI translation setup": [
+            "AI 翻訳のセットアップをスキップする"
+         ],
+         "Translation Mode": [
+            "翻訳モード"
+         ],
+         "Back to Translation Mode": [
+            "翻訳モードに戻る"
+         ],
+         "Support": [
+            "サポート"
+         ],
+         "Plugins": [
+            "プラグイン"
+         ],
+         "Finished": [
+            "完了"
+         ],
+         "Back": [
+            "戻る"
+         ],
+         "Continue": [
+            "続行"
+         ],
+         "Skip": [
+            "スキップ"
+         ],
+         "Install and activate": [
+            "インストールして有効化"
+         ],
+         "Finish": [
+            "完了"
+         ],
+         "WPML could not save your progress because the wizard state on the server is out of sync. Please reload this page and repeat the last step.": [
+            "サーバー上のウィザードの状態が同期されていないため、WPML は進捗を保存できませんでした。このページを再読み込みして、最後の手順をやり直してください。"
+         ],
+         "Search translation services": [
+            "翻訳サービスを検索"
+         ],
+         "Search": [
+            "検索"
+         ],
+         "Settings": [
+            "設定"
+         ],
+         "It’s not currently possible to connect a translation service when WPML is set to translate your site’s content automatically. To use a translation service, please change your translation mode on the <LinkToSettingsPage /> page.": [
+            "WPML がサイトコンテンツを自動的に翻訳するように設定されている場合、現在は翻訳サービスに接続できません。翻訳サービスを使用するには、<LinkToSettingsPage /> ページで翻訳モードを変更してください。"
+         ],
+         "Sort descending": [
+            "降順で並べ替え"
+         ],
+         "Sort ascending": [
+            "昇順で並べ替え"
+         ],
+         "Cancel sorting": [
+            "並べ替えを解除"
+         ],
+         "Documentation": [
+            "ドキュメント"
+         ],
+         "Activate": [
+            "有効化"
+         ],
+         "Description": [
+            "説明"
+         ],
+         "Ranking": [
+            "ランキング"
+         ],
+         "language URL directory and language name\u0004%1$s (%2$s)": [
+            "%1$s (%2$s)"
+         ]
+      }
+   }
+}

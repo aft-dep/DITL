@@ -1,0 +1,1077 @@
+{
+   "domain": "messages",
+   "locale_data": {
+      "messages": {
+         "": {
+            "domain": "messages",
+            "plural_forms": "nplurals=1; plural=0;",
+            "lang": "vi"
+         },
+         "Connecting this subsite to the main site's account…": [
+            "Đang kết nối trang con này với tài khoản của trang chính…"
+         ],
+         "Retry now": [
+            "Thử lại ngay"
+         ],
+         "Use a separate account for this subsite": [
+            "Sử dụng một tài khoản riêng cho trang con này"
+         ],
+         "Select %s": [
+            "Chọn %s"
+         ],
+         "From:": [
+            "Từ:"
+         ],
+         "--Choose language--": [
+            "--Chọn ngôn ngữ--"
+         ],
+         "to:": [
+            "đến:"
+         ],
+         "Set language pair(s) for Translator %s:": [
+            "Thiết lập (các) cặp ngôn ngữ cho Người dịch %s:"
+         ],
+         "+ Add more language pairs for this translator": [
+            "+ Thêm các cặp ngôn ngữ cho người dịch này"
+         ],
+         "First Name": [
+            "Tên"
+         ],
+         "Last Name": [
+            "Họ"
+         ],
+         "Role": [
+            "Vai trò"
+         ],
+         "(required)": [
+            "(bắt buộc)"
+         ],
+         "Select a role for the user": [
+            "Chọn một vai trò cho người dùng"
+         ],
+         "Make sure that you have provided a correct email address e.g. name@domain.com": [
+            "Đảm bảo rằng bạn đã cung cấp địa chỉ email chính xác, ví dụ: name@domain.com"
+         ],
+         "This field is required": [
+            "Trường này là bắt buộc"
+         ],
+         "A translator can be any WordPress role.": [
+            "Người dịch có thể là bất kỳ vai trò nào trong WordPress."
+         ],
+         "Username": [
+            "Tên người dùng"
+         ],
+         "Email": [
+            "Email"
+         ],
+         "Search by name, username or email": [
+            "Tìm kiếm theo tên, tên người dùng hoặc email"
+         ],
+         "Your site has a large number of users, please enter the exact username or email address.": [
+            "Trang web của bạn có số lượng người dùng lớn, vui lòng nhập chính xác tên người dùng hoặc địa chỉ email."
+         ],
+         "Cancel": [
+            "Hủy"
+         ],
+         "Add Translation Manager": [
+            "Thêm người quản lý dịch thuật"
+         ],
+         "user": [
+            "người dùng"
+         ],
+         "Editor": [
+            "Biên tập viên"
+         ],
+         "Select an existing user and set them as Translation Manager": [
+            "Chọn một người dùng hiện có và thiết lập họ làm Người quản lý dịch thuật"
+         ],
+         "Create a new user and set them as Translation Manager": [
+            "Tạo một người dùng mới và thiết lập họ làm Người quản lý dịch thuật"
+         ],
+         "Add a Translation Manager": [
+            "Thêm một người quản lý dịch thuật"
+         ],
+         "Select an existing user and set as Translator": [
+            "Chọn một người dùng hiện có và thiết lập làm Người dịch"
+         ],
+         "Create a new user and set as Translator": [
+            "Tạo một người dùng mới và thiết lập làm Người dịch"
+         ],
+         "Set language pair(s)": [
+            "Thiết lập (các) cặp ngôn ngữ"
+         ],
+         "Previous": [
+            "Quay lại"
+         ],
+         "Save": [
+            "Lưu"
+         ],
+         "Add a Translator": [
+            "Thêm một người dịch"
+         ],
+         "Edit language pair(s) for translator": [
+            "Chỉnh sửa (các) cặp ngôn ngữ cho người dịch"
+         ],
+         "Name": [
+            "Tên"
+         ],
+         "Language Pairs": [
+            "Cặp ngôn ngữ"
+         ],
+         "You can translate to and from all languages": [
+            "Bạn có thể dịch sang và từ tất cả các ngôn ngữ"
+         ],
+         "Edit language pair(s)": [
+            "Chỉnh sửa (các) cặp ngôn ngữ"
+         ],
+         "Delete language pair(s)": [
+            "Xóa (các) cặp ngôn ngữ"
+         ],
+         "Can translate to and from all languages": [
+            "Có thể dịch qua lại giữa tất cả ngôn ngữ"
+         ],
+         "An error occurred. Please try again.": [
+            "Đã xảy ra lỗi. Vui lòng thử lại."
+         ],
+         "WPML setup isn't working properly": [
+            "Thiết lập WPML không hoạt động bình thường"
+         ],
+         "Something interrupted the setup process.": [
+            "Có điều gì đó đã làm gián đoạn quá trình thiết lập."
+         ],
+         "You can safely reset the wizard and try again.": [
+            "Bạn có thể đặt lại trình hướng dẫn một cách an toàn và thử lại."
+         ],
+         "Resetting…": [
+            "Đang đặt lại…"
+         ],
+         "Reset setup": [
+            "Đặt lại thiết lập"
+         ],
+         "Need help?": [
+            "Cần hỗ trợ?"
+         ],
+         "Contact support": [
+            "Liên hệ hỗ trợ"
+         ],
+         "Back to Step %1$s: %2$s": [
+            "Quay lại Bước %1$s: %2$s"
+         ],
+         "Available": [
+            "Có sẵn"
+         ],
+         "Not available": [
+            "Không có sẵn"
+         ],
+         "Understands your site's topic, audience and tone": [
+            "Hiểu chủ đề, đối tượng và tông giọng của trang web"
+         ],
+         "Publish-ready quality, backed by our guarantee": [
+            "Chất lượng sẵn sàng để xuất bản, được đảm bảo bởi chúng tôi"
+         ],
+         "Review before publishing": [
+            "Đánh giá trước khi xuất bản"
+         ],
+         "Pay once per page – only added words are charged": [
+            "Trả phí một lần cho mỗi trang – chỉ tính phí các từ được thêm mới"
+         ],
+         "Per word, changes included": [
+            "Trên mỗi từ, bao gồm cả các thay đổi"
+         ],
+         "A legacy engine": [
+            "Một công cụ cũ"
+         ],
+         "<button>Switch to a different engine</button> if you prefer — no quality guarantee and no free translation edits with other engines.": [
+            "<button>Chuyển sang một công cụ khác</button> nếu bạn muốn — không có đảm bảo chất lượng và không chỉnh sửa bản dịch miễn phí với các công cụ khác."
+         ],
+         "Your content will be translated by <strong>Private Translation Cloud (PTC)</strong>, WPML's own AI engine. PTC lets you translate the entire site automatically, in one click, offering free translation edits.": [
+            "Nội dung của bạn sẽ được dịch bởi <strong>Private Translation Cloud (PTC)</strong>, công cụ AI riêng của WPML. PTC cho phép bạn dịch toàn bộ trang web tự động, chỉ với một cú nhấp chuột, cung cấp các chỉnh sửa bản dịch miễn phí."
+         ],
+         "Couldn't save — try again": [
+            "Không thể lưu — hãy thử lại"
+         ],
+         "Your content will be translated by <strong>%s</strong>, a machine translation engine. You pay per word, including changes to content that's already translated.": [
+            "Nội dung của bạn sẽ được dịch bởi <strong>%s</strong>, một công cụ dịch máy. Bạn trả phí theo mỗi từ, bao gồm cả các thay đổi đối với nội dung đã được dịch."
+         ],
+         "Switch to PTC": [
+            "Chuyển sang PTC"
+         ],
+         "Switch away from PTC?": [
+            "Ngừng sử dụng PTC?"
+         ],
+         "DeepL, Google Translate or Microsoft Translator": [
+            "DeepL, Google Translate hoặc Microsoft Translator"
+         ],
+         "Your engine now": [
+            "Công cụ hiện tại của bạn"
+         ],
+         "Switch away from PTC": [
+            "Ngừng sử dụng PTC"
+         ],
+         "Stay with PTC": [
+            "Tiếp tục dùng PTC"
+         ],
+         "Technical Details (for WPML Support)": [
+            "Chi tiết kỹ thuật (dành cho Hỗ trợ WPML)"
+         ],
+         "Copied!": [
+            "Đã sao chép!"
+         ],
+         "Copy": [
+            "Sao chép"
+         ],
+         "Failed to enable AI Translation Step": [
+            "Không thể bật Bước dịch thuật AI"
+         ],
+         "AI Translation Activation Failed": [
+            "Kích hoạt dịch thuật AI thất bại"
+         ],
+         "We could not load the AI translation setup. Try again, or skip this step for now.": [
+            "Chúng tôi không thể tải thiết lập dịch thuật AI. Hãy thử lại hoặc tạm thời bỏ qua bước này."
+         ],
+         "Try again": [
+            "Thử lại"
+         ],
+         "If it keeps failing, contact ": [
+            "Nếu vẫn tiếp tục thất bại, hãy liên hệ với "
+         ],
+         "Please contact ": [
+            "Vui lòng liên hệ "
+         ],
+         "WPML Support": [
+            "Hỗ trợ WPML"
+         ],
+         " and provide the technical details below (use the Copy button to copy them).": [
+            " và cung cấp các chi tiết kỹ thuật bên dưới (sử dụng nút Sao chép để sao chép chúng)."
+         ],
+         "Publish without review": [
+            "Xuất bản mà không cần đánh giá"
+         ],
+         "Translations go live immediately in the target language.": [
+            "Các bản dịch sẽ hiển thị ngay lập tức ở ngôn ngữ đích."
+         ],
+         "Wait for review before publishing": [
+            "Chờ đánh giá trước khi xuất bản"
+         ],
+         "Translations stay as drafts until a translation manager approves them.": [
+            "Các bản dịch sẽ ở dạng bản nháp cho đến khi người quản lý dịch thuật phê duyệt."
+         ],
+         "Recommended": [
+            "Được khuyến nghị"
+         ],
+         "For DeepL, Google, and Microsoft we recommend a human review to confirm they are correct. PTC provides Better Than Human Translations that understand context, so you can confidently skip the review process.": [
+            "Đối với DeepL, Google và Microsoft, chúng tôi khuyên bạn nên đánh giá bởi con người để xác nhận chúng chính xác. PTC cung cấp các bản dịch tốt hơn con người và hiểu rõ ngữ cảnh, vì vậy bạn có thể tự tin bỏ qua quá trình đánh giá."
+         ],
+         "Publish and mark for review": [
+            "Xuất bản và đánh dấu để đánh giá"
+         ],
+         "Translations go live but appear in a \"needs review\" queue.": [
+            "Các bản dịch sẽ hiển thị nhưng xuất hiện trong hàng đợi “cần đánh giá”."
+         ],
+         "After auto-translation": [
+            "Sau khi tự động dịch"
+         ],
+         "What happens to content once %s has translated it.": [
+            "Điều gì xảy ra với nội dung sau khi %s dịch xong."
+         ],
+         "Wait for review": [
+            "Chờ đánh giá"
+         ],
+         "%1$s (<strong>%2$s</strong>)": [
+            "%1$s (<strong>%2$s</strong>)"
+         ],
+         "What would you like to do when WPML finishes translating your content automatically?": [
+            "Bạn muốn làm gì khi WPML hoàn tất việc dịch nội dung của bạn một cách tự động?"
+         ],
+         "Loading AI Translation...": [
+            "Đang tải dịch thuật AI..."
+         ],
+         "We couldn't save your AI translation context": [
+            "Chúng tôi không thể lưu ngữ cảnh dịch thuật AI của bạn"
+         ],
+         "Please edit a field to try again, or skip the AI translation setup.": [
+            "Vui lòng chỉnh sửa một trường để thử lại, hoặc bỏ qua thiết lập dịch thuật AI."
+         ],
+         "Are you sure?": [
+            "Bạn có chắc chắn không?"
+         ],
+         "Skipping this step means that you will not be able to automatically translate the entire site.": [
+            "Bỏ qua bước này có nghĩa là bạn sẽ không thể dịch tự động toàn bộ trang web."
+         ],
+         "Yes, skip": [
+            "Có, bỏ qua"
+         ],
+         "No, enter the details": [
+            "Không, hãy nhập chi tiết"
+         ],
+         "%s file upload failed.": [
+            "Tải tệp %s lên thất bại."
+         ],
+         "Flag": [
+            "Cờ"
+         ],
+         "Flag file": [
+            "Tệp hình cờ"
+         ],
+         "You just added %s language. Next, select it as the site's default language or a translation language.": [
+            "Bạn vừa thêm ngôn ngữ %s. Tiếp theo, hãy chọn nó làm ngôn ngữ mặc định của trang web hoặc một ngôn ngữ dịch."
+         ],
+         "Language added": [
+            "Đã thêm ngôn ngữ"
+         ],
+         "The value \"%s\" already exists": [
+            "Giá trị “%s” đã tồn tại"
+         ],
+         "Add a new language": [
+            "Thêm một ngôn ngữ mới"
+         ],
+         "Create a country-specific language by choosing the general language from the list below. Then, choose the country it should be localized for.": [
+            "Tạo một ngôn ngữ dành riêng cho quốc gia bằng cách chọn ngôn ngữ chung từ danh sách bên dưới. Sau đó, chọn quốc gia mà ngôn ngữ đó sẽ được bản địa hóa."
+         ],
+         "By choosing a combination that already exists in the database, WPML can help fill out the necessary fields. Read more about <AddingACustomLanguageLink />.": [
+            "Bằng cách chọn một tổ hợp đã tồn tại trong cơ sở dữ liệu, WPML có thể giúp điền các trường cần thiết. Đọc thêm về <AddingACustomLanguageLink />."
+         ],
+         "Cannot find?": [
+            "Không tìm thấy?"
+         ],
+         "Click here": [
+            "Nhấp vào đây"
+         ],
+         "The wrong format. It may contain only small letters and \"-\". E.g: \"fr\" , \"pt-br\", \"zh-hans\"": [
+            "Định dạng sai. Nó chỉ có thể chứa các chữ cái thường và dấu “-”. Ví dụ: “fr”, “pt-br”, “zh-hans”"
+         ],
+         "Language": [
+            "Ngôn ngữ"
+         ],
+         "Location": [
+            "Vị trí"
+         ],
+         "Code": [
+            "Mã"
+         ],
+         "Flags must be:": [
+            "Cờ phải là:"
+         ],
+         "Automatic Translation will use the default behavior for this language": [
+            "Dịch tự động sẽ sử dụng hành vi mặc định cho ngôn ngữ này"
+         ],
+         "Language mapping": [
+            "Ánh xạ ngôn ngữ"
+         ],
+         "Use Automatic Translation default behavior": [
+            "Sử dụng hành vi mặc định của dịch tự động"
+         ],
+         "PNG, SVG, or JPG files": [
+            "Các tệp PNG, SVG, hoặc JPG"
+         ],
+         "Default locale": [
+            "Locale mặc định"
+         ],
+         "The wrong format. It may contain only small letters and \"_\". E.g: \"de\" , \"de_DE\", \"zh_Hant_TW\"": [
+            "Định dạng sai. Nó chỉ có thể chứa các chữ cái thường và dấu “_”. Ví dụ: “de”, “de_DE”, “zh_Hant_TW”"
+         ],
+         "hreflang": [
+            "hreflang"
+         ],
+         "18 x 12 pixels": [
+            "18 x 12 pixel"
+         ],
+         "Encode url?": [
+            "Mã hóa URL?"
+         ],
+         "NO": [
+            "KHÔNG"
+         ],
+         "YES": [
+            "CÓ"
+         ],
+         " (required)": [
+            " (bắt buộc)"
+         ],
+         "The name of your language as it will appear on your site's language switcher.": [
+            "Tên ngôn ngữ của bạn như nó sẽ xuất hiện trên bộ chuyển đổi ngôn ngữ của trang web."
+         ],
+         "Please fill in the field": [
+            "Vui lòng điền vào trường này"
+         ],
+         "A unique value that identifies the language in the database and URL. Once saved, the language code cannot be changed.": [
+            "Một giá trị duy nhất xác định ngôn ngữ trong cơ sở dữ liệu và URL. Sau khi đã lưu, mã ngôn ngữ không thể thay đổi."
+         ],
+         "Save language": [
+            "Lưu ngôn ngữ"
+         ],
+         "If your custom language is similar to an existing language, you can use the existing language's spellcheck and automatic translation. For example, if your custom language is Swiss-German, you can map to German as the language to use for spellcheck and automatic translation. If you don't map your custom language to an existing language, spellcheck and automatic translation features will be unavailable in that language.": [
+            "Nếu ngôn ngữ tùy chỉnh của bạn tương tự như một ngôn ngữ hiện có, bạn có thể sử dụng tính năng kiểm tra chính tả và dịch tự động của ngôn ngữ hiện có đó. Ví dụ: nếu ngôn ngữ tùy chỉnh của bạn là tiếng Đức-Thụy Sĩ, bạn có thể ánh xạ sang tiếng Đức làm ngôn ngữ để sử dụng cho việc kiểm tra chính tả và dịch tự động. Nếu bạn không ánh xạ ngôn ngữ tùy chỉnh của mình với một ngôn ngữ hiện có, các tính năng kiểm tra chính tả và dịch tự động sẽ không khả dụng trong ngôn ngữ đó."
+         ],
+         "The value WPML checks when loading translations from MO and PO files. The default locale is included in the filenames in your /wp-content/languages/ folder in your WordPress setup.": [
+            "Giá trị mà WPML kiểm tra khi tải các bản dịch từ các tệp MO và PO. Locale mặc định được bao gồm trong tên tệp trong thư mục /wp-content/languages/ trong cài đặt WordPress của bạn."
+         ],
+         "Google uses the hreflang attribute to direct users to sites in their relevant language and location. Examples:": [
+            "Google sử dụng thuộc tính hreflang để hướng người dùng đến các trang web bằng ngôn ngữ và vị trí phù hợp của họ. Ví dụ:"
+         ],
+         "All English-speaking users: en": [
+            "Tất cả người dùng nói tiếng Anh: en"
+         ],
+         "English for UK users: en-gb": [
+            "Tiếng Anh cho người dùng tại Vương quốc Anh: en-gb"
+         ],
+         "English for US users: en-us": [
+            "Tiếng Anh cho người dùng tại Hoa Kỳ: en-us"
+         ],
+         "Determines if URLs in this language are encoded or use ASCII characters (if unsure, leave it as \"No\").": [
+            "Xác định xem các URL bằng ngôn ngữ này có được mã hóa hay sử dụng các ký tự ASCII (nếu không chắc chắn, hãy để là “Không”)."
+         ],
+         "adding a custom language": [
+            "thêm một ngôn ngữ tùy chỉnh"
+         ],
+         "I will fix my server settings to display languages in directories later.": [
+            "Tôi sẽ sửa các cài đặt máy chủ để hiển thị ngôn ngữ trong các thư mục sau."
+         ],
+         "We could not verify your server's URL-rewrite support.": [
+            "Chúng tôi không thể xác minh hỗ trợ ghi lại URL (URL-rewrite) của máy chủ của bạn."
+         ],
+         "Learn more about required server settings to display languages in directories": [
+            "Tìm hiểu thêm về các cài đặt máy chủ bắt buộc để hiển thị ngôn ngữ trong các thư mục"
+         ],
+         "I will change the permalink structure later.": [
+            "Tôi sẽ thay đổi cấu trúc đường dẫn tĩnh sau."
+         ],
+         "Languages in directories do not work with Plain permalinks.": [
+            "Các ngôn ngữ khác nhau trong thư mục không hoạt động với cấu trúc đường dẫn tĩnh Cơ bản."
+         ],
+         "Choose a different structure in Settings > Permalinks.": [
+            "Chọn một cấu trúc khác trong Cài đặt > Đường dẫn tĩnh."
+         ],
+         "A different domain per language": [
+            "Một tên miền khác nhau cho mỗi ngôn ngữ"
+         ],
+         "This option is not yet available for Multisite installs": [
+            "Tùy chọn này chưa khả dụng cho các bản cài đặt Multisite"
+         ],
+         "Learn more about required server settings to use a different domain per language": [
+            "Tìm hiểu thêm về các cài đặt máy chủ bắt buộc để sử dụng một tên miền khác nhau cho mỗi ngôn ngữ"
+         ],
+         "Language name added as a parameter": [
+            "Tên ngôn ngữ được thêm làm tham số"
+         ],
+         "Learn more about Language URL Options": [
+            "Tìm hiểu thêm về các tùy chọn URL ngôn ngữ"
+         ],
+         "My domains work. Continue without WPML's check.": [
+            "Tên miền của tôi hoạt động. Tiếp tục mà không cần WPML kiểm tra."
+         ],
+         "I will set up the domains for my secondary languages later.": [
+            "Tôi sẽ thiết lập các tên miền cho các ngôn ngữ phụ của mình sau."
+         ],
+         "Your server cannot convert international domain names. Enter the xn-- form of %s.": [
+            "Máy chủ của bạn không thể chuyển đổi tên miền quốc tế. Nhập dạng xn-- của %s."
+         ],
+         "This domain loads, but a firewall or CDN blocked WPML's check.": [
+            "Tên miền này tải được, nhưng tường lửa hoặc CDN đã chặn kiểm tra của WPML."
+         ],
+         "This domain does not show this site.": [
+            "Tên miền này không hiển thị trang web này."
+         ],
+         "This address belongs to another site on this network.": [
+            "Địa chỉ này thuộc về một trang web khác trong mạng này."
+         ],
+         "WPML could not reach this domain.": [
+            "WPML không thể kết nối tới tên miền này."
+         ],
+         "If you choose this, these URLs will open a sub-site: %s.": [
+            "Nếu bạn chọn tùy chọn này, các URL sau sẽ mở một trang web con: %s."
+         ],
+         "The domain you have entered is invalid.": [
+            "Tên miền bạn đã nhập không hợp lệ."
+         ],
+         "The domain you have entered must be unique.": [
+            "Tên miền bạn đã nhập phải là duy nhất."
+         ],
+         "Please Note: Your site won't work in your secondary languages until this is successfully set up or you switch to a different URL option.": [
+            "Lưu ý: Trang web của bạn sẽ không hoạt động bằng các ngôn ngữ phụ cho đến khi việc này được thiết lập thành công hoặc bạn chuyển sang một tùy chọn URL khác."
+         ],
+         "How would you like to structure your site's URLs?": [
+            "Bạn muốn cấu trúc các URL trang web của mình như thế nào?"
+         ],
+         "Different languages in directories": [
+            "Các ngôn ngữ khác nhau trong thư mục"
+         ],
+         "The URL rewrite is not configured in your server.": [
+            "Việc ghi lại URL không được cấu hình trong máy chủ của bạn."
+         ],
+         "your pages": [
+            "các trang của bạn"
+         ],
+         "your posts": [
+            "các bài viết của bạn"
+         ],
+         "the Language Switcher settings": [
+            "cài đặt Bộ chuyển đổi ngôn ngữ"
+         ],
+         "Need help? <a>Using WPML's Plus Icons to Translate Content</a>": [
+            "Cần hỗ trợ? <a>Sử dụng các biểu tượng dấu cộng của WPML để dịch nội dung</a>"
+         ],
+         "To start translating, look for the \"plus\" icons that WPML introduces next to content lists and editors. Click the \"plus\" icon under each language to translate.": [
+            "Để bắt đầu dịch, hãy tìm các biểu tượng “dấu cộng” mà WPML hiển thị bên cạnh danh sách nội dung và trình soạn thảo. Nhấp vào biểu tượng “dấu cộng” dưới mỗi ngôn ngữ để dịch."
+         ],
+         "Apply settings while proceeding to:": [
+            "Áp dụng cài đặt trong khi tiến hành đến:"
+         ],
+         "Translate your pages": [
+            "Dịch các trang của bạn"
+         ],
+         "Translate your posts": [
+            "Dịch các bài viết của bạn"
+         ],
+         "%s will translate your whole site and keep new content translated from now on. You're charged per word, including later changes.": [
+            "%s sẽ dịch toàn bộ trang web của bạn và tiếp tục dịch nội dung mới kể từ bây giờ. Bạn bị tính phí theo mỗi từ, bao gồm cả những thay đổi sau này."
+         ],
+         "Private Translation Cloud (PTC) will translate your whole site and keep new content translated from now on. You pay once for what's translated — editing it afterward is free.": [
+            "Private Translation Cloud (PTC) sẽ dịch toàn bộ trang web của bạn và duy trì việc dịch các nội dung mới từ nay về sau. Bạn chỉ trả tiền một lần cho những gì được dịch — việc chỉnh sửa sau đó là miễn phí."
+         ],
+         "Automatic translation will translate your whole site and keep new content translated from now on.": [
+            "Dịch tự động sẽ dịch toàn bộ trang web của bạn và tiếp tục dịch nội dung mới kể từ bây giờ."
+         ],
+         "the Translation Dashboard": [
+            "Bảng điều khiển dịch thuật"
+         ],
+         "Apply settings and start site's translation": [
+            "Áp dụng cài đặt và bắt đầu dịch trang web"
+         ],
+         "Start translating your site by visiting the <b>Translation Dashboard</b>.": [
+            "Bắt đầu dịch trang web của bạn bằng cách truy cập <b>Bảng điều khiển dịch thuật</b>."
+         ],
+         "Apply settings and go to <b>Translation Dashboard</b>": [
+            "Áp dụng cài đặt và đi tới <b>Bảng điều khiển dịch thuật</b>"
+         ],
+         "the WooCommerce Multilingual setup": [
+            "thiết lập WooCommerce Multilingual"
+         ],
+         "%s will start translating your site now and keep new content translated from now on. Next, you'll set up your multilingual store. Your products start translating once you finish the WooCommerce Multilingual setup.": [
+            "%s sẽ bắt đầu dịch trang web của bạn ngay bây giờ và tiếp tục dịch nội dung mới kể từ bây giờ. Tiếp theo, bạn sẽ thiết lập cửa hàng đa ngôn ngữ của mình. Các sản phẩm của bạn bắt đầu được dịch sau khi bạn hoàn tất thiết lập WooCommerce Multilingual."
+         ],
+         "Private Translation Cloud (PTC) will start translating your site now and keep new content translated from now on. Next, you'll set up your multilingual store. Your products start translating once you finish the WooCommerce Multilingual setup. You pay once for what's translated. Editing it afterward is free.": [
+            "Private Translation Cloud (PTC) sẽ bắt đầu dịch trang web của bạn ngay bây giờ và duy trì việc dịch các nội dung mới từ nay về sau. Tiếp theo, bạn sẽ thiết lập cửa hàng đa ngôn ngữ của mình. Các sản phẩm của bạn sẽ bắt đầu được dịch sau khi bạn hoàn thành thiết lập WooCommerce Multilingual. Bạn chỉ trả tiền một lần cho những gì được dịch. Việc chỉnh sửa sau đó là miễn phí."
+         ],
+         "Automatic translation will start translating your site now and keep new content translated from now on. Next, you'll set up your multilingual store. Your products start translating once you finish the WooCommerce Multilingual setup.": [
+            "Dịch tự động sẽ bắt đầu dịch trang web của bạn ngay bây giờ và tiếp tục dịch nội dung mới kể từ bây giờ. Tiếp theo, bạn sẽ thiết lập cửa hàng đa ngôn ngữ của mình. Các sản phẩm của bạn bắt đầu được dịch sau khi bạn hoàn tất thiết lập WooCommerce Multilingual."
+         ],
+         "Continue to WooCommerce Multilingual Setup while translation begins": [
+            "Tiếp tục thiết lập WooCommerce Multilingual trong khi quá trình dịch bắt đầu"
+         ],
+         "Next, you need to set up your multilingual store.": [
+            "Tiếp theo, bạn cần thiết lập cửa hàng đa ngôn ngữ của mình."
+         ],
+         "Apply settings and continue to WooCommerce Multilingual Setup": [
+            "Áp dụng cài đặt và tiếp tục thiết lập WooCommerce Multilingual"
+         ],
+         "support forum": [
+            "diễn đàn hỗ trợ"
+         ],
+         "There was a critical error setting up WPML. Please contact our <LinkToSupportForum /> to resolve it.": [
+            "Đã xảy ra lỗi nghiêm trọng khi thiết lập WPML. Vui lòng liên hệ với <LinkToSupportForum /> của chúng tôi để giải quyết."
+         ],
+         "Hide error message": [
+            "Ẩn thông báo lỗi"
+         ],
+         "Show error message": [
+            "Hiển thị thông báo lỗi"
+         ],
+         "Go back": [
+            "Quay lại"
+         ],
+         "Congratulations, your WPML setup is ready!": [
+            "Chúc mừng, thiết lập WPML của bạn đã sẵn sàng!"
+         ],
+         "Apply your settings to make your site multilingual.": [
+            "Áp dụng các cài đặt của bạn để làm cho trang web của bạn trở nên đa ngôn ngữ."
+         ],
+         "For language switcher customization and more language options, navigate to <a>Settings → Language Switchers</a>.": [
+            "Để tùy chỉnh bộ chuyển đổi ngôn ngữ và thêm các tùy chọn ngôn ngữ khác, hãy điều hướng đến <a>Cài đặt → Bộ chuyển đổi ngôn ngữ</a>."
+         ],
+         "When you're done with the setup, we recommend visiting <s>Settings → Language Switchers</s> for language switcher customization and more language options.": [
+            "Khi bạn hoàn tất thiết lập, chúng tôi khuyên bạn nên truy cập <s>Cài đặt → Bộ chuyển đổi ngôn ngữ</s> để tùy chỉnh bộ chuyển đổi ngôn ngữ và các tùy chọn ngôn ngữ khác."
+         ],
+         "Your site's translation has started": [
+            "Quá trình dịch trang web của bạn đã bắt đầu"
+         ],
+         "Applying your setup choices": [
+            "Đang áp dụng các lựa chọn thiết lập của bạn"
+         ],
+         "%s is translating your content. There's nothing else you need to do here.": [
+            "%s đang dịch nội dung của bạn. Bạn không cần làm gì thêm ở đây."
+         ],
+         "PTC is translating your content. There's nothing else you need to do here.": [
+            "PTC đang dịch nội dung của bạn. Bạn không cần phải làm gì thêm ở đây."
+         ],
+         "Your content is being translated. There's nothing else you need to do here.": [
+            "Nội dung của bạn đang được dịch. Bạn không cần làm gì thêm ở đây."
+         ],
+         "We're applying all your setup choices and preparing WPML. This is a one-time process.": [
+            "Chúng tôi đang áp dụng tất cả các lựa chọn thiết lập của bạn và chuẩn bị WPML. Đây là quy trình chỉ thực hiện một lần."
+         ],
+         "Taking you to %s…": [
+            "Đang đưa bạn đến %s…"
+         ],
+         "What are the languages of your site?": [
+            "Các ngôn ngữ trên trang web của bạn là gì?"
+         ],
+         "Default language": [
+            "Ngôn ngữ mặc định"
+         ],
+         "What is the current language of your website?": [
+            "Ngôn ngữ hiện tại của trang web của bạn là gì?"
+         ],
+         "Translation languages": [
+            "Ngôn ngữ dịch"
+         ],
+         "Which languages do you want to translate your site into?": [
+            "Bạn muốn dịch trang web của mình sang những ngôn ngữ nào?"
+         ],
+         "If you cannot find languages that you need in the list,": [
+            "Nếu bạn không thể tìm thấy các ngôn ngữ mình cần trong danh sách,"
+         ],
+         "create a custom language": [
+            "tạo một ngôn ngữ tùy chỉnh"
+         ],
+         "Already purchased WPML?": [
+            "Đã mua WPML?"
+         ],
+         "Enter your site key from your WPML account to receive automatic updates.": [
+            "Nhập khóa trang web từ tài khoản WPML của bạn để nhận các bản cập nhật tự động."
+         ],
+         "Site key": [
+            "Khóa trang web"
+         ],
+         "Get a key for this site": [
+            "Lấy khóa cho trang web này"
+         ],
+         "If you don't have a WPML.org account or a valid subscription, %1$spurchase one%2$s to get automatic updates, full support, and a 30-day money-back guarantee.": [
+            "Nếu bạn không có tài khoản WPML.org hoặc gói đăng ký hợp lệ, hãy %1$smua một gói%2$s để nhận các bản cập nhật tự động, hỗ trợ đầy đủ và đảm bảo hoàn tiền trong 30 ngày."
+         ],
+         "This site key is too short. A site key has 10 letters and numbers. Copy it again from your WPML account.": [
+            "Khóa trang web này quá ngắn. Một khóa trang web có 10 chữ cái và số. Hãy sao chép lại từ tài khoản WPML của bạn."
+         ],
+         "This site key is too long. A site key has 10 letters and numbers. Copy it again from your WPML account.": [
+            "Khóa trang web này quá dài. Một khóa trang web có 10 chữ cái và số. Hãy sao chép lại từ tài khoản WPML của bạn."
+         ],
+         "Error in activating plugin.": [
+            "Lỗi khi kích hoạt plugin."
+         ],
+         "Error in installing plugin.": [
+            "Lỗi khi cài đặt plugin."
+         ],
+         "Some of your site will stay in one language": [
+            "Một phần trang web của bạn sẽ vẫn ở một ngôn ngữ"
+         ],
+         "You are leaving out these components. Here is what you will not be able to translate:": [
+            "Bạn đang bỏ qua các thành phần này. Đây là những gì bạn sẽ không thể dịch:"
+         ],
+         "Go back and select them": [
+            "Quay lại và chọn chúng"
+         ],
+         "Your site needs these WPML components": [
+            "Trang web của bạn cần các thành phần WPML này"
+         ],
+         "Based on the theme and plugins running on your site, these WPML components are essential for making your site fully multilingual. Without them, many parts of your site will not translate correctly. They are all included with your WPML purchase.": [
+            "Dựa trên giao diện và các plugin đang chạy trên trang web của bạn, các thành phần WPML này là thiết yếu để làm cho trang web của bạn hoàn toàn đa ngôn ngữ. Nếu không có chúng, nhiều phần của trang web sẽ không được dịch chính xác. Tất cả chúng đều được bao gồm trong gói mua WPML của bạn."
+         ],
+         "Skip anyway": [
+            "Vẫn bỏ qua"
+         ],
+         "Install without them": [
+            "Cài đặt mà không có chúng"
+         ],
+         "Also send content statistics and your list of plugins and themes, to improve WPML and get maintenance alerts.": [
+            "Đồng thời gửi số liệu thống kê nội dung cùng danh sách plugin và giao diện của bạn để cải thiện WPML và nhận thông báo bảo trì."
+         ],
+         "Content statistics are counts: how many posts and pages you have, how much text, and how much of it is translated into each language. The content itself is never sent. The list of plugins and themes lets us warn you about known compatibility problems.": [
+            "Thống kê nội dung là số lượng: bạn có bao nhiêu bài viết và trang, bao nhiêu văn bản, và bao nhiêu phần trong đó được dịch sang từng ngôn ngữ. Bản thân nội dung sẽ không bao giờ được gửi đi. Danh sách các plugin và giao diện giúp chúng tôi cảnh báo bạn về các sự cố về khả năng tương thích đã biết."
+         ],
+         "What WPML shares with wpml.org": [
+            "Những gì WPML chia sẻ với wpml.org"
+         ],
+         "WPML sends wpml.org your site's WPML version, setup and translation settings, so that your account, updates and support work.": [
+            "WPML gửi cho wpml.org phiên bản WPML, thông tin thiết lập và cài đặt bản dịch của trang web, để tài khoản, bản cập nhật và hỗ trợ của bạn có thể hoạt động."
+         ],
+         "Privacy and data usage policy": [
+            "Chính sách quyền riêng tư và sử dụng dữ liệu"
+         ],
+         "Full details of the info we’re proposing to share": [
+            "Chi tiết đầy đủ về thông tin mà chúng tôi đề xuất chia sẻ"
+         ],
+         "How it works": [
+            "Cách thức hoạt động"
+         ],
+         "You select and submit what to translate.": [
+            "Bạn chọn và gửi những gì cần dịch."
+         ],
+         "Costs": [
+            "Chi phí"
+         ],
+         "Pay per translation job submitted.<br/>Each update or new content batch is a separate charge.": [
+            "Trả tiền cho mỗi công việc dịch thuật được gửi.<br/>Mỗi lần cập nhật hoặc đợt nội dung mới là một khoản phí riêng biệt."
+         ],
+         "Ideal for": [
+            "Lý tưởng cho"
+         ],
+         "PTC (Private Translation Cloud) is WPML's own AI translation engine. It translates your entire site into every language you selected, in the background. You can edit any translation and exclude post types.": [
+            "PTC (Private Translation Cloud) là công cụ dịch thuật AI riêng của WPML. Nó dịch toàn bộ trang web của bạn sang mọi ngôn ngữ bạn đã chọn ở chế độ chạy ngầm. Bạn có thể chỉnh sửa bất kỳ bản dịch nào và loại trừ các loại bài viết."
+         ],
+         "Pay once for total content translated.<br/><strong>Revisions are free</strong> — only extending content is charged.": [
+            "Trả tiền một lần cho tổng số nội dung được dịch.<br/><strong>Các bản sửa đổi là miễn phí</strong> — chỉ tính phí khi mở rộng nội dung."
+         ],
+         "Included with PTC": [
+            "Bao gồm trong PTC"
+         ],
+         "Only with PTC — not with %s": [
+            "Chỉ có với PTC — không có với %s"
+         ],
+         "your current engine": [
+            "công cụ hiện tại của bạn"
+         ],
+         "%s translates your entire site into every language you selected, in the background. You can edit any translation and exclude post types.": [
+            "%s dịch toàn bộ trang web của bạn sang mọi ngôn ngữ bạn đã chọn ở chế độ nền. Bạn có thể chỉnh sửa bất kỳ bản dịch nào và loại trừ các loại bài đăng."
+         ],
+         "Charged per word, including changes to content that's already translated.": [
+            "Tính phí theo mỗi từ, bao gồm cả các thay đổi đối với nội dung đã được dịch."
+         ],
+         "You choose what to translate, from the Translation Dashboard or with \"+\" next to each page. PTC translates it.": [
+            "Quý vị chọn nội dung cần dịch từ Bảng điều khiển dịch thuật hoặc bằng dấu “+” bên cạnh mỗi trang. PTC sẽ dịch nội dung đó."
+         ],
+         "Partial site translation": [
+            "Dịch một phần trang web"
+         ],
+         "Maximum control": [
+            "Kiểm soát tối đa"
+         ],
+         "Quality without the work": [
+            "Chất lượng mà không tốn công sức"
+         ],
+         "You choose what to translate. You or your translators write each translation in the Advanced Translation Editor.": [
+            "Quý vị chọn nội dung cần dịch. Quý vị hoặc người dịch của quý vị sẽ viết từng bản dịch trong Trình biên tập dịch thuật nâng cao."
+         ],
+         "No words used, unless you start from a machine translation in the editor.": [
+            "Không sử dụng từ nào, trừ khi quý vị bắt đầu từ bản dịch máy trong trình biên tập."
+         ],
+         "Your own translators": [
+            "Người dịch của riêng bạn"
+         ],
+         "Texts that need a human touch": [
+            "Các văn bản cần sự can thiệp của con người"
+         ],
+         "PTC": [
+            "PTC"
+         ],
+         "PTC translates what you send. You review.": [
+            "PTC dịch nội dung quý vị gửi. Quý vị đánh giá."
+         ],
+         "I translate": [
+            "Tôi tự dịch"
+         ],
+         "You or your translators write it.": [
+            "Quý vị hoặc người dịch của quý vị sẽ viết nội dung."
+         ],
+         "When you start a translation, who translates?": [
+            "Khi bạn bắt đầu dịch, ai sẽ là người dịch?"
+         ],
+         "Who translates": [
+            "Ai dịch"
+         ],
+         "Contact our support team for help": [
+            "Liên hệ với đội ngũ hỗ trợ của chúng tôi để được trợ giúp"
+         ],
+         "<LinkToTheDifferentWaysYouCanTranslateYourSite/> with choosing the best mode for your site.": [
+            "<LinkToTheDifferentWaysYouCanTranslateYourSite/> để giúp chọn chế độ tốt nhất cho trang web của bạn."
+         ],
+         "How would you like to translate your content?": [
+            "Bạn muốn dịch nội dung của mình như thế nào?"
+         ],
+         "Translate Everything Automatically": [
+            "Dịch mọi thứ tự động"
+         ],
+         "Translations always in sync": [
+            "Các bản dịch luôn được đồng bộ"
+         ],
+         "Full-site automatic translation needs AI translation set up.": [
+            "Dịch tự động toàn bộ trang web cần thiết lập dịch thuật AI."
+         ],
+         "New and updated content translated automatically": [
+            "Nội dung mới và nội dung cập nhật được dịch tự động"
+         ],
+         "Set up AI translation": [
+            "Thiết lập dịch thuật AI"
+         ],
+         "Sites that publish often": [
+            "Các trang web thường xuyên xuất bản"
+         ],
+         "All your languages at once": [
+            "Tất cả ngôn ngữ của bạn cùng một lúc"
+         ],
+         "Translate Some: You Choose What to Translate": [
+            "Dịch một phần: Bạn chọn nội dung để dịch"
+         ],
+         "Select this option": [
+            "Chọn tùy chọn này"
+         ],
+         "WPML uses the Advanced Translation Editor. You can change the editor later in WPML > Settings > Translation editor and method.": [
+            "WPML sử dụng Trình biên tập dịch thuật nâng cao. Quý vị có thể thay đổi trình biên tập sau này trong WPML > Cài đặt > Trình biên tập và phương pháp dịch."
+         ],
+         "Quality guarantee, bad translations refunded": [
+            "Đảm bảo chất lượng, hoàn tiền cho các bản dịch kém"
+         ],
+         "Can't decide?": [
+            "Không thể quyết định?"
+         ],
+         "Pay once — revisions are free": [
+            "Thanh toán một lần — các bản sửa đổi là miễn phí"
+         ],
+         "Known upfront costs": [
+            "Biết trước chi phí"
+         ],
+         "Publish-ready results, no review needed": [
+            "Kết quả sẵn sàng để xuất bản, không cần đánh giá"
+         ],
+         "Marketing optimization based on your site and audience": [
+            "Tối ưu hóa tiếp thị dựa trên trang web và đối tượng của bạn"
+         ],
+         "Calculate Translation Costs": [
+            "Tính toán chi phí dịch thuật"
+         ],
+         "Review your site content and estimate the translation cost based on what you choose to translate.": [
+            "Xem lại nội dung trang web của bạn và ước tính chi phí dịch thuật dựa trên những gì bạn chọn để dịch."
+         ],
+         "Connecting to Automatic Translation…": [
+            "Đang kết nối với Dịch tự động…"
+         ],
+         "Before translating everything": [
+            "Trước khi dịch mọi thứ"
+         ],
+         "You can continue without them. Nothing here stops the setup.": [
+            "Bạn có thể tiếp tục mà không cần chúng. Không có gì ở đây cản trở quá trình thiết lập."
+         ],
+         "Translation Contributors": [
+            "Người đóng góp dịch thuật"
+         ],
+         "Users of this site": [
+            "Người dùng của trang web này"
+         ],
+         "You will choose or create new users of this WordPress site as the translators. You can also choose yourself. This allows you to set up a team of translators working in different language pairs.": [
+            "Bạn sẽ chọn hoặc tạo người dùng mới của trang WordPress này làm người dịch. Bạn cũng có thể tự chọn chính mình. Điều này cho phép bạn thiết lập một nhóm người dịch làm việc với các cặp ngôn ngữ khác nhau."
+         ],
+         "A professional translation service": [
+            "Một dịch vụ dịch thuật chuyên nghiệp"
+         ],
+         "You have preselected %s to translate your content. Finish setting it up by entering the API token they provided to you.": [
+            "Bạn đã chọn trước %s để dịch nội dung của mình. Hoàn tất thiết lập bằng cách nhập mã thông báo API mà họ đã cung cấp cho bạn."
+         ],
+         "WPML offers tight integration with over 70 translation services. You will choose the translation service that you prefer and enjoy a streamlined process for sending jobs and receiving completed translations.": [
+            "WPML cung cấp khả năng tích hợp chặt chẽ với hơn 70 dịch vụ dịch thuật. Bạn sẽ chọn dịch vụ dịch thuật mà mình thích và tận hưởng quy trình hợp lý hóa để gửi công việc và nhận các bản dịch đã hoàn thành."
+         ],
+         "Human Translation": [
+            "Dịch thuật bởi người"
+         ],
+         "Besides the AI translation, you can translate yourself, add your own team of translators and use professional translation services.": [
+            "Bên cạnh dịch thuật AI, bạn có thể tự dịch, thêm nhóm người dịch của riêng mình và sử dụng các dịch vụ dịch thuật chuyên nghiệp."
+         ],
+         "I'd like to set up human translation by:": [
+            "Tôi muốn thiết lập dịch thuật bởi người bằng:"
+         ],
+         "Only myself": [
+            "Chỉ mình tôi"
+         ],
+         "You will be the sole translator for this site.": [
+            "Bạn sẽ là người dịch duy nhất cho trang web này."
+         ],
+         "A Translation Manager who will setup the translators for my site": [
+            "Một Người quản lý dịch thuật, người sẽ thiết lập những người dịch cho trang web của tôi"
+         ],
+         "You will choose a user of this site and delegate the setup of translators to him/her. Choose this option when you are building a website for a client, who will set up translator users or choose a translation service.": [
+            "Bạn sẽ chọn một người dùng của trang web này và ủy quyền thiết lập người dịch cho người đó. Chọn tùy chọn này khi bạn đang xây dựng trang web cho khách hàng, người sẽ thiết lập người dùng dịch thuật hoặc chọn một dịch vụ dịch thuật."
+         ],
+         "Error: %s": [
+            "Lỗi: %s"
+         ],
+         "Authenticate": [
+            "Xác thực"
+         ],
+         "To send content and receive translations from <service_name />, enter the credentials you received from them.": [
+            "Để gửi nội dung và nhận bản dịch từ <service_name />, hãy nhập thông tin xác thực bạn nhận được từ họ."
+         ],
+         "Need credentials? Contact <link_to_service />": [
+            "Cần thông tin xác thực? Liên hệ với <link_to_service />"
+         ],
+         "Success! You can start sending content to %s for translation after you finish the setup wizard.": [
+            "Thành công! Bạn có thể bắt đầu gửi nội dung tới %s để dịch sau khi hoàn tất trình hướng dẫn thiết lập."
+         ],
+         "Choose a different one": [
+            "Chọn một cái khác"
+         ],
+         "The credentials are invalid. Please, try again.": [
+            "Thông tin xác thực không hợp lệ. Vui lòng thử lại."
+         ],
+         "Choose a Translation Service": [
+            "Chọn một dịch vụ dịch thuật"
+         ],
+         "Loading": [
+            "Đang tải"
+         ],
+         "A new language could not be added correctly": [
+            "Không thể thêm ngôn ngữ mới một cách chính xác"
+         ],
+         "The language could not be added.": [
+            "Không thể thêm ngôn ngữ."
+         ],
+         "WPML no longer offers this language. You can still add it as a custom language with the same code: use “create a custom language” under the language lists.": [
+            "WPML không còn cung cấp ngôn ngữ này nữa. Bạn vẫn có thể thêm nó làm ngôn ngữ tùy chỉnh với cùng mã: sử dụng tùy chọn “tạo ngôn ngữ tùy chỉnh” bên dưới danh sách ngôn ngữ."
+         ],
+         "%1$s (%2$s)": [
+            "%1$s (%2$s)"
+         ],
+         "This site has content from before in this language. Add the language from WPML → Languages, which asks whether to bring that content back or start fresh.": [
+            "Trang web này có nội dung từ trước bằng ngôn ngữ này. Thêm ngôn ngữ từ WPML → Ngôn ngữ, nơi sẽ hỏi bạn muốn khôi phục lại nội dung đó hay bắt đầu mới hoàn toàn."
+         ],
+         "Enter a language code.": [
+            "Nhập mã ngôn ngữ."
+         ],
+         "The language code can only contain letters, numbers, hyphens and underscores.": [
+            "Mã ngôn ngữ chỉ có thể chứa chữ cái, số, dấu gạch nối và dấu gạch dưới."
+         ],
+         "The language code is too long.": [
+            "Mã ngôn ngữ quá dài."
+         ],
+         "The locale is not in a valid format, for example en_US.": [
+            "Mã định danh vị trí (locale) không đúng định dạng hợp lệ, ví dụ en_US."
+         ],
+         "Choose a language from the list.": [
+            "Chọn một ngôn ngữ từ danh sách."
+         ],
+         "This language needs a country. Choose one and try again.": [
+            "Ngôn ngữ này cần một quốc gia. Hãy chọn một quốc gia và thử lại."
+         ],
+         "This language is not offered for that country. Choose another country.": [
+            "Ngôn ngữ này không được cung cấp cho quốc gia đó. Hãy chọn quốc gia khác."
+         ],
+         "This language is no longer offered for that country. Choose another country.": [
+            "Ngôn ngữ này không còn được cung cấp cho quốc gia đó nữa. Hãy chọn quốc gia khác."
+         ],
+         "This language is already on the site.": [
+            "Ngôn ngữ này đã có trên trang web."
+         ],
+         "Another language already uses this language code. Choose a different code.": [
+            "Một ngôn ngữ khác đã sử dụng mã ngôn ngữ này. Hãy chọn một mã khác."
+         ],
+         "Another language on the site already has this language and country. Choose a different country.": [
+            "Một ngôn ngữ khác trên trang web đã sử dụng ngôn ngữ và quốc gia này. Hãy chọn quốc gia khác."
+         ],
+         "A custom language on this site already uses this code. Add it again as a custom language with the same code.": [
+            "Một ngôn ngữ tùy chỉnh trên trang web này đã sử dụng mã này. Hãy thêm lại dưới dạng ngôn ngữ tùy chỉnh với cùng mã đó."
+         ],
+         "The language could not be saved. Please try again.": [
+            "Không thể lưu ngôn ngữ. Vui lòng thử lại."
+         ],
+         "Your products, product categories and checkout pages stay in one language, and you cannot sell in other currencies.": [
+            "Sản phẩm, danh mục sản phẩm và trang thanh toán của bạn vẫn ở một ngôn ngữ và bạn không thể bán bằng các loại tiền tệ khác."
+         ],
+         "The content you enter in custom fields stays in one language.": [
+            "Nội dung bạn nhập trong các trường tùy chỉnh vẫn ở một ngôn ngữ."
+         ],
+         "Texts that are not in posts or pages stay in one language. This includes your menus, widgets, and the texts that come from your theme and plugins.": [
+            "Các văn bản không nằm trong bài viết hoặc trang vẫn ở một ngôn ngữ. Điều này bao gồm các menu, widget và các văn bản đến từ giao diện và plugin của bạn."
+         ],
+         "You cannot use different images and other media in each language.": [
+            "Bạn không thể sử dụng các hình ảnh và phương tiện khác nhau trong mỗi ngôn ngữ."
+         ],
+         "Your site cannot run in more than one language. WPML needs this component.": [
+            "Trang web của bạn không thể chạy bằng nhiều ngôn ngữ. WPML cần thành phần này."
+         ],
+         "Some of your site content stays in one language without this component.": [
+            "Một số nội dung trang web của bạn vẫn ở một ngôn ngữ nếu không có thành phần này."
+         ],
+         "Languages": [
+            "Ngôn ngữ"
+         ],
+         "URL Format": [
+            "Định dạng URL"
+         ],
+         "Register WPML": [
+            "Đăng ký WPML"
+         ],
+         "AI Translation": [
+            "Dịch thuật AI"
+         ],
+         "Skip the AI translation setup": [
+            "Bỏ qua thiết lập dịch thuật AI"
+         ],
+         "Translation Mode": [
+            "Chế độ dịch"
+         ],
+         "Back to Translation Mode": [
+            "Quay lại Chế độ dịch"
+         ],
+         "Support": [
+            "Hỗ trợ"
+         ],
+         "Plugins": [
+            "Plugin"
+         ],
+         "Finished": [
+            "Đã hoàn thành"
+         ],
+         "Back": [
+            "Quay lại"
+         ],
+         "Continue": [
+            "Tiếp tục"
+         ],
+         "Skip": [
+            "Bỏ qua"
+         ],
+         "Install and activate": [
+            "Cài đặt và kích hoạt"
+         ],
+         "Finish": [
+            "Hoàn tất"
+         ],
+         "WPML could not save your progress because the wizard state on the server is out of sync. Please reload this page and repeat the last step.": [
+            "WPML không thể lưu tiến trình của bạn vì trạng thái trình hướng dẫn trên máy chủ không đồng bộ. Vui lòng tải lại trang này và lặp lại bước cuối cùng."
+         ],
+         "Search translation services": [
+            "Tìm kiếm dịch vụ dịch thuật"
+         ],
+         "Search": [
+            "Tìm kiếm"
+         ],
+         "Settings": [
+            "Cài đặt"
+         ],
+         "It’s not currently possible to connect a translation service when WPML is set to translate your site’s content automatically. To use a translation service, please change your translation mode on the <LinkToSettingsPage /> page.": [
+            "Hiện tại không thể kết nối với dịch vụ dịch thuật khi WPML được đặt để dịch nội dung trang web của bạn một cách tự động. Để sử dụng dịch vụ dịch thuật, vui lòng thay đổi chế độ dịch của bạn trên trang <LinkToSettingsPage />."
+         ],
+         "Sort descending": [
+            "Sắp xếp giảm dần"
+         ],
+         "Sort ascending": [
+            "Sắp xếp tăng dần"
+         ],
+         "Cancel sorting": [
+            "Hủy sắp xếp"
+         ],
+         "Documentation": [
+            "Tài liệu hướng dẫn"
+         ],
+         "Activate": [
+            "Kích hoạt"
+         ],
+         "Description": [
+            "Miêu tả"
+         ],
+         "Ranking": [
+            "Xếp hạng"
+         ],
+         "language URL directory and language name\u0004%1$s (%2$s)": [
+            "%1$s (%2$s)"
+         ]
+      }
+   }
+}

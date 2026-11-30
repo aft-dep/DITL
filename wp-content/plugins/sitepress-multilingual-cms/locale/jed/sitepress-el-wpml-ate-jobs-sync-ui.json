@@ -1,0 +1,205 @@
+{
+   "domain": "messages",
+   "locale_data": {
+      "messages": {
+         "": {
+            "domain": "messages",
+            "plural_forms": "nplurals=2; plural=(n != 1);",
+            "lang": "el"
+         },
+         "Sending for translation": [
+            "Αποστολή για μετάφραση"
+         ],
+         "The translation could not be started because the server did not answer.": [
+            "Η μετάφραση δεν ήταν δυνατό να ξεκινήσει επειδή ο διακομιστής δεν απάντησε."
+         ],
+         "Your session has expired. Refresh this page and try again.": [
+            "Η περίοδος σύνδεσής σας έχει λήξει. Ανανεώστε αυτήν τη σελίδα και δοκιμάστε ξανά."
+         ],
+         "PTC is translating. The editor opens when it is ready.": [
+            "Το PTC μεταφράζει. Το πρόγραμμα επεξεργασίας ανοίγει όταν είναι έτοιμο."
+         ],
+         "This translation cannot be opened right now.": [
+            "Αυτή η μετάφραση δεν μπορεί να ανοιχτεί αυτήν τη στιγμή."
+         ],
+         "Refresh this page": [
+            "Ανανέωση αυτής της σελίδας"
+         ],
+         "Not enough prepaid words to translate this automatically. Add more words, then try again.": [
+            "Δεν υπάρχουν αρκετές προπληρωμένες λέξεις για την αυτόματη μετάφραση αυτού του περιεχομένου. Προσθέστε περισσότερες λέξεις και, στη συνέχεια, δοκιμάστε ξανά."
+         ],
+         "Get more words": [
+            "Απόκτηση περισσότερων λέξεων"
+         ],
+         "Close": [
+            "Κλείσιμο"
+         ],
+         "This content is being automatically translated. If you want to do something different with it cancel translation jobs first.": [
+            "Αυτό το περιεχόμενο μεταφράζεται αυτόματα. Εάν θέλετε να κάνετε κάτι διαφορετικό με αυτό, ακυρώστε πρώτα τις εργασίες μετάφρασης."
+         ],
+         "You don't have the rights to review this language": [
+            "Δεν έχετε τα δικαιώματα για να επιθεωρήσετε αυτήν τη γλώσσα"
+         ],
+         "%1$s and %2$s": [
+            "%1$s και %2$s"
+         ],
+         "Translating your content": [
+            "Μετάφραση του περιεχομένου σας"
+         ],
+         "Translate Everything is active": [
+            "Η επιλογή Αυτόματη μετάφραση όλων είναι ενεργή"
+         ],
+         "%d translation notice": [
+            "%d ειδοποίηση μετάφρασης",
+            "%d ειδοποιήσεις μετάφρασης"
+         ],
+         "%d min remaining": [
+            "απομένουν %d λεπτά"
+         ],
+         "less than 1 min remaining": [
+            "απομένει λιγότερο από 1 λεπτό"
+         ],
+         "<b>Translate Everything Automatically</b> is temporarily paused": [
+            "Η <b>Αυτόματη μετάφραση όλου του περιεχομένου</b> βρίσκεται προσωρινά σε παύση"
+         ],
+         "Automatic translation is temporarily paused": [
+            "Η αυτόματη μετάφραση βρίσκεται προσωρινά σε παύση"
+         ],
+         "We noticed something unexpected in your recent translation activity and paused automatic translation on your account. Contact support and we’ll review it with you.": [
+            "Παρατηρήσαμε κάτι απροσδόκητο στην πρόσφατη μεταφραστική σας δραστηριότητα και διακόψαμε την αυτόματη μετάφραση στον λογαριασμό σας. Επικοινωνήστε με την υποστήριξη και θα το ελέγξουμε μαζί σας."
+         ],
+         "<b>Translate Everything Automatically</b> is paused: monthly spending cap reached": [
+            "Η <b>Αυτόματη μετάφραση όλου του περιεχομένου</b> βρίσκεται σε παύση: επιτεύχθηκε το μηνιαίο όριο δαπανών"
+         ],
+         "Automatic translation is paused: monthly spending cap reached": [
+            "Η αυτόματη μετάφραση βρίσκεται σε παύση: επιτεύχθηκε το μηνιαίο όριο δαπανών"
+         ],
+         "This website reached the monthly spending cap set for it. Translation continues when the cap is raised, or when the cap resets. You can raise it on the AI Translation: billing and usage page.": [
+            "Αυτός ο ιστότοπος έφτασε το μηνιαίο όριο δαπανών που έχει οριστεί για αυτόν. Η μετάφραση θα συνεχιστεί όταν αυξηθεί το όριο ή όταν γίνει επαναφορά του ορίου. Μπορείτε να το αυξήσετε στη σελίδα Μετάφραση AI: χρέωση και χρήση."
+         ],
+         "Preparing content for translation": [
+            "Προετοιμασία περιεχομένου για μετάφραση"
+         ],
+         "Preparing more content for translation": [
+            "Προετοιμασία περισσότερου περιεχομένου για μετάφραση"
+         ],
+         "Your default language, %s, must be mapped to a supported language in order to use automatic translation.": [
+            "Η προεπιλεγμένη γλώσσα σας, %s, πρέπει να αντιστοιχιστεί σε μια υποστηριζόμενη γλώσσα προκειμένου να χρησιμοποιηθεί η αυτόματη μετάφραση."
+         ],
+         "Your language, %s, must be mapped to a supported language in order to use automatic translation.": [
+            "Η γλώσσα σας, %s, πρέπει να αντιστοιχιστεί σε μια υποστηριζόμενη γλώσσα προκειμένου να χρησιμοποιηθεί η αυτόματη μετάφραση.",
+            "Οι ακόλουθες γλώσσες στον ιστότοπό σας πρέπει να αντιστοιχιστούν σε μια υποστηριζόμενη γλώσσα προκειμένου να χρησιμοποιηθεί η αυτόματη μετάφραση: %s"
+         ],
+         "Automatic translation isn't available between %1$s and %2$s because they're recognized as the same language. Choose \"Duplicate\" instead to copy the content across.": [
+            "Η αυτόματη μετάφραση δεν είναι διαθέσιμη μεταξύ των %1$s και %2$s επειδή αναγνωρίζονται ως η ίδια γλώσσα. Επιλέξτε αντί αυτού το “Δημιουργία αντιγράφου” για να αντιγράψετε το περιεχόμενο.",
+            "Η αυτόματη μετάφραση δεν είναι διαθέσιμη μεταξύ των %1$s και αυτών των γλωσσών επειδή αναγνωρίζονται ως η ίδια γλώσσα: %2$s. Επιλέξτε αντί αυτού το “Δημιουργία αντιγράφου” για να αντιγράψετε το περιεχόμενο."
+         ],
+         "%d translation waiting for review": [
+            "%d μετάφραση σε αναμονή για επιθεώρηση",
+            "%d μεταφράσεις σε αναμονή για επιθεώρηση"
+         ],
+         "<b>Translate Everything Automatically</b> has unresolved jobs": [
+            "Η <b>Αυτόματη μετάφραση όλου του περιεχομένου</b> έχει ανεπίλυτες εργασίες"
+         ],
+         "Automatic translation has unresolved jobs": [
+            "Η αυτόματη μετάφραση έχει ανεπίλυτες εργασίες"
+         ],
+         "%d job couldn't be completed. Go to <b>Translation Dashboard</b> to review and resolve.": [
+            "%d εργασία δεν μπόρεσε να ολοκληρωθεί. Μεταβείτε στον <b>Πίνακα ελέγχου μετάφρασης</b> για επιθεώρηση και επίλυση.",
+            "%d εργασίες δεν μπόρεσαν να ολοκληρωθούν. Μεταβείτε στον <b>Πίνακα ελέγχου μετάφρασης</b> για επιθεώρηση και επίλυση."
+         ],
+         "%1$s custom field became translatable (%2$s). Decide what happens to the translations that already exist.": [
+            "%1$s προσαρμοσμένο πεδίο έγινε μεταφράσιμο: (%2$s). Αποφασίστε τι θα συμβεί με τις μεταφράσεις που υπάρχουν ήδη.",
+            "%1$s προσαρμοσμένα πεδία έγιναν μεταφράσιμα: (%2$s). Αποφασίστε τι θα συμβεί με τις μεταφράσεις που υπάρχουν ήδη."
+         ],
+         "Review": [
+            "Έλεγχος"
+         ],
+         "Automatic translation status": [
+            "Κατάσταση αυτόματης μετάφρασης"
+         ],
+         "No translations in the queue": [
+            "Δεν υπάρχουν μεταφράσεις στην ουρά"
+         ],
+         "Translate Everything Automatically": [
+            "Αυτόματη μετάφραση όλου του περιεχομένου"
+         ],
+         "<b>Translate Everything Automatically</b> is active": [
+            "Η <b>Αυτόματη μετάφραση όλου του περιεχομένου</b> είναι ενεργή"
+         ],
+         "<b>Translate Everything Automatically</b> is paused — payment required": [
+            "Η <b>Αυτόματη μετάφραση όλου του περιεχομένου</b> βρίσκεται σε παύση — απαιτείται πληρωμή"
+         ],
+         "Automatic translation is paused — payment required": [
+            "Η αυτόματη μετάφραση βρίσκεται σε παύση — απαιτείται πληρωμή"
+         ],
+         "We couldn’t process your payment. Click “Pay now” to complete the transaction and resume automatic translation.": [
+            "Δεν μπορέσαμε να επεξεργαστούμε την πληρωμή σας. Κάντε κλικ στο “Πληρωμή τώρα” για να ολοκληρώσετε τη συναλλαγή και να συνεχίσετε την αυτόματη μετάφραση."
+         ],
+         "<b>Translate Everything Automatically</b> is paused — unpaid balance on a linked account": [
+            "Η <b>Αυτόματη μετάφραση των πάντων</b> βρίσκεται σε παύση — ανεξόφλητο υπόλοιπο σε συνδεδεμένο λογαριασμό"
+         ],
+         "Automatic translation is paused — unpaid balance on a linked account": [
+            "Η αυτόματη μετάφραση βρίσκεται σε παύση — ανεξόφλητο υπόλοιπο σε συνδεδεμένο λογαριασμό"
+         ],
+         "There is an unpaid balance on another account linked to this card. Settle it or contact support.": [
+            "Υπάρχει ανεξόφλητο υπόλοιπο σε άλλον λογαριασμό συνδεδεμένο με αυτή την κάρτα. Εξοφλήστε το ή επικοινωνήστε με την υποστήριξη."
+         ],
+         "There is an unpaid balance on another account linked to this billing e-mail. Settle it or contact support.": [
+            "Υπάρχει ανεξόφλητο υπόλοιπο σε άλλον λογαριασμό συνδεδεμένο με αυτό το email χρέωσης. Εξοφλήστε το ή επικοινωνήστε με την υποστήριξη."
+         ],
+         "<b>Translate Everything</b> automatically is paused - not enough words": [
+            "Η <b>Αυτόματη μετάφραση όλου του περιεχομένου</b> βρίσκεται σε παύση - δεν υπάρχουν αρκετές λέξεις"
+         ],
+         "Automatic translation is paused — not enough words": [
+            "Η αυτόματη μετάφραση βρίσκεται σε παύση — δεν υπάρχουν αρκετές λέξεις"
+         ],
+         "Translation will resume automatically once you assign more words.": [
+            "Η μετάφραση θα συνεχιστεί αυτόματα μόλις εκχωρήσετε περισσότερες λέξεις."
+         ],
+         "You have %s prepaid translation words in your WPML account. Assign these words to this site to resume automatic translation": [
+            "Έχετε %s προπληρωμένες λέξεις μετάφρασης στον λογαριασμό σας WPML. Εκχωρήστε αυτές τις λέξεις σε αυτόν τον ιστότοπο για να συνεχίσετε την αυτόματη μετάφραση",
+            "Έχετε %s προπληρωμένες λέξεις μετάφρασης στον λογαριασμό σας WPML. Εκχωρήστε αυτές τις λέξεις σε αυτόν τον ιστότοπο για να συνεχίσετε την αυτόματη μετάφραση"
+         ],
+         "Your site doesn't meet WPML's minimum requirements": [
+            "Ο ιστότοπός σας δεν πληροί τις ελάχιστες απαιτήσεις του WPML"
+         ],
+         "Fix it": [
+            "Διόρθωση"
+         ],
+         "Stop": [
+            "Διακοπή"
+         ],
+         "Pay now": [
+            "Πληρωμή τώρα"
+         ],
+         "Assign words": [
+            "Εκχώρηση λέξεων"
+         ],
+         "Go to Translation Jobs": [
+            "Μετάβαση στις εργασίες μετάφρασης"
+         ],
+         "Raise the cap": [
+            "Αύξηση του ορίου"
+         ],
+         "Contact support": [
+            "Επικοινωνία με την υποστήριξη"
+         ],
+         "Go to billing": [
+            "Μετάβαση στη χρέωση"
+         ],
+         "Resume": [
+            "Συνέχιση"
+         ],
+         "Refreshing translation status. Please wait.": [
+            "Ανανέωση κατάστασης μετάφρασης. Παρακαλώ περιμένετε."
+         ],
+         "This translation couldn't be completed due to an unexpected error. Please try resending it.": [
+            "Αυτή η μετάφραση δεν μπόρεσε να ολοκληρωθεί λόγω ενός απροσδόκητου σφάλματος. Παρακαλούμε δοκιμάστε να τη στείλετε ξανά."
+         ],
+         "Our translation system did not accept this request (it answered %d). Wait a minute and try again, and contact WPML support if it keeps happening.": [
+            "Το μεταφραστικό μας σύστημα δεν αποδέχτηκε αυτό το αίτημα (απάντησε %d). Περιμένετε ένα λεπτό και δοκιμάστε ξανά, και επικοινωνήστε με την υποστήριξη του WPML εάν το πρόβλημα επιμένει."
+         ]
+      }
+   }
+}

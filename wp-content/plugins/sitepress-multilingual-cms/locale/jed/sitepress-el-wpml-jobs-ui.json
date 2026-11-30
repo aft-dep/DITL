@@ -1,0 +1,595 @@
+{
+   "domain": "messages",
+   "locale_data": {
+      "messages": {
+         "": {
+            "domain": "messages",
+            "plural_forms": "nplurals=2; plural=(n != 1);",
+            "lang": "el"
+         },
+         "%1$s and %2$s": [
+            "%1$s και %2$s"
+         ],
+         "Start batch sync": [
+            "Έναρξη συγχρονισμού παρτίδας"
+         ],
+         "Cancel job": [
+            "Ακύρωση εργασίας"
+         ],
+         "Continue reviewing": [
+            "Συνέχιση επιθεώρησης"
+         ],
+         "Start downloading XLIFF file": [
+            "Έναρξη λήψης αρχείου XLIFF"
+         ],
+         "Edit": [
+            "Επεξεργασία"
+         ],
+         "Get translation": [
+            "Λήψη μετάφρασης"
+         ],
+         "Edit Translation": [
+            "Επεξεργασία μετάφρασης"
+         ],
+         "Continue Translating": [
+            "Συνέχιση μετάφρασης"
+         ],
+         "Resign": [
+            "Παραίτηση"
+         ],
+         "Review": [
+            "Επιθεώρηση"
+         ],
+         "Translate": [
+            "Μετάφραση"
+         ],
+         "Take and Translate": [
+            "Ανάληψη και μετάφραση"
+         ],
+         "This job was created by Translate Everything and cannot be cancelled on its own. To stop it, turn off Translate Everything from the Translation Dashboard.": [
+            "Αυτή η εργασία δημιουργήθηκε από το Translate Everything και δεν μπορεί να ακυρωθεί μεμονωμένα. Για να τη διακόψετε, απενεργοποιήστε το Translate Everything από τον Πίνακα ελέγχου μετάφρασης."
+         ],
+         "View": [
+            "Προβολή"
+         ],
+         "Never mind. I want to review these translations.": [
+            "Δεν πειράζει. Θέλω να επιθεωρήσω αυτές τις μεταφράσεις."
+         ],
+         "Cancel": [
+            "Ακύρωση"
+         ],
+         "This will remove the selected jobs from the Translations Queue without publishing them. What would you like to do with the translations?": [
+            "Αυτή η ενέργεια θα αφαιρέσει τις επιλεγμένες εργασίες από την ουρά μεταφράσεων χωρίς να τις δημοσιεύσει. Τι θα θέλατε να κάνετε με τις μεταφράσεις;"
+         ],
+         "Cancel Translation Review": [
+            "Ακύρωση επιθεώρησης μετάφρασης"
+         ],
+         "Delete Translations": [
+            "Διαγραφή μεταφράσεων"
+         ],
+         "Keep Translations as Draft": [
+            "Διατήρηση μεταφράσεων ως προσχέδια"
+         ],
+         "Bulk actions": [
+            "Μαζικές ενέργειες"
+         ],
+         "Apply": [
+            "Εφαρμογή"
+         ],
+         "Actions applied to multiple translation jobs can take a few seconds. Please do not leave the page.": [
+            "Οι ενέργειες που εφαρμόζονται σε πολλαπλές εργασίες μετάφρασης μπορεί να διαρκέσουν μερικά δευτερόλεπτα. Παρακαλούμε μην απομακρυνθείτε από τη σελίδα."
+         ],
+         "Actions applied to multiple translation jobs can take a few minutes. Please do not leave the page.": [
+            "Οι ενέργειες που εφαρμόζονται σε πολλαπλές εργασίες μετάφρασης μπορεί να διαρκέσουν μερικά λεπτά. Παρακαλούμε μην απομακρυνθείτε από τη σελίδα."
+         ],
+         "Select translator": [
+            "Επιλογή μεταφραστή"
+         ],
+         "Assign": [
+            "Ανάθεση"
+         ],
+         "Cancelled": [
+            "Ακυρώθηκε"
+         ],
+         "Published — Pending review": [
+            "Δημοσιεύτηκε — Εκκρεμεί επιθεώρηση"
+         ],
+         "Needs translation": [
+            "Χρειάζεται μετάφραση"
+         ],
+         "Review in progress": [
+            "Επιθεώρηση σε εξέλιξη"
+         ],
+         "Waiting for your Pay-As-You-Go payment": [
+            "Αναμονή για την πληρωμή σας με Χρέωση βάσει χρήσης"
+         ],
+         "Translation ready to download": [
+            "Η μετάφραση είναι έτοιμη για λήψη"
+         ],
+         "Waiting for payment": [
+            "Αναμονή για πληρωμή"
+         ],
+         "Waiting for words": [
+            "Αναμονή για λέξεις"
+         ],
+         "Completed": [
+            "Ολοκληρωμένο"
+         ],
+         "Insufficient funds": [
+            "Ανεπαρκές υπόλοιπο"
+         ],
+         "Sending": [
+            "Αποστολή"
+         ],
+         "Automatic translation is off, so this job is not retried. Resend it, or switch Translate Everything on.": [
+            "Η αυτόματη μετάφραση είναι απενεργοποιημένη, επομένως δεν θα γίνει νέα προσπάθεια για αυτήν την εργασία. Στείλτε την ξανά ή ενεργοποιήστε το Translate Everything."
+         ],
+         "Waiting for you": [
+            "Σε αναμονή για εσάς"
+         ],
+         "Failed - needs attention": [
+            "Αποτυχία - απαιτείται προσοχή"
+         ],
+         "You can also resend the content or open the job in the Translation Queue.": [
+            "Μπορείτε επίσης να στείλετε ξανά το περιεχόμενο ή να ανοίξετε την εργασία στην Ουρά μεταφράσεων."
+         ],
+         "If it keeps failing for about a day, the job is marked as needing your attention.": [
+            "Εάν συνεχίσει να αποτυγχάνει για περίπου μία ημέρα, η εργασία θα επισημανθεί ότι απαιτεί την προσοχή σας."
+         ],
+         "In progress": [
+            "Σε εξέλιξη"
+         ],
+         "Automatic translation failed repeatedly and WPML stopped retrying. Resend or discard the job from the Translation Dashboard, or cancel it here.": [
+            "Η αυτόματη μετάφραση απέτυχε επανειλημμένα και το WPML σταμάτησε τις προσπάθειες. Στείλτε ξανά ή απορρίψτε την εργασία από τον Πίνακα ελέγχου μετάφρασης ή ακυρώστε την εδώ."
+         ],
+         "Needs update": [
+            "Χρειάζεται ενημέρωση"
+         ],
+         "Scheduled — Pending review": [
+            "Προγραμματισμένο — Εκκρεμεί έλεγχος"
+         ],
+         "Private — Pending review": [
+            "Ιδιωτικό — Εκκρεμεί έλεγχος"
+         ],
+         "Draft — Pending review": [
+            "Προσχέδιο — Εκκρεμεί επιθεώρηση"
+         ],
+         "Published — Review in progress": [
+            "Δημοσιεύτηκε — Επιθεώρηση σε εξέλιξη"
+         ],
+         "Scheduled — Review in progress": [
+            "Προγραμματισμένο — Έλεγχος σε εξέλιξη"
+         ],
+         "Private — Review in progress": [
+            "Ιδιωτικό — Έλεγχος σε εξέλιξη"
+         ],
+         "Draft — Review in progress": [
+            "Προσχέδιο — Επιθεώρηση σε εξέλιξη"
+         ],
+         "WPML could not reach our translation system.": [
+            "Το WPML δεν μπόρεσε να συνδεθεί με το σύστημα μετάφρασής μας."
+         ],
+         "Our translation system did not accept this job.": [
+            "Το σύστημα μετάφρασής μας δεν αποδέχτηκε αυτήν την εργασία."
+         ],
+         "WPML could not calculate the word count for this job.": [
+            "Το WPML δεν μπόρεσε να υπολογίσει τον αριθμό λέξεων για αυτήν την εργασία."
+         ],
+         "WPML could not read the price of automatic translation for this job.": [
+            "Το WPML δεν μπόρεσε να διαβάσει την τιμή της αυτόματης μετάφρασης για αυτήν την εργασία."
+         ],
+         "WPML could not prepare this job for automatic translation.": [
+            "Το WPML δεν μπόρεσε να προετοιμάσει αυτήν την εργασία για αυτόματη μετάφραση."
+         ],
+         "Sending this job to automatic translation failed.": [
+            "Η αποστολή αυτής της εργασίας στην αυτόματη μετάφραση απέτυχε."
+         ],
+         "WPML tries again within a minute.": [
+            "Το WPML θα προσπαθήσει ξανά μέσα σε ένα λεπτό."
+         ],
+         "WPML tries again in about %d minutes.": [
+            "Το WPML θα προσπαθήσει ξανά σε περίπου %d λεπτά."
+         ],
+         "WPML tries again in about %d hours.": [
+            "Το WPML θα προσπαθήσει ξανά σε περίπου %d ώρες."
+         ],
+         "%s terms are published immediately because they don't support draft mode.": [
+            "Οι όροι %s δημοσιεύονται αμέσως επειδή δεν υποστηρίζουν τη λειτουργία προσχεδίου."
+         ],
+         "%s are immediately published because they don't support draft mode.": [
+            "Τα %s δημοσιεύονται αμέσως επειδή δεν υποστηρίζουν τη λειτουργία προσχεδίου."
+         ],
+         "(no title)": [
+            "(χωρίς τίτλο)"
+         ],
+         "%1$s (ID %2$d)": [
+            "%1$s (ID %2$d)"
+         ],
+         "View original": [
+            "Προβολή πρωτοτύπου"
+         ],
+         "Automatic translation": [
+            "Αυτόματη μετάφραση"
+         ],
+         "TP ID: %d": [
+            "ID TP: %d"
+         ],
+         "Reset": [
+            "Επαναφορά"
+         ],
+         "Filter": [
+            "Φιλτράρισμα"
+         ],
+         "Reference ID (%s)": [
+            "ID αναφοράς (%s)"
+         ],
+         "Job ID (%s)": [
+            "ID εργασίας (%s)"
+         ],
+         "Title (%s)": [
+            "Τίτλος (%s)"
+         ],
+         "Type (%s)": [
+            "Τύπος (%s)"
+         ],
+         "Language (%s)": [
+            "Γλώσσα (%s)"
+         ],
+         "Batch name (%s)": [
+            "Όνομα παρτίδας (%s)"
+         ],
+         "Status (%s)": [
+            "Κατάσταση (%s)"
+         ],
+         "Translated by (%s)": [
+            "Μεταφράστηκε από (%s)"
+         ],
+         "Sent date (%s)": [
+            "Ημερομηνία αποστολής (%s)"
+         ],
+         "Deadline (%s)": [
+            "Προθεσμία (%s)"
+         ],
+         "Clear all filters": [
+            "Καθαρισμός όλων των φίλτρων"
+         ],
+         "Any Translation Service": [
+            "Οποιαδήποτε μεταφραστική υπηρεσία"
+         ],
+         "Any WordPress Translator": [
+            "Οποιοσδήποτε μεταφραστής WordPress"
+         ],
+         "From": [
+            "Από"
+         ],
+         "To": [
+            "Προς"
+         ],
+         "Anyone": [
+            "Οποιοσδήποτε"
+         ],
+         "Include jobs from translation services": [
+            "Συμπερίληψη εργασιών από μεταφραστικές υπηρεσίες"
+         ],
+         "All types": [
+            "Όλοι οι τύποι"
+         ],
+         "Select visible columns": [
+            "Επιλογή ορατών στηλών"
+         ],
+         "No Data": [
+            "Δεν υπάρχουν δεδομένα"
+         ],
+         "Sort descending": [
+            "Φθίνουσα ταξινόμηση"
+         ],
+         "Sort ascending": [
+            "Αύξουσα ταξινόμηση"
+         ],
+         "Cancel sorting": [
+            "Ακύρωση ταξινόμησης"
+         ],
+         "The bulk action is running...": [
+            "Η μαζική ενέργεια εκτελείται..."
+         ],
+         "Export all jobs to XLIFF 1.0": [
+            "Εξαγωγή όλων των εργασιών σε XLIFF 1.0"
+         ],
+         "Export all filtered jobs to XLIFF 1.0": [
+            "Εξαγωγή όλων των φιλτραρισμένων εργασιών σε XLIFF 1.0"
+         ],
+         "Export all jobs to XLIFF 1.1": [
+            "Εξαγωγή όλων των εργασιών σε XLIFF 1.1"
+         ],
+         "Export all filtered jobs to XLIFF 1.1": [
+            "Εξαγωγή όλων των φιλτραρισμένων εργασιών σε XLIFF 1.1"
+         ],
+         "Export all jobs to XLIFF 1.2": [
+            "Εξαγωγή όλων των εργασιών σε XLIFF 1.2"
+         ],
+         "Export all filtered jobs to XLIFF 1.2": [
+            "Εξαγωγή όλων των φιλτραρισμένων εργασιών σε XLIFF 1.2"
+         ],
+         "Export": [
+            "Εξαγωγή"
+         ],
+         "Select File": [
+            "Επιλογή αρχείου"
+         ],
+         ".xliff .zip": [
+            ".xliff .zip"
+         ],
+         "Importing": [
+            "Εισαγωγή"
+         ],
+         "Import": [
+            "Εισαγωγή"
+         ],
+         "Import / Export XLIFF": [
+            "Εισαγωγή / Εξαγωγή XLIFF"
+         ],
+         "Actions": [
+            "Ενέργειες"
+         ],
+         "Batch name": [
+            "Όνομα παρτίδας"
+         ],
+         "Filter by %s": [
+            "Φιλτράρισμα κατά %s"
+         ],
+         "WPML's id for this translation. It stays the same when the job is sent again.": [
+            "Το ID του WPML για αυτή τη μετάφραση. Παραμένει το ίδιο όταν η εργασία αποστέλλεται ξανά."
+         ],
+         "The number in exported XLIFF file names. It changes when the job is sent again.": [
+            "Ο αριθμός στα ονόματα των αρχείων XLIFF που εξάγονται. Αλλάζει όταν η εργασία αποστέλλεται ξανά."
+         ],
+         "Title": [
+            "Τίτλος"
+         ],
+         "Approve translation reviews": [
+            "Έγκριση επιθεωρήσεων μετάφρασης"
+         ],
+         "Cancel jobs": [
+            "Ακύρωση εργασιών"
+         ],
+         "Cancel translation reviews": [
+            "Ακύρωση επιθεωρήσεων μετάφρασης"
+         ],
+         "Export to XLIFF %s": [
+            "Εξαγωγή σε XLIFF %s"
+         ],
+         "Get translations": [
+            "Λήψη μεταφράσεων"
+         ],
+         "This action does not apply to any of the selected translation jobs": [
+            "Αυτή η ενέργεια δεν ισχύει για καμία από τις επιλεγμένες εργασίες μετάφρασης"
+         ],
+         "%d translation is still in progress. You will not be charged for it.": [
+            "%d μετάφραση είναι ακόμη σε εξέλιξη. Δεν θα χρεωθείτε για αυτήν.",
+            "%d μεταφράσεις είναι ακόμη σε εξέλιξη. Δεν θα χρεωθείτε για αυτές."
+         ],
+         "usage ledger": [
+            "καθολικό χρήσης"
+         ],
+         "Cancelled. %1$d translation was in progress; its %2$s words are back on your account. Details:": [
+            "Ακυρώθηκε. %1$d μετάφραση ήταν σε εξέλιξη. Οι %2$s λέξεις της επέστρεψαν στον λογαριασμό σας. Λεπτομέρειες:",
+            "Ακυρώθηκαν. %1$d μεταφράσεις ήταν σε εξέλιξη. Οι %2$s λέξεις τους επέστρεψαν στον λογαριασμό σας. Λεπτομέρειες:"
+         ],
+         "Cancelled. We asked to return the words for %d translation in progress; the usage ledger shows it once confirmed.": [
+            "Ακυρώθηκε. Ζητήσαμε την επιστροφή των λέξεων για %d μετάφραση σε εξέλιξη. Το καθολικό χρήσης θα τις εμφανίσει μόλις επιβεβαιωθούν.",
+            "Ακυρώθηκαν. Ζητήσαμε την επιστροφή των λέξεων για %d μεταφράσεις σε εξέλιξη. Το καθολικό χρήσης θα τις εμφανίσει μόλις επιβεβαιωθούν."
+         ],
+         "Translations have been downloaded": [
+            "Οι μεταφράσεις έχουν ληφθεί"
+         ],
+         "Translation has been downloaded": [
+            "Η μετάφραση έχει ληφθεί"
+         ],
+         "Translations could not be downloaded": [
+            "Δεν ήταν δυνατή η λήψη των μεταφράσεων"
+         ],
+         "Translation could not be downloaded": [
+            "Δεν ήταν δυνατή η λήψη της μετάφρασης"
+         ],
+         "paused after repeated failures, will be retried automatically — %s": [
+            "σε παύση μετά από επανειλημμένες αποτυχίες, θα γίνει αυτόματη επανάληψη — %s"
+         ],
+         "%d translation could not be downloaded": [
+            "Δεν ήταν δυνατή η λήψη %d μετάφρασης",
+            "Δεν ήταν δυνατή η λήψη %d μεταφράσεων"
+         ],
+         "%d translation has been downloaded": [
+            "%d μετάφραση έχει ληφθεί",
+            "%d μεταφράσεις έχουν ληφθεί"
+         ],
+         "No valid jobs selected to approve translations reviews!": [
+            "Δεν επιλέχθηκαν έγκυρες εργασίες για έγκριση επιθεωρήσεων μετάφρασης!"
+         ],
+         "%1$s (%2$s)": [
+            "%1$s (%2$s)"
+         ],
+         "%s was not approved because it is still open for editing.": [
+            "Η μετάφραση %s δεν εγκρίθηκε επειδή είναι ακόμα ανοιχτή για επεξεργασία.",
+            "Οι μεταφράσεις %s δεν εγκρίθηκαν επειδή είναι ακόμα ανοιχτές για επεξεργασία."
+         ],
+         "Approving it now would publish the translation without the edits.": [
+            "Αν την εγκρίνετε τώρα, η μετάφραση θα δημοσιευτεί χωρίς τις αλλαγές.",
+            "Αν τις εγκρίνετε τώρα, οι μεταφράσεις θα δημοσιευτούν χωρίς τις αλλαγές."
+         ],
+         "Click Continue reviewing, finish the edits and click Complete in the editor.": [
+            "Κάντε κλικ στο «Συνέχιση επιθεώρησης», ολοκληρώστε τις αλλαγές και κάντε κλικ στο «Ολοκλήρωση» στο πρόγραμμα επεξεργασίας."
+         ],
+         "Then approve the translation here.": [
+            "Στη συνέχεια, εγκρίνετε τη μετάφραση εδώ.",
+            "Στη συνέχεια, εγκρίνετε τις μεταφράσεις εδώ."
+         ],
+         "If the editor does not open, send the content to translation again from the Translation Dashboard.": [
+            "Εάν το πρόγραμμα επεξεργασίας δεν ανοίγει, στείλτε ξανά το περιεχόμενο για μετάφραση από τον Πίνακα ελέγχου μετάφρασης."
+         ],
+         "Approving translations reviews failed!": [
+            "Η έγκριση των επιθεωρήσεων μετάφρασης απέτυχε!"
+         ],
+         "Failed approving translations for the following posts: ": [
+            "Αποτυχία έγκρισης μεταφράσεων για τα ακόλουθα άρθρα: "
+         ],
+         "Translations reviews approved successfully!": [
+            "Οι επιθεωρήσεις μετάφρασης εγκρίθηκαν με επιτυχία!"
+         ],
+         "The translator has been assigned to the job": [
+            "Ο μεταφραστής ανατέθηκε στην εργασία"
+         ],
+         "The translator could not be assigned to the job": [
+            "Δεν ήταν δυνατή η ανάθεση του μεταφραστή στην εργασία"
+         ],
+         "The jobs have been cancelled": [
+            "Οι εργασίες έχουν ακυρωθεί"
+         ],
+         "The job has been cancelled": [
+            "Η εργασία έχει ακυρωθεί"
+         ],
+         "The jobs could not be cancelled": [
+            "Δεν ήταν δυνατή η ακύρωση των εργασιών"
+         ],
+         "The job could not be cancelled": [
+            "Δεν ήταν δυνατή η ακύρωση της εργασίας"
+         ],
+         "Translation reviews have been canceled": [
+            "Οι επιθεωρήσεις μετάφρασης έχουν ακυρωθεί"
+         ],
+         "Translation review has been canceled": [
+            "Η επιθεώρηση μετάφρασης έχει ακυρωθεί"
+         ],
+         "Translation reviews could not be canceled": [
+            "Δεν ήταν δυνατή η ακύρωση των επιθεωρήσεων μετάφρασης"
+         ],
+         "Translation review could not be canceled": [
+            "Δεν ήταν δυνατή η ακύρωση της επιθεώρησης μετάφρασης"
+         ],
+         "Translated by": [
+            "Μεταφράστηκε από"
+         ],
+         "Sent on": [
+            "Απεστάλη στις"
+         ],
+         "Deadline": [
+            "Προθεσμία"
+         ],
+         "Status": [
+            "Κατάσταση"
+         ],
+         "Pending review": [
+            "Εκκρεμεί επιθεώρηση"
+         ],
+         "Reference ID": [
+            "ID αναφοράς"
+         ],
+         "Job ID": [
+            "ID εργασίας"
+         ],
+         "Type": [
+            "Τύπος"
+         ],
+         "Languages": [
+            "Γλώσσες"
+         ],
+         "Download XLIFF file couldn't be finished": [
+            "Η λήψη του αρχείου XLIFF δεν ήταν δυνατό να ολοκληρωθεί"
+         ],
+         "Could not load jobs for export": [
+            "Δεν ήταν δυνατή η φόρτωση των εργασιών για εξαγωγή"
+         ],
+         "The export to XLIFF failed": [
+            "Η εξαγωγή σε XLIFF απέτυχε"
+         ],
+         "Imported %d jobs": [
+            "Εισήχθησαν %d εργασίες"
+         ],
+         "Imported one job": [
+            "Εισήχθη μία εργασία"
+         ],
+         "Could not import any job": [
+            "Δεν ήταν δυνατή η εισαγωγή καμίας εργασίας"
+         ],
+         "Import failed!": [
+            "Η εισαγωγή απέτυχε!"
+         ],
+         "Loading translations queue": [
+            "Φόρτωση ουράς μεταφράσεων"
+         ],
+         "Loading translation jobs": [
+            "Φόρτωση εργασιών μετάφρασης"
+         ],
+         "Jobs could not be loaded": [
+            "Δεν ήταν δυνατή η φόρτωση των εργασιών"
+         ],
+         "This translator cannot translate this language pair.": [
+            "Αυτός ο μεταφραστής δεν μπορεί να μεταφράσει αυτό το ζεύγος γλωσσών."
+         ],
+         "This translator is no longer available. Reload the page and choose a translator again.": [
+            "Αυτός ο μεταφραστής δεν είναι πλέον διαθέσιμος. Ανανεώστε τη σελίδα και επιλέξτε ξανά έναν μεταφραστή."
+         ],
+         "Specify some jobs to resign": [
+            "Προσδιορίστε ορισμένες εργασίες για αποδέσμευση"
+         ],
+         "We could not resign jobs: %s": [
+            "Δεν ήταν δυνατή η παραίτηση από τις εργασίες: %s"
+         ],
+         "Resigned from jobs": [
+            "Υποβλήθηκε παραίτηση από τις εργασίες"
+         ],
+         "Resigned from job": [
+            "Υποβλήθηκε παραίτηση από την εργασία"
+         ],
+         "Failed to resign from jobs": [
+            "Αποτυχία παραίτησης από τις εργασίες"
+         ],
+         "Synchronization with the Professional Translation service has failed": [
+            "Ο συγχρονισμός με την επαγγελματική μεταφραστική υπηρεσία απέτυχε"
+         ],
+         "%d batches are still being processed by the translation service. Check again in a few minutes.": [
+            "%d παρτίδες βρίσκονται ακόμη υπό επεξεργασία από τη μεταφραστική υπηρεσία. Ελέγξτε ξανά σε λίγα λεπτά."
+         ],
+         "Batch sync finished successfully!": [
+            "Ο συγχρονισμός παρτίδας ολοκληρώθηκε με επιτυχία!"
+         ],
+         "Batch sync couldn't be finished": [
+            "Ο συγχρονισμός παρτίδας δεν ήταν δυνατό να ολοκληρωθεί"
+         ],
+         "More details": [
+            "Περισσότερες λεπτομέρειες"
+         ],
+         "%s job was left out of the export.": [
+            "%s εργασία παραλείφθηκε από την εξαγωγή.",
+            "%s εργασίες παραλείφθηκαν από την εξαγωγή."
+         ],
+         "%s job could not be exported. No file was downloaded.": [
+            "Δεν ήταν δυνατή η εξαγωγή %s εργασίας. Δεν έγινε λήψη κανενός αρχείου.",
+            "Δεν ήταν δυνατή η εξαγωγή %s εργασιών. Δεν έγινε λήψη κανενός αρχείου."
+         ],
+         "This job was saved while this server had the PHP zlib extension, so its text is stored compressed. PHP on this server has no zlib now, so WPML cannot read it. Ask your hosting provider to enable the PHP zlib extension, then export it again.": [
+            "Αυτή η εργασία αποθηκεύτηκε ενώ αυτός ο διακομιστής διέθετε την επέκταση PHP zlib, επομένως το κείμενό της είναι αποθηκευμένο σε συμπιεσμένη μορφή. Η PHP σε αυτόν τον διακομιστή δεν διαθέτει zlib τώρα, επομένως το WPML δεν μπορεί να το διαβάσει. Ζητήστε από τον πάροχο φιλοξενίας σας να ενεργοποιήσει την επέκταση PHP zlib και, στη συνέχεια, εξάγετέ την ξανά.",
+            "Αυτές οι εργασίες αποθηκεύτηκαν ενώ αυτός ο διακομιστής διέθετε την επέκταση PHP zlib, επομένως το κείμενό τους είναι αποθηκευμένο σε συμπιεσμένη μορφή. Η PHP σε αυτόν τον διακομιστή δεν διαθέτει zlib τώρα, επομένως το WPML δεν μπορεί να τις διαβάσει. Ζητήστε από τον πάροχο φιλοξενίας σας να ενεργοποιήσει την επέκταση PHP zlib και, στη συνέχεια, εξάγετέ τες ξανά."
+         ],
+         "This job could not be exported.": [
+            "Δεν ήταν δυνατή η εξαγωγή αυτής της εργασίας.",
+            "Δεν ήταν δυνατή η εξαγωγή αυτών των εργασιών."
+         ],
+         "%1$s (job %2$s)": [
+            "%1$s (εργασία %2$s)"
+         ],
+         "Job %s": [
+            "Εργασία %s"
+         ],
+         "and %s more job": [
+            "και %s ακόμη εργασία",
+            "και %s ακόμη εργασίες"
+         ],
+         "Our translation system did not accept this request (it answered %d). Wait a minute and try again, and contact WPML support if it keeps happening.": [
+            "Το μεταφραστικό μας σύστημα δεν αποδέχτηκε αυτό το αίτημα (απάντησε %d). Περιμένετε ένα λεπτό και δοκιμάστε ξανά, και επικοινωνήστε με την υποστήριξη του WPML εάν το πρόβλημα συνεχιστεί."
+         ],
+         "The site stopped answering before this translation was confirmed. If it was not saved, the next download takes it again.": [
+            "Ο ιστότοπος σταμάτησε να αποκρίνεται πριν επιβεβαιωθεί αυτή η μετάφραση. Εάν δεν αποθηκεύτηκε, η επόμενη λήψη θα την ανακτήσει ξανά."
+         ]
+      }
+   }
+}

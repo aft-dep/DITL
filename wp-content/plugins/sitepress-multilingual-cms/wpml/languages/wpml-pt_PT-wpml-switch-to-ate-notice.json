@@ -1,0 +1,54 @@
+{
+   "domain": "messages",
+   "locale_data": {
+      "messages": {
+         "": {
+            "domain": "messages",
+            "plural_forms": "nplurals=2; plural=(n != 1);",
+            "lang": "pt_PT"
+         },
+         "Close banner": [
+            "Fechar faixa"
+         ],
+         "Automatic translation is off": [
+            "A tradução automática está desativada"
+         ],
+         "To translate automatically, WPML needs an active automatic translation account.": [
+            "Para traduzir automaticamente, o WPML precisa de uma conta de tradução automática ativa."
+         ],
+         "Turn on automatic translation": [
+            "Ativar a tradução automática"
+         ],
+         "Get More Features with WPML's <b>Advanced Translation Editor</b>": [
+            "Obtenha mais funcionalidades com o <b>Advanced Translation Editor</b> do WPML"
+         ],
+         "You're using the <b>Classic Translation Editor</b>, an old legacy tool, and missing out on the many features and efficiency of our <b>Advanced Translation Editor</b>:": [
+            "Está a utilizar o <b>Classic Translation Editor</b>, uma ferramenta legada antiga, e a perder as inúmeras funcionalidades e a eficiência do nosso <b>Advanced Translation Editor</b>:"
+         ],
+         "Translation Memory": [
+            "Memória de tradução"
+         ],
+         "HTML Protection": [
+            "Proteção de HTML"
+         ],
+         "Glossary": [
+            "Glossário"
+         ],
+         "Spellchecker": [
+            "Corretor ortográfico"
+         ],
+         "AI Assistant": [
+            "Assistente de IA"
+         ],
+         "Automatic Translation": [
+            "Tradução automática"
+         ],
+         "Switch now for a faster, more convenient, and reliable translation experience.": [
+            "Mude agora para uma experiência de tradução mais rápida, prática e fiável."
+         ],
+         "Switch Now": [
+            "Mudar agora"
+         ]
+      }
+   }
+}
