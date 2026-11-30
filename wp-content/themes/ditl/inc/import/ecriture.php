@@ -40,7 +40,9 @@
  * groupes de traduction sont des termes dont le compteur doit rester exact,
  * un compteur differe a 0 lui fait supprimer le groupe et casse la liaison
  * des traductions) ; synchronisation Polylang des taxonomies de la boite et
- * de l'image a la une suspendue (chaque ligne fait foi pour sa langue) ;
+ * de l'image a la une suspendue (chaque ligne fait foi pour sa langue), de
+ * meme que la synchronisation des taxonomies de WPML (reglage
+ * sync_post_taxonomies, neutralise en memoire le temps du lot) ;
  * purge complete de WP Fastest Cache a chaque publication suspendue,
  * remplacee par UNE purge en fin de lot si une fiche publiee a ete ecrite.
  *
@@ -187,6 +189,7 @@ function ditl_import_debut_ecriture() {
 
 	add_filter( 'pll_copy_taxonomies', 'ditl_import_filtre_synchro_taxonomies', 99, 2 );
 	add_filter( 'pll_copy_post_metas', 'ditl_import_filtre_synchro_metas', 99, 3 );
+	ditl_import_suspendre_synchro_wpml( true );
 
 	ditl_import_detacher_purge_cache();
 }
@@ -205,6 +208,7 @@ function ditl_import_fin_ecriture() {
 
 	remove_filter( 'pll_copy_taxonomies', 'ditl_import_filtre_synchro_taxonomies', 99 );
 	remove_filter( 'pll_copy_post_metas', 'ditl_import_filtre_synchro_metas', 99 );
+	ditl_import_suspendre_synchro_wpml( false );
 
 	ditl_import_rattacher_purge_cache();
 
@@ -213,6 +217,65 @@ function ditl_import_fin_ecriture() {
 	}
 
 	$GLOBALS['ditl_import_publications'] = 0;
+}
+
+/**
+ * Pendant un import : pas de synchronisation WPML des taxonomies entre
+ * traductions (equivalent du filtre pll_copy_taxonomies ci-dessus).
+ *
+ * WPML recopie les termes d'une fiche vers ses traductions a chaque
+ * wp_set_object_terms (et retire ceux qu'on enleve) quand le reglage
+ * sync_post_taxonomies est actif : la ligne de l'original ecraserait les
+ * choix des autres langues. Le reglage n'a pas de filtre : il est neutralise
+ * dans les reglages charges en memoire pour la requete, puis remis a sa
+ * valeur. Si WPML enregistre ses reglages pendant le lot, le filtre
+ * ditl_import_proteger_synchro_wpml() y remet la valeur d'origine : le 0
+ * n'est jamais ecrit en base.
+ *
+ * @param bool $suspendre True au debut du lot, false a la fin.
+ */
+function ditl_import_suspendre_synchro_wpml( $suspendre ) {
+	if ( 'wpml' !== ditl_ml_extension() || ! function_exists( 'wpml_get_setting' ) ) {
+		return;
+	}
+
+	if ( $suspendre ) {
+		$valeur = wpml_get_setting( 'sync_post_taxonomies', null );
+
+		if ( null === $valeur || ! isset( $GLOBALS['sitepress_settings'] ) || ! is_array( $GLOBALS['sitepress_settings'] ) ) {
+			return;
+		}
+
+		$GLOBALS['ditl_import_synchro_wpml']                   = $valeur;
+		$GLOBALS['sitepress_settings']['sync_post_taxonomies'] = 0;
+		add_filter( 'pre_update_option_icl_sitepress_settings', 'ditl_import_proteger_synchro_wpml' );
+		return;
+	}
+
+	remove_filter( 'pre_update_option_icl_sitepress_settings', 'ditl_import_proteger_synchro_wpml' );
+
+	if ( array_key_exists( 'ditl_import_synchro_wpml', $GLOBALS ) ) {
+		if ( isset( $GLOBALS['sitepress_settings'] ) && is_array( $GLOBALS['sitepress_settings'] ) ) {
+			$GLOBALS['sitepress_settings']['sync_post_taxonomies'] = $GLOBALS['ditl_import_synchro_wpml'];
+		}
+
+		unset( $GLOBALS['ditl_import_synchro_wpml'] );
+	}
+}
+
+/**
+ * Pendant un import : tout enregistrement des reglages WPML garde la valeur
+ * d'origine de sync_post_taxonomies (la neutralisation reste en memoire).
+ *
+ * @param mixed $valeur Reglages WPML sur le point d'etre enregistres.
+ * @return mixed
+ */
+function ditl_import_proteger_synchro_wpml( $valeur ) {
+	if ( is_array( $valeur ) && array_key_exists( 'ditl_import_synchro_wpml', $GLOBALS ) ) {
+		$valeur['sync_post_taxonomies'] = $GLOBALS['ditl_import_synchro_wpml'];
+	}
+
+	return $valeur;
 }
 
 /**

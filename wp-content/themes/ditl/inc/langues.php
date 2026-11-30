@@ -13,6 +13,9 @@
  * - Balises og:locale:alternate de Yoast SEO (une par langue traduite).
  * - Administration en francais : WPML impose sinon la langue par defaut du
  *   site (anglais) a tout compte sans langue de profil.
+ * - Nouvelle traduction d'une page a gabarit (lien "+" de WPML) : modele et
+ *   champs "copy-once" de l'original recopies des la creation de la page
+ *   vierge (sinon la traduction nait vide, voir plus bas).
  *
  * Sous Polylang (retour arriere) : rien n'est ajoute, l'extension produit
  * elle-meme selecteur et og:locale:alternate, l'administration suit deja
@@ -594,3 +597,94 @@ function ditl_langues_recharger_traductions_admin() {
 	do_action( 'change_locale', $voulue );
 }
 add_action( 'after_setup_theme', 'ditl_langues_recharger_traductions_admin', 0 );
+
+/* -------------------------------------------------------------------------
+ * Nouvelle traduction d'une page a gabarit (lien "+" de WPML).
+ * ---------------------------------------------------------------------- */
+
+/**
+ * Pre-remplit une traduction creee par le "+" de WPML depuis son original.
+ *
+ * Le "+" ouvre post-new.php?post_type=page&trid=..&lang=..&source_lang=.. :
+ * la page vierge n'a ni modele ni champs DiTL. Sans ce pre-remplissage,
+ * l'editeur de blocs s'ouvre, et a l'enregistrement nos metaboxes
+ * (save_post_page) ecrivent des champs VIDES apres la recopie "copy-once" de
+ * WPML (wpml_after_save_post) : la traduction nait vide et la recopie est
+ * marquee faite. On recopie donc des la creation de la page vierge, sur
+ * cette page seulement : le modele de l'original (ecran classique et
+ * metaboxes du gabarit) et les champs declares "copy-once" dans
+ * wpml-config.xml qu'elle n'a pas encore. Les metaboxes s'affichent alors
+ * remplies avec le contenu de l'original, a traduire.
+ *
+ * @param int     $post_id ID de la page vierge (auto-draft).
+ * @param WP_Post $post    Page vierge.
+ */
+function ditl_langues_preremplir_traduction( $post_id, $post ) {
+	if ( ! ditl_langues_actif() || ! is_admin() || 'post-new.php' !== ( isset( $GLOBALS['pagenow'] ) ? $GLOBALS['pagenow'] : '' ) ) {
+		return;
+	}
+
+	if ( ! $post instanceof WP_Post || 'page' !== $post->post_type || 'auto-draft' !== $post->post_status ) {
+		return;
+	}
+
+	// phpcs:disable WordPress.Security.NonceVerification.Recommended -- lecture des parametres du lien "+" de WPML, aucune action sur un contenu existant.
+	$trid   = isset( $_GET['trid'] ) ? absint( $_GET['trid'] ) : 0;
+	$source = isset( $_GET['source_lang'] ) ? sanitize_key( wp_unslash( $_GET['source_lang'] ) ) : '';
+	// phpcs:enable WordPress.Security.NonceVerification.Recommended
+
+	if ( $trid <= 0 || '' === $source ) {
+		return;
+	}
+
+	$membres = apply_filters( 'wpml_get_element_translations', null, $trid, 'post_page' );
+
+	if ( ! is_array( $membres ) || ! isset( $membres[ $source ] ) || empty( $membres[ $source ]->element_id ) ) {
+		return;
+	}
+
+	$original_id = (int) $membres[ $source ]->element_id;
+	$original    = get_post( $original_id );
+
+	if ( ! $original instanceof WP_Post || 'page' !== $original->post_type || ! current_user_can( 'edit_post', $original_id ) ) {
+		return;
+	}
+
+	// Gabarits DiTL : ceux sans contenu (tout vient des champs) et
+	// l'E-learning (modele seul : ses modules sont propres a chaque langue).
+	$modele   = get_page_template_slug( $original );
+	$gabarits = function_exists( 'ditl_gabarits_sans_contenu' ) ? ditl_gabarits_sans_contenu() : array();
+	if ( defined( 'DITL_TPL_ELEARNING' ) ) {
+		$gabarits[] = DITL_TPL_ELEARNING;
+	}
+
+	if ( '' === $modele || ! in_array( $modele, $gabarits, true ) ) {
+		return;
+	}
+
+	update_post_meta( $post_id, '_wp_page_template', $modele );
+
+	global $sitepress;
+
+	$copie_unique = ( $sitepress && method_exists( $sitepress, 'get_custom_fields_translation_settings' ) && defined( 'WPML_COPY_ONCE_CUSTOM_FIELD' ) )
+		? (array) $sitepress->get_custom_fields_translation_settings( WPML_COPY_ONCE_CUSTOM_FIELD )
+		: array();
+
+	foreach ( $copie_unique as $cle ) {
+		$cle = (string) $cle;
+
+		if ( 0 !== strpos( $cle, '_ditl_' ) || metadata_exists( 'post', $post_id, $cle ) || ! metadata_exists( 'post', $original_id, $cle ) ) {
+			continue;
+		}
+
+		foreach ( (array) get_post_meta( $original_id, $cle ) as $valeur ) {
+			add_post_meta( $post_id, $cle, wp_slash( $valeur ) );
+		}
+	}
+
+	// Gabarit sans contenu : pas de zone de contenu (comme a l'edition).
+	if ( in_array( $modele, $sans_contenu, true ) ) {
+		remove_post_type_support( 'page', 'editor' );
+	}
+}
+add_action( 'wp_insert_post', 'ditl_langues_preremplir_traduction', 10, 2 );
