@@ -463,11 +463,11 @@ msgstr[1] "Profissões"
 
 #: inc/boite/commun.php:132
 msgid "Quel est le métier concerné par la situation ?"
-msgstr "Qual é a profissão envolvida na situação?"
+msgstr "Qual é a profissão em causa nesta situação?"
 
 #: inc/boite/commun.php:133
 msgid "Vous avez repéré une situation de travail ou de formation qui pourrait nécessiter un aménagement. Sélectionnez le métier concerné puis laissez-vous guider par les questions d'exploration pour découvrir des adaptations possibles à mettre en œuvre."
-msgstr "Identificou uma situação de trabalho ou de formação que pode exigir uma adaptação. Selecione a profissão em causa e deixe-se guiar pelas perguntas de exploração para descobrir adaptações possíveis."
+msgstr "Identificou uma situação de trabalho ou de formação que poderá necessitar de adaptações. Selecione a profissão em causa e deixe-se guiar pelas perguntas de exploração para descobrir possíveis adaptações a implementar."
 
 #: inc/boite/commun.php:134
 msgid "Sélectionnez votre métier :"
@@ -479,11 +479,15 @@ msgstr "Tarefa"
 
 #: inc/boite/commun.php:138
 msgid "Quelle tâche est concernée dans cette situation ?"
-msgstr "Que tarefa está envolvida nesta situação?"
+msgstr "Que tarefa está em causa nesta situação?"
 
 #: inc/boite/commun.php:139
-msgid "Le métier que vous avez choisi est composé de différentes tâches à réaliser. Dans cette étape, identifiez la tâche qui pose problème dans la situation concernée puis sélectionnez-la dans la liste proposée. Si plusieurs tâches sont concernées, il sera nécessaire de réaliser plusieurs recherches."
-msgstr "A profissão escolhida é composta por diferentes tarefas. Nesta etapa, identifique a tarefa que coloca dificuldades na situação em causa e selecione-a na lista proposta. Se estiverem envolvidas várias tarefas, será necessário fazer várias pesquisas."
+msgid "Le métier que vous avez choisi est composé de différentes tâches à réaliser."
+msgstr "A profissão que escolheu é composta por diferentes tarefas a realizar."
+
+#: inc/boite/commun.php:139
+msgid "Dans cette étape vous devez identifier la tâche qui pose problème dans la situation concernée puis la sélectionner dans la liste proposée. Si plusieurs tâches sont concernées, il sera alors nécessaire de réaliser plusieurs requêtes."
+msgstr "Nesta etapa, deve identificar a tarefa que suscita dificuldades na situação em questão e, em seguida, selecioná-la na lista apresentada. Se estiverem envolvidas várias tarefas, será necessário efetuar várias consultas."
 
 #: inc/boite/commun.php:140
 msgid "Sélectionnez votre tâche :"
@@ -498,8 +502,12 @@ msgid "Quelle difficulté d'aptitude impacte la réalisation de cette tâche ?"
 msgstr "Que dificuldade de aptidão afeta a realização desta tarefa?"
 
 #: inc/boite/commun.php:148
-msgid "Une difficulté d'aptitude correspond à une limitation de la capacité à accomplir une tâche. Il est possible que plusieurs aptitudes viennent impacter une même tâche : il sera alors nécessaire de réaliser plusieurs recherches (une par aptitude concernée)."
-msgstr "Uma dificuldade de aptidão corresponde a uma limitação da capacidade de realizar uma tarefa. É possível que várias aptidões afetem uma mesma tarefa: nesse caso, será necessário fazer várias pesquisas (uma por cada aptidão em causa)."
+msgid "Il est possible que plusieurs aptitudes viennent impacter une même tâche, il sera alors nécessaire de réaliser plusieurs requêtes (une par aptitude concernée)."
+msgstr "É possível que várias aptidões venham a afetar uma mesma tarefa; nesse caso, será necessário efetuar várias consultas (uma por aptidão em causa)."
+
+#: inc/boite/commun.php:148
+msgid "Une difficulté correspond à une limitation de la capacité à accomplir une tâche."
+msgstr "Uma dificuldade corresponde a uma limitação da capacidade de realizar uma tarefa."
 
 #: inc/boite/commun.php:153
 msgid "Sélectionnez votre difficulté d'aptitude :"
@@ -510,8 +518,8 @@ msgid "Empêchement"
 msgstr "Impedimento"
 
 #: inc/boite/commun.php:157
-msgid "Comment ou où cela se manifeste-t-il ?"
-msgstr "Como ou onde se manifesta?"
+msgid "Comment / où cela se manifeste ?"
+msgstr "Como / onde é que isso se manifesta?"
 
 #: inc/boite/commun.php:158
 msgid "Cette liste permet de préciser l'aptitude concernée par la difficulté dans la réalisation de la tâche."
@@ -987,16 +995,6 @@ msgstr "Pergunta seguinte"
 msgctxt "illustration 404"
 msgid "Erreur"
 msgstr "Erro"
-
-#. translators: %s : lien vers les concepts cles du modele MDH-PPH (site du RIPPH).
-#: inc/boite/commun.php:150
-#, php-format
-msgid "Pour en savoir plus sur cette notion : %s."
-msgstr "Para saber mais sobre este conceito: %s."
-
-#: inc/boite/commun.php:151
-msgid "concepts clés du modèle MDH-PPH, sur le site du RIPPH (en anglais)"
-msgstr "conceitos-chave do modelo HDM-DCP, no sítio web do RIPPH (em inglês)"
 
 #: inc/boite/front.php:686
 msgctxt "fenetre de la boite a outils"

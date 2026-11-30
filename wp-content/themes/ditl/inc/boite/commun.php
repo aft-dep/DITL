@@ -136,25 +136,19 @@ function ditl_boite_textes_defaut() {
 			'tache'       => array(
 				'court'     => __( 'Tâche', 'ditl' ),
 				'question'  => __( 'Quelle tâche est concernée dans cette situation ?', 'ditl' ),
-				'aide'      => '<p>' . __( 'Le métier que vous avez choisi est composé de différentes tâches à réaliser. Dans cette étape, identifiez la tâche qui pose problème dans la situation concernée puis sélectionnez-la dans la liste proposée. Si plusieurs tâches sont concernées, il sera nécessaire de réaliser plusieurs recherches.', 'ditl' ) . '</p>',
+				'aide'      => '<p>' . __( 'Le métier que vous avez choisi est composé de différentes tâches à réaliser.', 'ditl' ) . "</p>\n<p>" . __( 'Dans cette étape vous devez identifier la tâche qui pose problème dans la situation concernée puis la sélectionner dans la liste proposée. Si plusieurs tâches sont concernées, il sera alors nécessaire de réaliser plusieurs requêtes.', 'ditl' ) . '</p>',
 				'etiquette' => __( 'Sélectionnez votre tâche :', 'ditl' ),
 			),
 			'difficulte'  => array(
 				'court'     => __( 'Difficulté', 'ditl' ),
 				'question'  => __( 'Quelle difficulté d\'aptitude impacte la réalisation de cette tâche ?', 'ditl' ),
-				// Lien de reference des maquettes (desktop et mobile) : intitule
-				// explicite plutot que l'URL brute (RGAA 6.1), page en anglais
-				// signalee dans l'intitule et par hreflang, meme onglet.
-				'aide'      => '<p>' . __( 'Une difficulté d\'aptitude correspond à une limitation de la capacité à accomplir une tâche. Il est possible que plusieurs aptitudes viennent impacter une même tâche : il sera alors nécessaire de réaliser plusieurs recherches (une par aptitude concernée).', 'ditl' ) . "</p>\n<p>" . sprintf(
-					/* translators: %s : lien vers les concepts cles du modele MDH-PPH (site du RIPPH). */
-					esc_html__( 'Pour en savoir plus sur cette notion : %s.', 'ditl' ),
-					'<a href="https://ripph.qc.ca/en/hdm-dcp-model/key-concepts/" hreflang="en">' . esc_html__( 'concepts clés du modèle MDH-PPH, sur le site du RIPPH (en anglais)', 'ditl' ) . '</a>'
-				) . '</p>',
+				// Textes de l'AFT du 27/11/2026 (lien RIPPH des maquettes retire a sa demande).
+				'aide'      => '<p>' . __( 'Il est possible que plusieurs aptitudes viennent impacter une même tâche, il sera alors nécessaire de réaliser plusieurs requêtes (une par aptitude concernée).', 'ditl' ) . "</p>\n<p>" . __( 'Une difficulté correspond à une limitation de la capacité à accomplir une tâche.', 'ditl' ) . '</p>',
 				'etiquette' => __( 'Sélectionnez votre difficulté d\'aptitude :', 'ditl' ),
 			),
 			'empechement' => array(
 				'court'     => __( 'Empêchement', 'ditl' ),
-				'question'  => __( 'Comment ou où cela se manifeste-t-il ?', 'ditl' ),
+				'question'  => __( 'Comment / où cela se manifeste ?', 'ditl' ),
 				'aide'      => '<p>' . __( 'Cette liste permet de préciser l\'aptitude concernée par la difficulté dans la réalisation de la tâche.', 'ditl' ) . '</p>',
 				'etiquette' => __( 'Sélectionnez votre empêchement :', 'ditl' ),
 			),

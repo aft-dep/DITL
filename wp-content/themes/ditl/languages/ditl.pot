@@ -2,14 +2,14 @@
 # This file is distributed under the same license as the DiTL theme.
 msgid ""
 msgstr ""
-"Project-Id-Version: DiTL 0.41.0\n"
+"Project-Id-Version: DiTL 0.41.1\n"
 "Report-Msgid-Bugs-To: \n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: DiTL\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-30T20:25:57+00:00\n"
+"POT-Creation-Date: 2026-11-30T21:01:00+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: ditl\n"
@@ -94,17 +94,17 @@ msgstr ""
 msgid " : %s"
 msgstr ""
 
-#: inc/a11y.php:440
+#: inc/a11y.php:441
 msgid "Résultats de recherche pour :"
 msgstr ""
 
 #. translators: message d'erreur du champ telephone (champ Nombre de WPForms). Hors francais, reprendre le message generique "Please enter a valid number." du plugin.
-#: inc/a11y.php:716
+#: inc/a11y.php:717
 msgid "Veuillez saisir un numéro sans point de séparation, par exemple 01 23 45 67 89."
 msgstr ""
 
 #. translators: mention lue apres l'intitule d'un champ obligatoire, entre parentheses.
-#: inc/a11y.php:739
+#: inc/a11y.php:740
 msgid "obligatoire"
 msgstr ""
 
@@ -205,41 +205,41 @@ msgstr ""
 #. translators: %d : numero d'ordre du fabricant.
 #: inc/boite/admin-fiche.php:233
 #, php-format
-msgid "Fabricant %d"
+msgid "Fabricant ou fournisseur %d"
 msgstr ""
 
 #. translators: %d : numero d'ordre du fabricant.
 #: inc/boite/admin-fiche.php:235
 #, php-format
-msgid "Monter le fabricant %d"
+msgid "Monter le fabricant ou fournisseur %d"
 msgstr ""
 
 #. translators: %d : numero d'ordre du fabricant.
 #: inc/boite/admin-fiche.php:237
 #, php-format
-msgid "Descendre le fabricant %d"
+msgid "Descendre le fabricant ou fournisseur %d"
 msgstr ""
 
 #. translators: %d : numero d'ordre du fabricant.
 #: inc/boite/admin-fiche.php:239
 #, php-format
-msgid "Supprimer le fabricant %d"
+msgid "Supprimer le fabricant ou fournisseur %d"
 msgstr ""
 
 #: inc/boite/admin-fiche.php:240
-msgid "Ligne de fabricant ajoutée."
+msgid "Ligne de fabricant ou fournisseur ajoutée."
 msgstr ""
 
 #: inc/boite/admin-fiche.php:241
-msgid "Fabricant retiré."
+msgid "Fabricant ou fournisseur retiré."
 msgstr ""
 
 #: inc/boite/admin-fiche.php:242
-msgid "Fabricant déplacé."
+msgid "Fabricant ou fournisseur déplacé."
 msgstr ""
 
 #: inc/boite/admin-fiche.php:243
-msgid "Nombre maximal de fabricants atteint."
+msgid "Nombre maximal de fabricants ou fournisseurs atteint."
 msgstr ""
 
 #. translators: 1 : ratio de contraste (ex. 8,59), 2 : couleur du texte (ex. texte noir).
@@ -312,7 +312,7 @@ msgid "Informations de la fiche"
 msgstr ""
 
 #: inc/boite/admin-fiche.php:514
-msgid "Nom du fabricant"
+msgid "Nom du fabricant ou fournisseur"
 msgstr ""
 
 #: inc/boite/admin-fiche.php:518
@@ -359,15 +359,15 @@ msgid "Précautions, limites et conditions de mise en place de l'outil. Mise en 
 msgstr ""
 
 #: inc/boite/admin-fiche.php:570
-msgid "Fabricants"
+msgid "Fabricants / Fournisseurs"
 msgstr ""
 
 #: inc/boite/admin-fiche.php:571
-msgid "Nom et site web de chaque fabricant ou distributeur, dans l'ordre d'affichage. Une ligne laissée vide est ignorée."
+msgid "Nom et site web de chaque fabricant ou fournisseur, dans l'ordre d'affichage. Une ligne laissée vide est ignorée."
 msgstr ""
 
 #: inc/boite/admin-fiche.php:577
-msgid "Ajouter un fabricant"
+msgid "Ajouter un fabricant ou fournisseur"
 msgstr ""
 
 #: inc/boite/admin-fiche.php:584
@@ -691,7 +691,11 @@ msgid "Quelle tâche est concernée dans cette situation ?"
 msgstr ""
 
 #: inc/boite/commun.php:139
-msgid "Le métier que vous avez choisi est composé de différentes tâches à réaliser. Dans cette étape, identifiez la tâche qui pose problème dans la situation concernée puis sélectionnez-la dans la liste proposée. Si plusieurs tâches sont concernées, il sera nécessaire de réaliser plusieurs recherches."
+msgid "Le métier que vous avez choisi est composé de différentes tâches à réaliser."
+msgstr ""
+
+#: inc/boite/commun.php:139
+msgid "Dans cette étape vous devez identifier la tâche qui pose problème dans la situation concernée puis la sélectionner dans la liste proposée. Si plusieurs tâches sont concernées, il sera alors nécessaire de réaliser plusieurs requêtes."
 msgstr ""
 
 #: inc/boite/commun.php:140
@@ -706,61 +710,55 @@ msgstr ""
 msgid "Quelle difficulté d'aptitude impacte la réalisation de cette tâche ?"
 msgstr ""
 
-#: inc/boite/commun.php:148
-msgid "Une difficulté d'aptitude correspond à une limitation de la capacité à accomplir une tâche. Il est possible que plusieurs aptitudes viennent impacter une même tâche : il sera alors nécessaire de réaliser plusieurs recherches (une par aptitude concernée)."
+#: inc/boite/commun.php:146
+msgid "Il est possible que plusieurs aptitudes viennent impacter une même tâche, il sera alors nécessaire de réaliser plusieurs requêtes (une par aptitude concernée)."
 msgstr ""
 
-#. translators: %s : lien vers les concepts cles du modele MDH-PPH (site du RIPPH).
-#: inc/boite/commun.php:150
-#, php-format
-msgid "Pour en savoir plus sur cette notion : %s."
+#: inc/boite/commun.php:146
+msgid "Une difficulté correspond à une limitation de la capacité à accomplir une tâche."
 msgstr ""
 
-#: inc/boite/commun.php:151
-msgid "concepts clés du modèle MDH-PPH, sur le site du RIPPH (en anglais)"
-msgstr ""
-
-#: inc/boite/commun.php:153
+#: inc/boite/commun.php:147
 msgid "Sélectionnez votre difficulté d'aptitude :"
 msgstr ""
 
-#: inc/boite/commun.php:156
+#: inc/boite/commun.php:150
 msgid "Empêchement"
 msgstr ""
 
-#: inc/boite/commun.php:157
-msgid "Comment ou où cela se manifeste-t-il ?"
+#: inc/boite/commun.php:151
+msgid "Comment / où cela se manifeste ?"
 msgstr ""
 
-#: inc/boite/commun.php:158
+#: inc/boite/commun.php:152
 msgid "Cette liste permet de préciser l'aptitude concernée par la difficulté dans la réalisation de la tâche."
 msgstr ""
 
-#: inc/boite/commun.php:159
+#: inc/boite/commun.php:153
 msgid "Sélectionnez votre empêchement :"
 msgstr ""
 
-#: inc/boite/commun.php:162
+#: inc/boite/commun.php:156
 msgid "Vos solutions"
 msgstr ""
 
-#: inc/boite/commun.php:163
+#: inc/boite/commun.php:157
 msgid "Vos outils"
 msgstr ""
 
-#: inc/boite/commun.php:164
+#: inc/boite/commun.php:158
 msgid "Votre profil"
 msgstr ""
 
-#: inc/boite/commun.php:165
+#: inc/boite/commun.php:159
 msgid "Filtrer les outils"
 msgstr ""
 
-#: inc/boite/commun.php:166
+#: inc/boite/commun.php:160
 msgid "Aucun outil ne correspond à cette situation pour le moment. Vous pouvez modifier une de vos réponses ou consulter tous les outils."
 msgstr ""
 
-#: inc/boite/commun.php:167
+#: inc/boite/commun.php:161
 msgid "Tous les outils"
 msgstr ""
 
