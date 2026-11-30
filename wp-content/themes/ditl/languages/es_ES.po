@@ -57,46 +57,6 @@ msgstr "No se encuentra la página que busca."
 msgid "Revenir à la page d'accueil"
 msgstr "Volver a la página de inicio"
 
-#. translators: %d : numero d'ordre du fabricant.
-#: inc/boite/admin-fiche.php:233
-#, php-format
-msgid "Fabricant %d"
-msgstr ""
-
-#. translators: %d : numero d'ordre du fabricant.
-#: inc/boite/admin-fiche.php:235
-#, php-format
-msgid "Monter le fabricant %d"
-msgstr ""
-
-#. translators: %d : numero d'ordre du fabricant.
-#: inc/boite/admin-fiche.php:237
-#, php-format
-msgid "Descendre le fabricant %d"
-msgstr ""
-
-#. translators: %d : numero d'ordre du fabricant.
-#: inc/boite/admin-fiche.php:239
-#, php-format
-msgid "Supprimer le fabricant %d"
-msgstr ""
-
-#: inc/boite/admin-fiche.php:240
-msgid "Ligne de fabricant ajoutée."
-msgstr ""
-
-#: inc/boite/admin-fiche.php:241
-msgid "Fabricant retiré."
-msgstr ""
-
-#: inc/boite/admin-fiche.php:242
-msgid "Fabricant déplacé."
-msgstr ""
-
-#: inc/boite/admin-fiche.php:243
-msgid "Nombre maximal de fabricants atteint."
-msgstr ""
-
 #. translators: 1 : ratio de contraste (ex. 8,59), 2 : couleur du texte (ex. texte noir).
 #: inc/boite/admin-fiche.php:245
 #: inc/boite/admin-termes.php:443
@@ -158,10 +118,6 @@ msgstr ""
 msgid "Informations de la fiche"
 msgstr ""
 
-#: inc/boite/admin-fiche.php:514
-msgid "Nom du fabricant"
-msgstr ""
-
 #: inc/boite/admin-fiche.php:518
 msgid "Site web (adresse)"
 msgstr ""
@@ -202,18 +158,6 @@ msgstr "Puntos de atención"
 
 #: inc/boite/admin-fiche.php:566
 msgid "Précautions, limites et conditions de mise en place de l'outil. Mise en forme : gras, italique, listes, liens."
-msgstr ""
-
-#: inc/boite/admin-fiche.php:570
-msgid "Fabricants"
-msgstr ""
-
-#: inc/boite/admin-fiche.php:571
-msgid "Nom et site web de chaque fabricant ou distributeur, dans l'ordre d'affichage. Une ligne laissée vide est ignorée."
-msgstr ""
-
-#: inc/boite/admin-fiche.php:577
-msgid "Ajouter un fabricant"
 msgstr ""
 
 #: inc/boite/admin-fiche.php:584
