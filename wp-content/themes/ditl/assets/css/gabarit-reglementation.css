@@ -110,10 +110,13 @@
  * sur le meme fond blanc.
  * ------------------------------------------------------------------------ */
 
+/* 8em (9.8em sur la maquette a 4 pays) : les 5 pays (liste du 10/11/2026)
+   tiennent sur une ligne en grand ecran, noms les plus longs compris
+   (Deutschland, Frankreich). */
 .ditl-regl ul.ditl-regl__onglets {
 	display: grid;
-	grid-template-columns: repeat(auto-fit, minmax(9.8em, 1fr));
-	grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.8em), 1fr));
+	grid-template-columns: repeat(auto-fit, minmax(8em, 1fr));
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 8em), 1fr));
 	gap: 4px 2.5641%;
 	margin: 0 0 25px;
 	padding: 0;
