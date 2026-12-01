@@ -194,3 +194,19 @@
 #ast-mobile-header .main-header-menu .menu-link:focus-visible {
 	outline-offset: -3px;
 }
+
+/* ---------------------------------------------------------------------------
+ * Boutons du bandeau de cookies (RGAA 3.2)
+ *
+ * Complianz pose leur fond violet #9C77AD (texte blanc 3,7:1) en variables
+ * sur :root, depuis son reglage en base. Teinte accessible la plus proche
+ * #9067A3 (4,5:1), accord de l'AFT du 01/12/2026 (recette phase 1, point 22).
+ * :root:root pese plus que la regle de Complianz quel que soit l'ordre de
+ * chargement des feuilles.
+ * ------------------------------------------------------------------------ */
+
+:root:root {
+	--cmplz_button_accept_background_color: #9067a3;
+	--cmplz_button_deny_background_color: #9067a3;
+	--cmplz_button_settings_background_color: #9067a3;
+}

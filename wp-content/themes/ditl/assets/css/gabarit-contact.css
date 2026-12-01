@@ -133,15 +133,15 @@ h3.ditl-contact-bloc__titre {
  * chargees par le theme sur ce gabarit (graisse 400 seule, auto-hebergees :
  * voir ditl_url_police_locale() dans functions.php) : elles ne dependent ni
  * des feuilles qu'Elementor declarait avant sa desactivation, ni de Google.
- * Couleur : mauve de la page anglaise d'origine, commune a toutes les langues
- * depuis l'harmonisation (3,09:1 sur blanc : suffisant pour le texte de 25px
- * du grand ecran, pas pour les 22px sous 1024px ; teinte definitive liee a
- * la decision sur la palette).
+ * Couleur : mauve de la page anglaise d'origine (#A981D5, 3,09:1 sur blanc),
+ * commune a toutes les langues depuis l'harmonisation, fonce a #915EC9
+ * (4,5:1, meme teinte) pour le texte de 22px sous 1024px (RGAA 3.2, accord
+ * de l'AFT du 01/12/2026).
  */
 p.ditl-contact-bloc__texte,
 ul.ditl-contact-bloc__texte {
 	margin: 0;
-	color: #A981D5;
+	color: #915EC9;
 	font-family: "Jost", Sans-serif;
 	font-size: 25px;
 	line-height: 1.4em;

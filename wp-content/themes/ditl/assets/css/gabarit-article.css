@@ -82,16 +82,16 @@ p.ditl-art-boutons {
 /*
  * Bouton : reprise exacte des styles que le customizer Astra applique aux
  * boutons Elementor (.elementor-widget-button .elementor-button : fond et
- * bordure #b881ef, texte et survol sur la palette globale, 16px / 400,
+ * bordure #9B4EE9, texte et survol sur la palette globale, 16px / 400,
  * interlettrage 3px, rayon nul, remplissage 10px 20px) completes de la
  * base du widget bouton Elementor (inline-block, texte centre, transition).
  */
 a.ditl-art-bouton {
 	display: inline-block;
 	padding: 10px 20px;
-	border: 0 solid #b881ef;
+	border: 0 solid #9B4EE9;
 	border-radius: 0;
-	background-color: #b881ef;
+	background-color: #9B4EE9;
 	color: var(--ast-global-color-5);
 	/* 16px sur la base de 15px du theme ; suit la base reduite en mobile. */
 	font-size: 16px;

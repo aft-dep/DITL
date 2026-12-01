@@ -827,3 +827,53 @@ function ditl_a11y_complianz_sans_size( $html ) {
 	return null === $resultat ? $html : $resultat;
 }
 add_filter( 'cmplz_banner_html', 'ditl_a11y_complianz_sans_size' );
+
+/**
+ * Couleurs du theme parent remplacees par la teinte accessible la plus proche.
+ *
+ * RGAA 3.2 (contraste du texte, 4,5:1 sur blanc) : recette de la phase 1,
+ * point 22, accord de l'AFT du 01/12/2026. Les couleurs concernees sont
+ * enregistrees dans les reglages d'Astra (personnalisateur) : elles sont
+ * corrigees a la lecture, sans ecriture en base, pour que le correctif suive
+ * le code sur chaque environnement. Meme teinte, luminosite abaissee jusqu'au
+ * seuil :
+ * - orange #ECA500 (palette globale : survol des liens, boutons au survol,
+ *   menus) et #F7A500 (menu courant de l'en-tete, survol du menu du pied),
+ *   2,0 a 2,1:1 -> #9D6E00 (4,5:1) ;
+ * - violet des boutons #B881EF (2,8:1) -> #9B4EE9 (4,5:1) ;
+ * - cyan du survol du menu de l'en-tete #00B2D1 (2,5:1) -> #008299 (4,5:1).
+ * Les couleurs posees par le theme enfant sont corrigees dans ses feuilles de
+ * style (gabarit-*.css).
+ *
+ * @param mixed $valeur Valeur de l'option Astra (chaine ou tableau par ecran).
+ * @return mixed Valeur avec les couleurs remplacees.
+ */
+function ditl_a11y_couleurs_astra( $valeur ) {
+	static $remplacements = array(
+		'#eca500' => '#9D6E00',
+		'#f7a500' => '#9D6E00',
+		'#b881ef' => '#9B4EE9',
+		'#00b2d1' => '#008299',
+	);
+
+	if ( is_array( $valeur ) ) {
+		return array_map( 'ditl_a11y_couleurs_astra', $valeur );
+	}
+
+	if ( is_string( $valeur ) && isset( $remplacements[ strtolower( $valeur ) ] ) ) {
+		return $remplacements[ strtolower( $valeur ) ];
+	}
+
+	return $valeur;
+}
+
+foreach ( array(
+	'global-color-palette',
+	'button-bg-color',
+	'header-menu1-a-color-responsive',
+	'header-menu1-h-color-responsive',
+	'footer-menu-h-color-responsive',
+) as $ditl_option_couleur ) {
+	add_filter( 'astra_get_option_' . $ditl_option_couleur, 'ditl_a11y_couleurs_astra' );
+}
+unset( $ditl_option_couleur );

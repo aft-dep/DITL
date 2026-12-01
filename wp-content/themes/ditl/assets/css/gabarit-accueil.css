@@ -68,7 +68,7 @@ p.ditl-hero__sous-titre {
 	padding: 10px 20px;
 	border: 0;
 	border-radius: 0;
-	background-color: #b881ef;
+	background-color: #9B4EE9;
 	color: #FFFFFF;
 	/* Comme Astra : taille en rem, reduite avec la base html sous 545px. */
 	font-size: 16px;
@@ -87,12 +87,12 @@ p.ditl-hero__sous-titre {
 
 .ditl-bouton:hover,
 .ditl-bouton:focus {
-	background-color: #eca500;
+	background-color: #9D6E00;
 	color: #FFFFFF;
 }
 
 .ditl-hero__bouton {
-	background-color: #F7A300;
+	background-color: #9D6E00;
 	font-weight: normal;
 	text-transform: uppercase;
 }
@@ -146,7 +146,7 @@ h2.ditl-accueil-pres__titre {
 }
 
 .ditl-accueil-pres__bouton {
-	background-color: #9D76B1;
+	background-color: #9165A7;
 }
 
 @media (min-width: 768px) {
@@ -387,7 +387,7 @@ h2.ditl-accueil-actus__titre {
 
 .ditl-actu-item__categorie a {
 	display: inline-flex;
-	color: #EF233C;
+	color: #EB112C;
 	font-size: 10px;
 	font-weight: 500;
 	text-transform: uppercase;
@@ -441,7 +441,7 @@ p.ditl-actu-item__meta {
 	order: 3;
 	margin: 0;
 	padding-top: 10px;
-	color: #8D99AE;
+	color: #687792;
 	font-size: 11px;
 	font-weight: 500;
 	line-height: 1;
@@ -455,7 +455,7 @@ p.ditl-actu-item__meta {
 }
 
 .ditl-actu-item__auteur a {
-	color: #8D99AE;
+	color: #687792;
 	font-weight: 500;
 	transition: color 0.3s cubic-bezier(0.34, 0.01, 0.58, 1);
 }
@@ -588,7 +588,7 @@ h2.ditl-accueil-part__titre {
 
 .ditl-accueil-part__bouton {
 	padding: 26px;
-	background-color: #F7A300;
+	background-color: #9D6E00;
 	font-weight: normal;
 	text-transform: uppercase;
 }
