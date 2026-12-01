@@ -688,3 +688,49 @@ function ditl_langues_preremplir_traduction( $post_id, $post ) {
 	}
 }
 add_action( 'wp_insert_post', 'ditl_langues_preremplir_traduction', 10, 2 );
+
+/* -------------------------------------------------------------------------
+ * Redirections des deux pages reclassees dans leur langue a la bascule.
+ * ---------------------------------------------------------------------- */
+
+/**
+ * Redirige en 301 les anciennes adresses des pages reclassees par
+ * cli/migrer-wpml.php (parametre DITL_WPML_RECLASSER_PAGES_MAL_CLASSEES,
+ * accord du client du 01/12/2026) : la page Projet espagnole 3132 etait
+ * rangee en portugais (/pt/proyecto-ditl/) et la page Livrable 2 allemande
+ * 4119 en espagnol (/es/produkt-2/). Iso-SEO : l'ancienne adresse indexee
+ * mene a la nouvelle.
+ *
+ * Seulement sur une 404 (aucune autre page ne repond a l'ancienne adresse)
+ * et si la page a bien change d'adresse (sans effet avant la bascule ou
+ * sous Polylang). Chaine de requete conservee.
+ */
+function ditl_langues_redirection_pages_reclassees() {
+	if ( ! is_404() || ! ditl_langues_actif() ) {
+		return;
+	}
+
+	$anciennes = array(
+		'/pt/proyecto-ditl/' => 3132,
+		'/es/produkt-2/'     => 4119,
+	);
+
+	$chemin = (string) wp_parse_url( isset( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : '', PHP_URL_PATH ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- compare a une liste fermee.
+	$chemin = trailingslashit( strtolower( $chemin ) );
+
+	if ( ! isset( $anciennes[ $chemin ] ) || 'publish' !== get_post_status( $anciennes[ $chemin ] ) ) {
+		return;
+	}
+
+	$cible = get_permalink( $anciennes[ $chemin ] );
+
+	if ( ! $cible || trailingslashit( (string) wp_parse_url( $cible, PHP_URL_PATH ) ) === $chemin ) {
+		return;
+	}
+
+	$requete = (string) wp_parse_url( isset( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : '', PHP_URL_QUERY ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- recopiee telle quelle sur la meme origine.
+
+	wp_safe_redirect( '' !== $requete ? $cible . '?' . $requete : $cible, 301 );
+	exit;
+}
+add_action( 'template_redirect', 'ditl_langues_redirection_pages_reclassees' );
