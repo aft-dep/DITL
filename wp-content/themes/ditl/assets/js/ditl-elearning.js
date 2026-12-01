@@ -31,8 +31,13 @@
 	'use strict';
 
 	var CLASSE_AJUSTE = 'ditl-elearning__cadre--ajuste';
+	// Correctif d'integration : texte masque des boutons d'icone (debordement
+	// horizontal du theme "base") ; hauteur minimale "pied de page colle" des
+	// exports Site web (main.page : calc(100vh - 147px)) : dans une iframe a
+	// hauteur automatique, 100vh = hauteur de l'iframe, le contenu grandit avec
+	// elle et l'ajustement s'emballe sur mobile (constat du 01/12/2026).
 	var ID_CORRECTIF  = 'ditl-elearning-correctif';
-	var CORRECTIF     = '.box-toggle span,.nav-buttons .nav-button span,#exe-client-search-reset span,#packageLicense .license-label{width:1px!important;height:1px!important;overflow:hidden!important;white-space:nowrap!important}';
+	var CORRECTIF     = '.box-toggle span,.nav-buttons .nav-button span,#exe-client-search-reset span,#packageLicense .license-label{width:1px!important;height:1px!important;overflow:hidden!important;white-space:nowrap!important}.exe-web-site main.page{min-height:0!important}';
 	var AGRANDISSEMENTS_MAX = 40;
 	var FENETRE_MS          = 1000;
 
