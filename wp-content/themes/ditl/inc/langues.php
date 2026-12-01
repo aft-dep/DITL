@@ -701,12 +701,16 @@ add_action( 'wp_insert_post', 'ditl_langues_preremplir_traduction', 10, 2 );
  * 4119 en espagnol (/es/produkt-2/). Iso-SEO : l'ancienne adresse indexee
  * mene a la nouvelle.
  *
- * Seulement sur une 404 (aucune autre page ne repond a l'ancienne adresse)
- * et si la page a bien change d'adresse (sans effet avant la bascule ou
- * sous Polylang). Chaine de requete conservee.
+ * Seulement si la page a bien change d'adresse (sans effet avant la bascule
+ * ou sous Polylang). Pas de condition de 404 : WPML traduit la page demandee
+ * dans la langue de l'adresse (/pt/proyecto-ditl/ servirait la page Projet
+ * portugaise, /es/produkt-2/ le Livrable 2 espagnol) et redirect_canonical()
+ * redirigerait vers celles-ci. Accroche a "wp" (avant template_redirect,
+ * ou WPML et WordPress redirigent deja) : une redirection d'extension sur
+ * "wp" (priorite 99) devancait aussi le theme. Chaine de requete conservee.
  */
 function ditl_langues_redirection_pages_reclassees() {
-	if ( ! is_404() || ! ditl_langues_actif() ) {
+	if ( ! ditl_langues_actif() ) {
 		return;
 	}
 
@@ -722,7 +726,13 @@ function ditl_langues_redirection_pages_reclassees() {
 		return;
 	}
 
+	// WPML ajuste les ID a la langue courante (celle de l'ancienne adresse) :
+	// l'adresse de la page est calculee dans sa propre langue.
+	$langue  = apply_filters( 'wpml_element_language_code', null, array( 'element_id' => $anciennes[ $chemin ], 'element_type' => 'page' ) );
+	$langue0 = apply_filters( 'wpml_current_language', null );
+	do_action( 'wpml_switch_language', $langue );
 	$cible = get_permalink( $anciennes[ $chemin ] );
+	do_action( 'wpml_switch_language', $langue0 );
 
 	if ( ! $cible || trailingslashit( (string) wp_parse_url( $cible, PHP_URL_PATH ) ) === $chemin ) {
 		return;
@@ -733,4 +743,4 @@ function ditl_langues_redirection_pages_reclassees() {
 	wp_safe_redirect( '' !== $requete ? $cible . '?' . $requete : $cible, 301 );
 	exit;
 }
-add_action( 'template_redirect', 'ditl_langues_redirection_pages_reclassees' );
+add_action( 'wp', 'ditl_langues_redirection_pages_reclassees', 1 );
