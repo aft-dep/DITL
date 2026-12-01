@@ -50,4 +50,5 @@ if ( is_admin() ) {
 	require_once __DIR__ . '/admin-fiche.php';
 	require_once __DIR__ . '/admin-termes.php';
 	require_once __DIR__ . '/admin-page.php';
+	require_once __DIR__ . '/admin-reglages.php';
 }

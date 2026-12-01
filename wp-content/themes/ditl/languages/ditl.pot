@@ -2641,3 +2641,7 @@ msgstr ""
 msgctxt "illustration 404"
 msgid "Erreur"
 msgstr ""
+
+#: single-ditl_ressource.php
+msgid "Voir tous les fournisseurs / fabricants"
+msgstr ""

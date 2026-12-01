@@ -368,7 +368,10 @@ function ditl_import_mapper_entetes( $entetes, $schema, $fiches, $max_fab = 100 
 /**
  * Metas COMMUNES a toutes les langues d'une fiche (contrat du modele :
  * action "copy" de wpml-config.xml, appliquee aussi par Polylang qui
- * synchronise ces metas entre traductions).
+ * synchronise ces metas entre traductions) : les sources. Les fabricants /
+ * fournisseurs sont propres a chaque langue depuis le 01/12/2026 (demande de
+ * l'AFT : fournisseurs differents selon le pays) : chaque ligne garde les
+ * siens.
  *
  * L'import les traite au niveau du groupe : la valeur de la ligne de la
  * langue source (langue par defaut du site, sinon fr, sinon la premiere
@@ -377,7 +380,7 @@ function ditl_import_mapper_entetes( $entetes, $schema, $fiches, $max_fab = 100 
  * @return string[] Cles de metas.
  */
 function ditl_import_metas_communes() {
-	$metas = apply_filters( 'ditl_import_metas_communes', array( '_ditl_fabricants', '_ditl_sources' ) );
+	$metas = apply_filters( 'ditl_import_metas_communes', array( '_ditl_sources' ) );
 
 	return is_array( $metas ) ? array_values( array_filter( $metas, 'is_string' ) ) : array();
 }
@@ -388,7 +391,7 @@ function ditl_import_metas_communes() {
  * @param int $fabricants Nombre de paires fabricant_N / fabricant_N_url.
  * @return string[] En-tetes dans l'ordre du modele du 07/09.
  */
-function ditl_import_entetes_modele_fiches( $fabricants = 6 ) {
+function ditl_import_entetes_modele_fiches( $fabricants = 10 ) {
 	$entetes = array(
 		'id',
 		'group_id',

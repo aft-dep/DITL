@@ -1350,6 +1350,15 @@
 	margin-top: 0.35rem;
 }
 
+/* Lien vers le tableau de tous les fabricants / fournisseurs (reglage par langue). */
+.ditl-boite .ditl-fiche__tous-fournisseurs {
+	margin: 0.75rem 0 0;
+}
+
+.ditl-boite .ditl-fiche__liens + .ditl-fiche__tous-fournisseurs {
+	margin-top: 1rem;
+}
+
 .ditl-fiche__url {
 	display: block;
 	color: var(--ditl-boite-texte-doux);

@@ -361,3 +361,16 @@ function ditl_boite_couleur_texte( $fond ) {
 
 	return ditl_boite_ratio_contraste( $fond, '#ffffff' ) >= ditl_boite_ratio_contraste( $fond, '#000000' ) ? '#ffffff' : '#000000';
 }
+
+/**
+ * Adresse du tableau de tous les fabricants / fournisseurs dans une langue
+ * (reglage "Boite a outils > Reglages", inc/boite/admin-reglages.php).
+ *
+ * @param string $lang Code de langue a deux lettres.
+ * @return string URL, ou chaine vide si aucune adresse n'est reglee.
+ */
+function ditl_boite_lien_fournisseurs( $lang ) {
+	$liens = get_option( 'ditl_boite_lien_fournisseurs', array() );
+
+	return is_array( $liens ) && isset( $liens[ $lang ] ) && is_string( $liens[ $lang ] ) ? $liens[ $lang ] : '';
+}

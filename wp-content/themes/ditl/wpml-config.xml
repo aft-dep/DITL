@@ -10,9 +10,9 @@
 		Un bloc par chantier, signale par un commentaire dans chaque section ci-dessous.
 	-->
 	<!--
-		Boite a outils (phase 3) : fiches outils (ditl_ressource) et leurs referentiels (taxonomies). Fabricants et
-		sources = copy (synchronises ; garde dans inc/boite/modele.php : une fiche sans la meta ne la supprime pas chez
-		ses traductions) ; textes = translate ; metas techniques de l'import des fiches (phase 4) = ignore. Metas de
+		Boite a outils (phase 3) : fiches outils (ditl_ressource) et leurs referentiels (taxonomies). Sources = copy
+		(synchronisees ; garde dans inc/boite/modele.php : une fiche sans la meta ne la supprime pas chez ses
+		traductions) ; fabricants / fournisseurs = translate (propres a chaque langue, demande de l'AFT du 01/12/2026) ; textes = translate ; metas techniques de l'import des fiches (phase 4) = ignore. Metas de
 		termes (code, couleur, ordre) = copy-once : une synchronisation effacerait chez les traductions toute valeur
 		absente du terme enregistre ; l'alignement entre langues est fait par l'admin de la boite et par l'import.
 	-->
@@ -59,7 +59,7 @@
 		<custom-field action="translate">_ditl_aptitude_texte</custom-field>
 		<custom-field action="translate">_ditl_descriptif_technique</custom-field>
 		<custom-field action="translate">_ditl_points_vigilance</custom-field>
-		<custom-field action="copy">_ditl_fabricants</custom-field>
+		<custom-field action="translate">_ditl_fabricants</custom-field>
 		<custom-field action="copy">_ditl_sources</custom-field>
 		<custom-field action="ignore">_ditl_import_id</custom-field>
 		<custom-field action="ignore">_ditl_import_groupe</custom-field>

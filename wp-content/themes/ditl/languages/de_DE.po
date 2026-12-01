@@ -727,8 +727,8 @@ msgstr "Fähigkeit"
 #: single-ditl_ressource.php:337
 msgid "Fabricant / Fournisseur"
 msgid_plural "Fabricants / Fournisseurs"
-msgstr[0] "Hersteller / Lieferant"
-msgstr[1] "Hersteller / Lieferanten"
+msgstr[0] "Hersteller / Anbieter"
+msgstr[1] "Hersteller / Anbieter"
 
 #: single-ditl_ressource.php:370
 msgid "Source"
@@ -1278,3 +1278,7 @@ msgstr "Nächster Artikel"
 #, php-format
 msgid "Lire l'article : %s"
 msgstr "Artikel lesen: %s"
+
+#: single-ditl_ressource.php
+msgid "Voir tous les fournisseurs / fabricants"
+msgstr "Alle Anbieter / Hersteller anzeigen"

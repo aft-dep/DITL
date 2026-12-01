@@ -122,6 +122,7 @@ get_header(); ?>
 
 				// Fabricants et sources valides (URL http(s) ou nom seul).
 				$ditl_liste_fabricants = array();
+				$ditl_lien_tous_fab    = ditl_boite_lien_fournisseurs( $ditl_lang );
 
 				foreach ( array_slice( (array) $ditl_fabricants, 0, 100 ) as $ditl_fabricant ) {
 					$ditl_nom = isset( $ditl_fabricant['nom'] ) && is_scalar( $ditl_fabricant['nom'] ) ? trim( (string) $ditl_fabricant['nom'] ) : '';
@@ -146,7 +147,7 @@ get_header(); ?>
 				}
 
 				// Colonne "Informations" rendue seulement si une rubrique a du contenu.
-				$ditl_a_infos = array() !== $ditl_types_comp || array() !== $ditl_difficultes || '' !== $ditl_apt_texte || array() !== $ditl_postes || array() !== $ditl_envs || array() !== $ditl_liste_fabricants || '' !== trim( wp_strip_all_tags( $ditl_descriptif ) ) || array() !== $ditl_liste_sources;
+				$ditl_a_infos = array() !== $ditl_types_comp || array() !== $ditl_difficultes || '' !== $ditl_apt_texte || array() !== $ditl_postes || array() !== $ditl_envs || array() !== $ditl_liste_fabricants || '' !== $ditl_lien_tous_fab || '' !== trim( wp_strip_all_tags( $ditl_descriptif ) ) || array() !== $ditl_liste_sources;
 
 				$ditl_contenu = apply_filters( 'the_content', get_the_content() ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- filtre du coeur.
 
@@ -330,11 +331,12 @@ get_header(); ?>
 										</div>
 										<?php } ?>
 
-										<?php if ( array() !== $ditl_liste_fabricants ) { ?>
+										<?php if ( array() !== $ditl_liste_fabricants || '' !== $ditl_lien_tous_fab ) { ?>
 										<div class="ditl-fiche__rubrique">
 											<?php echo ditl_boite_front_icone( 'usine' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- SVG statique. ?>
 											<div class="ditl-fiche__rubrique-corps">
-												<h3 class="ditl-fiche__rubrique-titre"><?php echo esc_html( _n( 'Fabricant / Fournisseur', 'Fabricants / Fournisseurs', count( $ditl_liste_fabricants ), 'ditl' ) ); ?></h3>
+												<h3 class="ditl-fiche__rubrique-titre"><?php echo esc_html( _n( 'Fabricant / Fournisseur', 'Fabricants / Fournisseurs', 1 === count( $ditl_liste_fabricants ) ? 1 : 2, 'ditl' ) ); ?></h3>
+												<?php if ( array() !== $ditl_liste_fabricants ) { ?>
 												<ul class="ditl-fiche__liens">
 													<?php foreach ( $ditl_liste_fabricants as $ditl_fabricant ) { ?>
 													<li>
@@ -349,6 +351,10 @@ get_header(); ?>
 													</li>
 													<?php } ?>
 												</ul>
+												<?php } ?>
+												<?php if ( '' !== $ditl_lien_tous_fab ) { ?>
+												<p class="ditl-fiche__tous-fournisseurs"><a href="<?php echo esc_url( $ditl_lien_tous_fab ); ?>" data-ditl-suivi-clic="tous_fournisseurs"><?php esc_html_e( 'Voir tous les fournisseurs / fabricants', 'ditl' ); ?></a></p>
+												<?php } ?>
 											</div>
 										</div>
 										<?php } ?>

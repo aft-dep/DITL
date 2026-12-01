@@ -40,6 +40,7 @@
  *  ditl_fiche_impression      | impression de la fiche (bouton ou         | fiche, declencheur (bouton | navigateur)
  *                             | commande du navigateur)                   |
  *  ditl_fiche_lien_externe    | clic sur un lien fabricant ou source      | fiche, domaine
+ *  ditl_fiche_tous_fournisseurs | lien "Voir tous les fournisseurs"      | fiche
  *  ditl_fiche_autres_outils   | clic sur une carte du carrousel           | fiche (fiche ouverte), position
  *  ditl_fiche_metier          | clic sur un badge "Metiers" de la fiche   | fiche, poste
  *
@@ -238,6 +239,10 @@
 			case 'lien_externe':
 				domaine = lien.hostname ? lien.hostname.replace( /^www\./i, '' ) : '';
 				envoyer( 'ditl_fiche_lien_externe', { fiche: vue.fiche || '', domaine: domaine } );
+				break;
+
+			case 'tous_fournisseurs':
+				envoyer( 'ditl_fiche_tous_fournisseurs', { fiche: vue.fiche || '' } );
 				break;
 		}
 	} );

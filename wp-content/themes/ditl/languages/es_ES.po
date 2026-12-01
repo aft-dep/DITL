@@ -1278,3 +1278,7 @@ msgstr "Artículo siguiente"
 #, php-format
 msgid "Lire l'article : %s"
 msgstr "Leer el artículo: %s"
+
+#: single-ditl_ressource.php
+msgid "Voir tous les fournisseurs / fabricants"
+msgstr "Ver todos los proveedores / fabricantes"
