@@ -805,6 +805,8 @@ function ditl_import_ecrire_fiche( $ligne, $resultat, $post_id, $empreinte, $sor
 		ditl_ml_definir_langue_post( $post_id, $ligne['lang'] );
 	}
 
+	ditl_import_slug_unique_langue( $post_id );
+
 	ditl_import_poser_metas( $post_id, $ligne['valeurs']['metas'] );
 	ditl_import_poser_termes( $post_id, $ligne['termes'], $resultat );
 	ditl_import_poser_image( $post_id, $attachment_id );
@@ -942,6 +944,36 @@ function ditl_import_enregistrer_post( $ligne, &$resultat, $post_id ) {
 	}
 
 	return (int) $enregistre;
+}
+
+/**
+ * Rend le slug d'une fiche unique dans sa langue.
+ *
+ * A la creation, le slug est calcule avant que la langue de la fiche soit
+ * posee : l'extension multilingue le compare alors aux fiches d'une autre
+ * langue et laisse passer un doublon (deux fiches de meme titre dans la meme
+ * langue = meme adresse, une seule accessible). Recalcule une fois la langue
+ * connue ; sans doublon, rien n'est ecrit.
+ *
+ * @param int $post_id ID de la fiche.
+ */
+function ditl_import_slug_unique_langue( $post_id ) {
+	$post = get_post( $post_id );
+
+	if ( ! $post instanceof WP_Post || '' === $post->post_name ) {
+		return;
+	}
+
+	$unique = wp_unique_post_slug( $post->post_name, $post->ID, $post->post_status, $post->post_type, $post->post_parent );
+
+	if ( $unique !== $post->post_name ) {
+		wp_update_post(
+			array(
+				'ID'        => $post->ID,
+				'post_name' => $unique,
+			)
+		);
+	}
 }
 
 /**
