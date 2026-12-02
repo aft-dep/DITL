@@ -11,7 +11,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'DITL_THEME_VERSION', '0.45.0' );
+define( 'DITL_THEME_VERSION', '0.46.0' );
 
 /*
  * Metaboxes des gabarits sur mesure (remplacement progressif d'Elementor).
@@ -111,6 +111,13 @@ require_once get_stylesheet_directory() . '/inc/tableau-de-bord.php';
  */
 require_once get_stylesheet_directory() . '/inc/metaboxes/elearning.php';
 require_once get_stylesheet_directory() . '/inc/elearning.php';
+
+/*
+ * Gabarit "Hub" (page de rubrique a cartes) : metabox des cartes, puis rendu
+ * des cartes et chargement de la feuille du gabarit.
+ */
+require_once get_stylesheet_directory() . '/inc/metaboxes/hub.php';
+require_once get_stylesheet_directory() . '/inc/hub.php';
 
 /*
  * Boite a outils (phase 3) : fiches outils et referentiels, questionnaire en

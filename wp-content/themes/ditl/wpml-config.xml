@@ -97,6 +97,8 @@
 		<custom-field action="copy-once">_ditl_contact_formulaire</custom-field>
 		<!-- Pages a gabarit sur mesure (phase 2, lot 3) : propres a chaque langue -->
 		<custom-field action="ignore">_ditl_elearning_modules</custom-field>
+		<!-- Gabarit Hub : cartes recopiees a la creation de la traduction (pages cibles resolues dans la langue au rendu), textes a traduire ensuite -->
+		<custom-field action="copy-once">_ditl_hub_cartes</custom-field>
 		<custom-field action="ignore">_ditl_boite_textes</custom-field>
 		<!-- Metas techniques (phase 2, lot 3) -->
 		<custom-field action="ignore">_ditl_variante</custom-field>

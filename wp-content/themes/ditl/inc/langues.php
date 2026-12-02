@@ -650,12 +650,16 @@ function ditl_langues_preremplir_traduction( $post_id, $post ) {
 		return;
 	}
 
-	// Gabarits DiTL : ceux sans contenu (tout vient des champs) et
-	// l'E-learning (modele seul : ses modules sont propres a chaque langue).
+	// Gabarits DiTL : ceux sans contenu (tout vient des champs), l'E-learning
+	// (modele seul : ses modules sont propres a chaque langue) et le Hub
+	// (cartes recopiees une fois, voir wpml-config.xml).
 	$modele   = get_page_template_slug( $original );
 	$gabarits = function_exists( 'ditl_gabarits_sans_contenu' ) ? ditl_gabarits_sans_contenu() : array();
 	if ( defined( 'DITL_TPL_ELEARNING' ) ) {
 		$gabarits[] = DITL_TPL_ELEARNING;
+	}
+	if ( defined( 'DITL_TPL_HUB' ) ) {
+		$gabarits[] = DITL_TPL_HUB;
 	}
 
 	if ( '' === $modele || ! in_array( $modele, $gabarits, true ) ) {

@@ -243,6 +243,7 @@ function ditl_gabarits_admin_assets( $hook_suffix ) {
 		'ditl-livrable'            => array( DITL_TPL_LIVRABLE ),
 		'ditl-elearning'           => array( DITL_TPL_ELEARNING ),
 		'ditl-reglementation-page' => array( DITL_TPL_REGLEMENTATION ),
+		'ditl-hub'                 => array( DITL_TPL_HUB ),
 	);
 
 	// Ecran des pays (sans modele de page) : null = toujours visible.
