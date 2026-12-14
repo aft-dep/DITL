@@ -156,8 +156,16 @@
 		// Seules les cartes physiquement affichees restent exposees et
 		// tabulables (les clones sont neutralises a la creation).
 		function updateAria() {
+			var actif = document.activeElement;
+
 			slides.forEach( function ( slide, position ) {
 				var shown = isShown( position );
+
+				// Carte focalisee sortie du champ (fleches, autoplay) : le focus
+				// revient a la region au lieu de rester sur un lien masque.
+				if ( ! shown && actif && slide.contains( actif ) ) {
+					root.focus();
+				}
 
 				slide.setAttribute( 'aria-hidden', shown ? 'false' : 'true' );
 				toArray( slide.querySelectorAll( 'a' ) ).forEach( function ( link ) {

@@ -1170,6 +1170,8 @@ function ditl_boite_requete_fiches( array $ids, $page, $par_page = DITL_BOITE_PA
 		'posts_per_page'      => max( 1, min( 100, (int) $par_page ) ),
 		'paged'               => max( 1, (int) $page ),
 		'ignore_sticky_posts' => true,
+		// Pagination calculee sur count( $ids ) : FOUND_ROWS inutile.
+		'no_found_rows'       => true,
 	);
 
 	// IDs deja filtres par langue (index de la langue de la page) : aucun
@@ -1182,7 +1184,12 @@ function ditl_boite_requete_fiches( array $ids, $page, $par_page = DITL_BOITE_PA
 		$args['suppress_filters'] = true;
 	}
 
-	return new WP_Query( $args );
+	$requete = new WP_Query( $args );
+
+	// Vignettes des cartes en une passe (pas de prechargement hors requete principale).
+	update_post_thumbnail_cache( $requete );
+
+	return $requete;
 }
 
 /**

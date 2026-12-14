@@ -654,7 +654,8 @@ function ditl_langues_preremplir_traduction( $post_id, $post ) {
 	// (modele seul : ses modules sont propres a chaque langue) et le Hub
 	// (cartes recopiees une fois, voir wpml-config.xml).
 	$modele   = get_page_template_slug( $original );
-	$gabarits = function_exists( 'ditl_gabarits_sans_contenu' ) ? ditl_gabarits_sans_contenu() : array();
+	$sans_contenu = function_exists( 'ditl_gabarits_sans_contenu' ) ? ditl_gabarits_sans_contenu() : array();
+	$gabarits     = $sans_contenu;
 	if ( defined( 'DITL_TPL_ELEARNING' ) ) {
 		$gabarits[] = DITL_TPL_ELEARNING;
 	}

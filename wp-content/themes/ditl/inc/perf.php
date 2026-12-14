@@ -366,9 +366,10 @@ function ditl_preload_banniere_gabarit() {
 		return;
 	}
 
-	// Le gabarit Reglementation n'affiche pas d'image de banniere (H1 seul) :
-	// une image saisie par erreur serait prechargee sans etre affichee.
-	if ( defined( 'DITL_TPL_REGLEMENTATION' ) && is_page_template( DITL_TPL_REGLEMENTATION ) ) {
+	// Les gabarits Reglementation et Livrable n'affichent pas d'image de
+	// banniere (H1 seul) : une image saisie par erreur, ou gardee apres un
+	// changement de gabarit, serait prechargee sans etre affichee.
+	if ( is_page_template( array( DITL_TPL_REGLEMENTATION, DITL_TPL_LIVRABLE ) ) ) {
 		return;
 	}
 

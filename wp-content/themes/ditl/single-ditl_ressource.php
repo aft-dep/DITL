@@ -399,7 +399,7 @@ get_header(); ?>
 											data-autoplay="off"
 										>
 											<div class="ditl-carousel__viewport">
-												<ul class="ditl-carousel__track">
+												<ul class="ditl-carousel__track" role="none">
 													<?php
 													$ditl_nb_autres = count( $ditl_autres );
 

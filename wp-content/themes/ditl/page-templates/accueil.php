@@ -332,7 +332,7 @@ get_header(); ?>
 										data-label-resume="<?php echo esc_attr( $ditl_labels['resume'] ); ?>"
 									>
 										<div class="ditl-carousel__viewport">
-											<ul class="ditl-carousel__track">
+											<ul class="ditl-carousel__track" role="none">
 												<?php
 												$ditl_position = 0;
 
