@@ -9,7 +9,9 @@
  * (revele par le script : sans JavaScript, l'impression du navigateur reste
  * disponible). Puis H1, etiquettes (types de compensation, sous-type),
  * illustration, "Apport de la compensation"
- * (contenu), "Points de vigilance", colonne "Informations" (rubriques vides
+ * (contenu), "Descriptif technique" (deplace de la colonne vers le corps,
+ * demande de l'AFT du 17/12/2026), "Points de vigilance", colonne
+ * "Informations" (rubriques vides
  * non rendues ; rubrique "Metiers" : badges cliquables vers "Voir tous les
  * outils" filtre sur ce metier, avenant du 17/11/2026), carrousel "Explorer
  * mes autres outils" (ditl_boite_autres_fiches, sans defilement
@@ -147,7 +149,7 @@ get_header(); ?>
 				}
 
 				// Colonne "Informations" rendue seulement si une rubrique a du contenu.
-				$ditl_a_infos = array() !== $ditl_types_comp || array() !== $ditl_difficultes || '' !== $ditl_apt_texte || array() !== $ditl_postes || array() !== $ditl_envs || array() !== $ditl_liste_fabricants || '' !== $ditl_lien_tous_fab || '' !== trim( wp_strip_all_tags( $ditl_descriptif ) ) || array() !== $ditl_liste_sources;
+				$ditl_a_infos = array() !== $ditl_types_comp || array() !== $ditl_difficultes || '' !== $ditl_apt_texte || array() !== $ditl_postes || array() !== $ditl_envs || array() !== $ditl_liste_fabricants || '' !== $ditl_lien_tous_fab || array() !== $ditl_liste_sources;
 
 				$ditl_contenu = apply_filters( 'the_content', get_the_content() ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- filtre du coeur.
 
@@ -246,6 +248,18 @@ get_header(); ?>
 											</h2>
 											<div class="ditl-fiche__texte">
 												<?php echo $ditl_contenu; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- contenu de la fiche filtre par the_content (comme le single du coeur). ?>
+											</div>
+										</section>
+										<?php } ?>
+
+										<?php if ( '' !== trim( wp_strip_all_tags( $ditl_descriptif ) ) ) { ?>
+										<section class="ditl-fiche__section" aria-labelledby="ditl-fiche-descriptif">
+											<h2 class="ditl-fiche__soustitre" id="ditl-fiche-descriptif">
+												<?php echo ditl_boite_front_icone( 'engrenage' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- SVG statique. ?>
+												<?php esc_html_e( 'Descriptif technique', 'ditl' ); ?>
+											</h2>
+											<div class="ditl-fiche__texte">
+												<?php echo wp_kses_post( ditl_format_rich_text( $ditl_descriptif ) ); ?>
 											</div>
 										</section>
 										<?php } ?>
@@ -355,16 +369,6 @@ get_header(); ?>
 												<?php if ( '' !== $ditl_lien_tous_fab ) { ?>
 												<p class="ditl-fiche__tous-fournisseurs"><a href="<?php echo esc_url( $ditl_lien_tous_fab ); ?>" data-ditl-suivi-clic="tous_fournisseurs"><?php esc_html_e( 'Voir tous les fournisseurs / fabricants', 'ditl' ); ?></a></p>
 												<?php } ?>
-											</div>
-										</div>
-										<?php } ?>
-
-										<?php if ( '' !== trim( wp_strip_all_tags( $ditl_descriptif ) ) ) { ?>
-										<div class="ditl-fiche__rubrique">
-											<?php echo ditl_boite_front_icone( 'engrenage' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- SVG statique. ?>
-											<div class="ditl-fiche__rubrique-corps">
-												<h3 class="ditl-fiche__rubrique-titre"><?php esc_html_e( 'Descriptif technique', 'ditl' ); ?></h3>
-												<div class="ditl-fiche__texte"><?php echo wp_kses_post( ditl_format_rich_text( $ditl_descriptif ) ); ?></div>
 											</div>
 										</div>
 										<?php } ?>

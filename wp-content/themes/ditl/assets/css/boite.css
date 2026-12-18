@@ -739,6 +739,18 @@
 	color: var(--ditl-boite-texte-doux);
 }
 
+/* Pastille numerotee de l'environnement devant son libelle (meme code
+ * couleur que les cartes) ; taille fixe, y compris dans la fenetre mobile. */
+.ditl-boite .ditl-boite-filtre .ditl-boite-filtre__pastille {
+	min-width: 1.375rem;
+	height: 1.375rem;
+	margin-right: 0.45rem;
+	padding: 0 0.2rem;
+	border-radius: 0.6875rem;
+	font-size: 0.8125rem;
+	vertical-align: 0.1em;
+}
+
 /* Deux groupes de filtres (environnements, metiers) : legendes visibles et
  * espace entre les groupes. Un seul groupe : legende masquee (rendu
  * d'origine, le titre du bloc suffit). */
@@ -1739,6 +1751,13 @@ html.ditl-boite-fenetre-ouverte {
 	flex: 1 1 auto;
 	min-width: 0;
 	padding: 1.25rem 0;
+}
+
+.ditl-boite .ditl-boite-fenetre .ditl-boite-filtre .ditl-boite-filtre__pastille {
+	min-width: 1.75rem;
+	height: 1.75rem;
+	border-radius: 0.875rem;
+	font-size: 1rem;
 }
 
 .ditl-boite-fenetre .ditl-boite-filtre input[type="checkbox"] {

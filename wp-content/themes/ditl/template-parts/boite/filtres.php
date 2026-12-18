@@ -4,7 +4,8 @@
  *
  * Formulaire GET applique au bouton (maquette p. 24) : reponses du parcours
  * en champs caches, un fieldset par groupe de filtres (ditl_boite_filtres :
- * cases env[], puis poste[]), compteur de resultats en role="status"
+ * cases env[] precedees de la pastille numerotee de l'environnement, puis
+ * poste[]), compteur de resultats en role="status"
  * (annonce par le titre de page au rechargement). Un seul groupe : legende
  * reservee aux lecteurs d'ecran, le H2 faisant le titre visuel (rendu
  * d'origine) ; deux groupes : legendes visibles ("Environnements",
@@ -34,6 +35,7 @@ $ditl_catalogue = 'catalogue' === $ditl_parcours['vue'];
 $ditl_total     = (int) $ditl_contexte['total'];
 $ditl_groupes   = ditl_boite_front_groupes_filtres( $ditl_contexte );
 $ditl_plusieurs = count( $ditl_groupes ) > 1;
+$ditl_numeros   = ditl_boite_front_numeros_environnements();
 
 if ( 0 === $ditl_total ) {
 	$ditl_compteur = __( 'Aucun résultat', 'ditl' );
@@ -68,10 +70,19 @@ if ( 0 === $ditl_total ) {
 					$ditl_nb   = (int) $ditl_choix['nombre'];
 					/* translators: %s : nombre d'outils. */
 					$ditl_nb_texte = sprintf( _n( '%s outil', '%s outils', $ditl_nb, 'ditl' ), number_format_i18n( $ditl_nb ) );
+					// Environnements : pastille numerotee a la couleur du terme, comme
+					// sur les cartes (demande de l'AFT du 17/12/2026). Decorative : le
+					// libelle suit.
+					$ditl_pastille = '';
+
+					if ( DITL_BOITE_PARAM_ENV === $ditl_param && isset( $ditl_numeros[ (int) $ditl_choix['terme']->term_id ] ) ) {
+						$ditl_style    = ditl_boite_front_style_badge( $ditl_choix['terme'] );
+						$ditl_pastille = '<span class="ditl-boite-pastille ditl-boite-filtre__pastille" aria-hidden="true"' . ( '' !== $ditl_style ? ' style="' . esc_attr( $ditl_style ) . '"' : '' ) . '>' . esc_html( (string) $ditl_numeros[ (int) $ditl_choix['terme']->term_id ] ) . '</span>';
+					}
 					?>
 				<li class="ditl-boite-filtre">
 					<input type="checkbox" id="<?php echo esc_attr( $ditl_id ); ?>" name="<?php echo esc_attr( $ditl_param ); ?>[]" value="<?php echo esc_attr( $ditl_code ); ?>"<?php checked( ! empty( $ditl_choix['coche'] ) ); ?>>
-					<label for="<?php echo esc_attr( $ditl_id ); ?>"><?php echo esc_html( $ditl_choix['terme']->name ); ?><span class="ditl-boite-filtre__nombre"><span aria-hidden="true"> (<?php echo esc_html( number_format_i18n( $ditl_nb ) ); ?>)</span><span class="screen-reader-text">(<?php echo esc_html( $ditl_nb_texte ); ?>)</span></span></label>
+					<label for="<?php echo esc_attr( $ditl_id ); ?>"><?php echo $ditl_pastille; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- construit et echappe ci-dessus. ?><?php echo esc_html( $ditl_choix['terme']->name ); ?><span class="ditl-boite-filtre__nombre"><span aria-hidden="true"> (<?php echo esc_html( number_format_i18n( $ditl_nb ) ); ?>)</span><span class="screen-reader-text">(<?php echo esc_html( $ditl_nb_texte ); ?>)</span></span></label>
 				</li>
 				<?php } ?>
 			</ul>

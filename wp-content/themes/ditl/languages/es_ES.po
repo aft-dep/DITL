@@ -411,7 +411,7 @@ msgstr "¿A qué profesión se refiere esta situación?"
 
 #: inc/boite/commun.php:133
 msgid "Vous avez repéré une situation de travail ou de formation qui pourrait nécessiter un aménagement. Sélectionnez le métier concerné puis laissez-vous guider par les questions d'exploration pour découvrir des adaptations possibles à mettre en œuvre."
-msgstr "Has identificado una situación laboral o formativa que podría requerir una adaptación. Selecciona la profesión en cuestión y déjate guiar por las preguntas de exploración para descubrir posibles adaptaciones que se puedan aplicar."
+msgstr "Ha identificado una situación laboral o formativa que podría requerir una adaptación. Seleccione la profesión en cuestión y déjese guiar por las preguntas de exploración para descubrir posibles adaptaciones que se puedan aplicar."
 
 #: inc/boite/commun.php:134
 msgid "Sélectionnez votre métier :"
@@ -1151,7 +1151,7 @@ msgstr "Los valores del campo no coinciden."
 #. translators: {#} : nombre maximal de choix, a conserver tel quel.
 #: inc/a11y.php:778
 msgid "Vous avez dépassé le nombre de sélections autorisées : {#}."
-msgstr "Has excedido el número de selecciones permitidas: {#}."
+msgstr "Ha excedido el número de selecciones permitidas: {#}."
 
 #. translators: {count} et {limit} : nombres remplaces par WPForms, a conserver tels quels.
 #: inc/a11y.php:780
